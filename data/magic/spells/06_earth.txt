@@ -1,0 +1,76 @@
+@土系|Earth
+> 原文里“土系”“岩系”是同一个系的两种叫法。| "Earth" (土系) and "Rock" (岩系) are two names for the same element in the novel.
+## 正统技能
+地波·挪移|Earth Wave: Shift|初阶（推定一级）|地面变成波浪，把自己或同伴快速送走|The ground turns to waves and carries the caster or allies away|通用|46,1769
+地波·迟缓|Earth Wave: Slow|初阶|让一片地面拖慢敌人，常和冰蔓配合|Slows enemies over an area; often paired with Ice Creep|通用|68,312
+地波·陷落|Earth Wave: Sink|初阶|地面变成反向流动的软沙，敌人越跑越退、越陷越深|The ground becomes soft sand flowing backwards; the more they run, the deeper they sink|罗宋等|145
+地波·吸漩|Earth Wave: Vortex|初阶（高掌控）|地面生成吸力漩涡，把想用地波逃走的人拉回来；岩石怪人也会用|A sucking whirlpool in the ground that drags back anyone fleeing by Earth Wave|岩石怪人|1769|地波吸漩
+岩障·嶙石|Rock Barrier: Jagged Wall|中阶（推定一级）|凭空立起厚实的弧形岩壁|A thick curved wall of rock springs up|通用|128
+岩障·山屏|Rock Barrier: Mountain Screen|中阶（推定二级以上）|横向展开的大型岩墙，能护住整队人|A wide wall that shelters a whole team|通用|633,807,1769
+岩障·石盾|Rock Barrier: Stone Shield|中阶变式|凝成圆石盾挡在手臂前，可做双重|Condenses into a round shield on the arm; can be doubled|莫凡|1846
+岩魔之瞳·石化|Eyes of the Rock Fiend: Petrify|高阶|视线扇形扩散，被扫到的都变成石头，强力控场；有范围限制，拉高飞行能躲|A fan-shaped gaze turns everything it touches to stone; limited range, so flying higher avoids it|陆年、军法师等|317,529,2006|石化
+岩魔之瞳·天纱|Eyes of the Rock Fiend: Sky Gauze|高阶|操控漫天沙幕，沙可凝成石笋、长矛、巨锤或黄金沙盾，攻守兼备（也写作“天之纱”）|Commands a veil of sand that becomes spikes, spears, hammers or a golden shield|冷青、卡索等|707,917,974|天纱|天之纱
+岩魔之瞳·地龙刺|Eyes of the Rock Fiend: Earth Dragon Spike|高阶|目光所到，地面刺出脊骨状巨岩|A spine of rock erupts wherever the caster looks|邵和谷|1058
+岩魔之瞳·巨人之身|Eyes of the Rock Fiend: Giant's Body|高阶|按自身轮廓推出一座巨人石像，独自挡下冥君蛙级别的冲击|Projects a stone giant in the caster's own outline and stops a sovereign-class charge|赵满延|1382,1454,1566|巨人之身
+岩魔之瞳·钻山陀螺|Eyes of the Rock Fiend: Drill|高阶|沙砾高速旋转成钻头，把岩石怪人磨成粉|Spinning sand forms a drill that grinds a rock monster to powder|林七辉一方|1770
+岩魔之瞳·重力地带|Eyes of the Rock Fiend: Gravity Zone|高阶|让一片空域重力大增，会飞的妖魔越飞越吃力|Heavy gravity over an area drags flying monsters down|莫凡|2006
+碎石圈|Rubble Ring|元素种附效|踩过的地面自动布下碎石阵，窃取附近施法的能量，还能当地雷|Ground walked on seeds itself with rubble that steals energy from nearby casting and acts as mines|莫凡|2094,2096
+碎石圈·天门|Rubble Ring: Heaven's Gate|元素种附效（超阶级防御）|碎石叠成一扇通天巨门，防御强得反常；需要事先积累碎石|Rubble stacks into a towering gate of abnormal toughness; needs rubble saved up in advance|莫凡|2117,2118,2362|碎石[圈印].{0,2}天门
+岩魔之瞳·天门|Eyes of the Rock Fiend: Heaven's Gate|高阶（天种加持）|碎石圈与星座一起用的天种版天门|A heaven-seed version cast with the full constellation|莫凡|2439
+岩之龙脉|Rock Dragon Vein|超阶|山脉般的岩龙横过上空，用背脊为队友挡下漫天木尖；第一次见到的土系超阶防御|A mountain-sized rock dragon arches overhead and shields allies with its spine|岩氏法师|1319
+大地沉沦|Sinking of the Earth|超阶|整片山林像被巨人踩了一脚一样塌陷，把目标埋进坑底|The land caves in as if stamped by a giant|肖申|646,1186
+## 岩牙系列（莫凡的土系）
+岩之獠牙|Rock Fang|初阶变式|从地波改出来的攻击技，岩桩像獠牙一样窜出；曜岩让它坚硬如金属|An attack made from Earth Wave; stakes burst out like fangs, hard as metal thanks to Radiant Rock|莫凡|1757,1760
+岩牙·鳄咬|Rock Fang: Crocodile Bite|初阶变式|两侧岩牙合拢，像石鳄一口咬住（冷虎有同类招“岩鳄吞咬”）|Fangs close from both sides like a stone crocodile|莫凡、冷虎|1760,2356|岩牙.{0,2}鳄咬|岩鳄吞咬
+岩牙·昙花缚|Rock Fang: Moonflower Bind|初阶变式|前后岩齿卡住关节，把目标像花苞一样锁在中间|Fangs jam the joints and lock the target like a closing flower|莫凡|1769,1770
+岩牙突刺|Rock Fang Thrust|初阶变式|一排十几根岩牙从地下刺出，扎穿铁蹄（也写作“岩牙飞突”）|A row of fangs spears up through armoured hooves|莫凡|2099,2230,2314|岩牙突刺|岩牙飞突
+岩牙·寨墙|Rock Fang: Palisade|初阶变式|岩牙交叉成木寨一样的围墙，头顶也护住|Fangs cross into a stockade that also covers overhead|莫凡|2314|岩牙，寨墙
+岩碑|Rock Stele|土系防御|身后立起金褐色石碑，完全隔绝雷电|A golden-brown slab rises behind the caster and blocks lightning completely|莫凡|1959
+岩鲨突袭|Rock Shark Assault|中阶变式|岩石巨鲨从地下跃出撞穿目标，也能成群“捕食”|A rock shark leaps from the ground and punches through; also hunts in groups|莫凡|1774,1868|岩鲨突袭|岩鲨捕食
+落岩|Falling Rock|中阶|头顶砸下房间大小的巨岩，对大型妖魔几乎没用|Drops a room-sized boulder; nearly useless against big monsters|莫凡|1782
+重力之束|Gravity Bind|土系|重力束缚，可以和混沌系的重力叠加|A gravity shackle that stacks with chaos-type gravity|莫凡|1843
+耀岩之术|Radiant Rock Skin|土系|贴身的岩石肌肤，减少高速飞行的风压|A skin of rock that cuts wind pressure in fast flight|莫凡|1879
+连珠岩弩|Rapid Rock Crossbow|领域技|星之尘埃里的碎石磨尖后连续弹射|Sharpened rubble fired in rapid succession from the domain|莫凡|2330
+岩鱼群袭|Rock Fish Swarm|高阶|地面如海水起伏，成群岩鱼跃出撞击|The ground ripples like the sea and schools of rock fish leap out|莫凡|2233
+泥鳄游行|March of Mud Crocodiles|土系（借沼泽）|把沼泽变成成群泥鳄，抢夺亡灵法师的主场|Turns a swamp into a pack of mud crocodiles|莫凡|2314
+庞岩鲸|Colossal Rock Whale|碎石圈技（瞬发）|不用画星轨，直接从沙地召出巨鲸撞击|No star track needed: a whale of rock bursts from the sand|莫凡|2169
+爆岩阵|Exploding Rock Array|碎石圈技|铺好的碎石阵一起爆炸|The laid ring of rubble detonates|莫凡|2096
+重力挂铅|Gravity Lead Weights|碎石圈技|碎石变成铅球挂满目标全身，起跳都会脸着地|Rubble becomes lead balls chained to the target|莫凡|2273
+挪山|Moving the Mountain|超阶|把整座山峰折断、浮起，再推过去砸人|Breaks off a mountain peak, floats it and shoves it at the enemy|莫凡|2418
+大地重力|Earth Gravity|土系|和空间重力叠成两重枷锁|Stacks with spatial gravity for a double shackle|莫凡|2419
+## 大地血约与沙之国（天种能力）
+大地血约|Earth Blood Pact|元素种附效|滴血入土，召出半身露出地面的红岩魔灵，每次只有一击之力|Blood dripped on soil calls up a red rock golem that lasts for one blow|莫凡|2099,2120,2364
+血约·大地脊脉|Blood Pact: Spine of the Earth|元素种附效|岩主抱起地下几公里长的脊山，作为莫凡的“岩脉王座”|The golem lifts a kilometre-long ridge that becomes Mo Fan's throne|莫凡|2364,2367|大地脊脉|岩脉王座
+大地血约·化石鲸尾|Blood Pact: Fossil Whale Tail|元素种附效|上古巨鲸的化石巨尾破土拍下|The tail of a fossil whale breaks the ground and slams down|莫凡|2403
+血约·大地恶魔|Blood Pact: Earth Demon|恶魔系形态技|整片戈壁浮现恶魔之纹，与莫凡一起化成大地恶魔|The whole desert takes on demon markings and rises as an earth demon|莫凡（恶魔化）|2562|大地恶魔
+沙之国|Kingdom of Sand|天种第四附效|掌控范围内一切土石沙，连敌人用出的土系魔法也归他控制|Commands every grain of earth nearby, including the enemy's own earth magic|莫凡|2563,2846
+大地重装|Earth Heavy Armour|天种技|调动沙漠或废墟组装成巨型战甲|Assembles a giant suit of armour from desert or ruins|莫凡|2562,2886
+沙之剑|Sword of Sand|天种技|聚起整座沙海的锋锐，能与巨龙抗衡；挥出即“大地斩”|Gathers the edge of an entire desert; its swing is called Earth Slash|莫凡|2563,2591
+大地斩|Earth Slash|天种技|沙海以风暴形式斩落，大地裂成几段|The desert falls as a storm-shaped slash and splits the land|莫凡|2591
+地壳之怒·黑炎重装|Wrath of the Crust: Black-Flame Armour|天种技加黑龙炎|用燃着黑炎的岩块组成重装，砸向冷月眸妖神|Rocks burning with black flame form his armour against the Cold Moon fiend|莫凡|2999
+## 其他人的土系招式
+霸下之印·天淬岩|Bixi's Seal: Heaven-Tempered Rock|印记加持|用图腾霸下的印记强化防御魔法，可附在水、光、土各种防御上|The totem Bixi's seal, which strengthens any defensive spell|赵满延|1382,1531,1567|霸下之印
+岩铁肌肤|Iron-Rock Skin|土系防御|把皮肤变成岩铁，和水、光防御一层层叠加|Turns skin to iron rock, stacked with water and light defences|赵满延|1123
+重岩破|Heavy Rock Break|土系|让土元素剧烈碰撞，把活物碾成粉|Crushes a target between colliding masses of earth|赵满延|1401
+岩霸锤|Rock Tyrant Hammer|土系|硬扛攻击的同时抡下巨锤|Takes the hit and swings a massive hammer in return|赵满延|1401
+岩锤|Rock Hammer|高阶变式|空中沙砾凝成二十多米长的巨锤|Sand condenses into a hammer over 20 m long|卡索|976
+岩蟒|Rock Python|土系|脚踏岩石巨蟒横冲，兼作升空踏板|Rides a rock python that charges and lifts him|邵和谷|1060
+岩鲸|Rock Whale|超阶|巨型岩鲸跃出街道，鲸身落下砸平一片|A whale of rock leaps over a street and crushes it|瓦尼|1561,1563
+淤岩|Silt Rock|土系|在对手施展地陷时让脚下变成难以挣脱的沼泽|Turns the ground to a clinging bog|周冬浩|1764
+坚骨蛮装|Hardbone Armour|超阶（土系）|全身覆盖坚骨重甲，带反刺和爆发蛮力|Full-body bone-hard plate with spikes and brute strength|冷虎|2351
+岩肌|Rock Muscle|土系防御|手臂渗出泥团并硬化，狼咬不碎|Mud hardens over the arm; a wolf cannot bite through|卓纳|2323
+乌刚蚌盾|Black-Steel Clam Shield|超阶防御|双手合出巨型蚌盾|Two halves on his hands join into a giant clam-shaped shield|穆飞鸾|2439
+角闪岩·万钧握|Hornblende: Crushing Grip|超阶|地面升起巨人岩掌，跟着施法者的手势握紧|A giant stone hand mirrors the caster's fist and closes on the target|葛雄|2427
+超然力·奔沙河|Transcendent Power: Rushing Sand River|土系超然力|召来气势滔天的黑色沙河冲刷|A torrent of black sand sweeps everything before it|葛雄|2428
+裂石波|Rock-Splitting Wave|土系|审判员用来强攻石壁的冲击波|A shockwave used to break through rock|审判员|2272
+巨人之拥|Giant's Embrace|高阶|推出小山大的岩石巨人，弯腰抱住同伴，用后背挡攻击|A stone giant bends over an ally and takes the blows on its back|赵满延|1732
+巨人之像|Giant's Statue|高阶以上|岩塑层层推进，长到一百多米高|A stone figure grows in steps to over a hundred metres|赵满延|2154
+岩魔之覆|Rock Fiend's Cover|高阶|整面岩层盖住众人挡雷，土系克制雷系|A roof of rock shelters everyone from thunder; earth counters lightning|赵满延|1594
+沉沦之地|Sinking Land|超阶|目标脚下的一整圈大地与周围断开，不断下沉|A ring of ground breaks off and sinks with the target on it|瓦尼|1563
+九重蝎刹|Ninefold Scorpion|超阶|从地下刺出一重接一重的巨大蝎尾，专打巨魔的要害|Scorpion tails of rock strike from below, wave after wave|文霞|1783,1790|九重蝎
+土系之灵魔法真空|Earth-Element Vacuum|土系法阵|五名土系法师站成五芒星，抽走区域里的土元素，让巨魔失去力量|Five earth mages in a pentagram drain all earth energy from an area|文霞等五人|1792
+钻石之界|Diamond Barrier|防具技（土系）|钻晶块层层拼接护住全队|Layers of diamond blocks lock together around a team|米奥斯|1594
+封门阵|Gate-Sealing Array|古长城传承|古长城拔地升高三十多米，挡住亡灵纤夫|The old Great Wall rises over thirty metres to stop the undead|彬蔚|1373
+天御姿态（御天之姿）|Sky-Guard Form|古长城传承|城墙升到五十米以上，还在往上垒|The wall climbs past fifty metres and keeps rising|彬蔚|1394,2861|天御姿态|御天之姿
+神楚之界|Shenchu Boundary|古长城禁制|五十公里长城亮起纹痕，叶状纹落到尸物上便形成重压禁锢|Fifty kilometres of wall shed leaf-shaped seals that crush and bind the undead|彬蔚|1396,1397,1404
+浮空之姿|Floating Form|古长城异变|镇北关整段城墙脱离大地，浮上天空|A whole section of wall lifts off the ground into the sky|彬蔚在场|2861

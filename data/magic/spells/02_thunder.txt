@@ -1,0 +1,70 @@
+@雷系|Lightning
+## 正统技能
+雷印·蟒痕|Thunder Mark: Python Scar|初阶一级|地面和空中窜出电弧抽打目标，带麻痹|Arcs lash the target and numb it|通用|43,48,60
+雷印·狂策|Thunder Mark: Wild Lash|初阶二级|电弧拧成长长的雷鞭连续抽打，碰到一道就会吸来其余的|Arcs become long whips; once one lands, the rest are drawn to the target|通用|69,98,103
+雷印·怒击|Thunder Mark: Fury Strike|初阶三级|在狂策的传递效果上再钻进肌肉，强麻痹，近身一掌拍出也行|Keeps the chaining of Wild Lash and drills into muscle; strong paralysis|通用|101,103,184
+雷印·雷场|Thunder Mark: Thunder Field|初阶四级|电弧铺成约 20 米的电场，群体麻痹、打断施法（也写作“雷印力场”“雷印立场”）|Arcs spread into a field about 20 m wide that numbs groups and breaks casting|莫凡|348,1147|雷印立场
+霹雳·轰顶|Thunderbolt: Crown Strike|中阶一级|手指天空落下一道粗壮霹雳，几乎没有前兆，单体威力强|A thick bolt drops with almost no warning; strong single-target damage|通用|133,299,723
+霹雳·夜叉|Thunderbolt: Yaksha|中阶二级|雷云中落下叉状霹雳，比轰顶更快更狠|Forked bolts from a dark cloud, faster and harsher than Crown Strike|通用|222,237,426
+霹雳·狂舞|Thunderbolt: Wild Dance|中阶三级|多道狂雷连续轰落，能轰穿尸将的身躯|Several bolts strike in succession and can blast through an undead general|通用|519,539,557
+霹雳·电灾|Thunderbolt: Electric Calamity|中阶四级（精魄强化）|落雷触地后再散射成电网，来回弹射，一次能清掉近两百只骷髅|The bolt scatters into a bouncing net on impact; cleared nearly 200 skeletons at once|莫凡|682,723,1149
+霹雳·电链|Thunderbolt: Chain Lightning|中阶五级（精魄强化）|一指即发，闪电链在敌群中到处传递；配合暴君制裁能赶上高阶魔法|Instant chains leap through a crowd; with Tyrant's Sanction it matches an advanced spell|莫凡|1149,1150,1218
+寂雷死光·雷臂|Silent Thunder Death Ray: Thunder Arm|高阶一级|雷电缠在手臂上，凝成黑色死光直线射出，贯穿力极强（“寂雷死光”也写作“寂灭死光”）|Lightning coils on the arm and fires as a black piercing ray|通用|955,969,1002|雷臂.死光
+寂雷死光·雷爆|Silent Thunder Death Ray: Thunder Burst|高阶二级|死光到达目标后再炸开成大片乱舞的电弧，由直线变成范围（原文只喊“雷爆”）|The ray detonates at the target into a wide storm of arcs|汉娜、莫凡|1009,1088,1551|雷爆
+狂磁重炮|Magnetic Heavy Cannon|高阶四级（精魄强化）|双臂化作雷磁炮管轰出巨炮，后坐力能掀飞队友，威力约半个超阶（也写作“雷磁重炮”）|Both arms become a railgun; the recoil throws allies back. About half a super-tier spell|莫凡|1605,1610,1962
+雷戒之罚·九戒之禁|Thunder Commandment: Nine Prohibitions|超阶|九柄巨大雷戟从天插下，围成雷狱，既封禁又持续雷罚；原著明确说它禁制力极强|Nine giant halberds fall and form a prison that both seals and punishes|祝蒙、罗冕、莫凡|378,655,1855|九戒之禁
+雷戒之罚·天地湮图|Thunder Commandment: Annihilation Chart|超阶（比九戒之禁高一级）|十六只雷神鸟飞落后崩解，拼成通天彻地的雷图|Sixteen thunder birds dive, break apart and form a lightning chart from sky to earth|海隆|1176
+雷罚天惩·十二禁戒|Heaven's Punishment: Twelve Prohibitions|超阶（九戒之禁升级）|雷戟由九柄增加到十二柄，威力气势远超九戒（也写作“雷罚，十二戒禁”）|Twelve halberds instead of nine; far stronger|莫凡|2418,2491|十二禁戒/十二戒禁
+雷鸦|Thunder Crow|超阶|上百道闪电拧成鸦形，成群俯冲轰炸|Hundreds of bolts twist into crows that dive in flocks|莫凡|2114,2295
+万劫雷鸦|Thunder Crow of Ten Thousand Calamities|超阶|单只巨型雷鸦，羽毛激发的电光就能让海面沸腾|A single colossal crow whose feathers alone make the sea boil|莫凡|2151
+万钧雷鸦|Heavy Thunder Crow|超阶|雷鸦贯穿目标，打穿奢侈魔具和冰铁塑身|A crow that pierces straight through costly armour|莫凡|2170
+雷龙尾|Thunder Dragon Tail|超阶|空中现出远古雷龙的身躯，巨尾拍落，威力接近超阶三级|An ancient thunder dragon appears and slams its tail down|莫凡|2350,2440,2590
+雷龙九尾|Thunder Dragon Nine Tails|超阶（加混沌系）|用混沌十字拓印，把雷龙尾连续复制打出|Uses chaos imprinting to repeat the dragon tail in quick succession|莫凡|2590
+闪雷宫殿|Flashing Thunder Palace|超阶|莫凡设想的雷系超阶，打算再用混沌系拓印一份；只提到名字|A super-tier spell Mo Fan planned to duplicate with chaos; named only|莫凡|2306
+雷旗|Thunder Banner|超阶巅峰|雷电巨旗落地，大地成雷狱，天空布满雷柱，接近半禁咒|A giant banner turns the land into a lightning prison; near half-forbidden|赵京|2702
+## 暴君荒雷的附带技
+荒雷之痕|Wild Thunder Scar|魂种附效|暴君荒雷命中后留下印记，可叠加；超过三十道，引发的制裁不逊于高阶魔法|Marks left by Tyrant Wild Thunder that stack; over thirty make the follow-up equal to an advanced spell|莫凡|1040,1046
+暴君制裁|Tyrant's Sanction|魂种附效|在领域内再次命中有印记的目标，天上会追加一道霹雳轰顶（也写作“暴君惩罚”“暴君之罚”）|Hitting a marked target inside the domain calls down an extra thunderbolt|莫凡|1040,1052,1869
+苍雷爪|Azure Thunder Claw|魂种技（相当于高阶）|云端落下苍黑色雷爪，抓住目标反复撕扯；出手快、威力不输高阶|A dark claw drops from the clouds and shreds the target; fast and as strong as an advanced spell|莫凡|1045,1068,1121
+苍雷巨爪|Giant Azure Thunder Claw|魂种技（逼近超阶）|蓄满万钧之力后的放大版，威力超过高阶三级|The fully charged version; beyond advanced level 3|莫凡|1138,1147,1610
+苍雷魔鬼爪|Azure Demon Claws|魂种技|雷爪成群出现，大范围撕咬|Claws appear in flocks and tear at a whole area|莫凡|1928
+苍雷之握|Azure Thunder Grip|魂种技|雷丝织成巨手握住目标，电刺入骨再捏碎|A hand of lightning threads grips the target and crushes its bones|莫凡|1895
+## 衍生与个人打法
+千钧·霹雳|Thousand-Weight Thunderbolt|灵种附效|“千钧”灵种让雷击附带空气震荡，约翻倍威力，对狂舞这类多段技能尤其有效|The Thousand-Weight spirit seed adds a shockwave, roughly doubling damage; best on multi-hit spells|莫凡|222,299,539|千钧.{0,3}霹雳
+以身引雷|Lightning Rod Body|雷系技巧|把天上或敌人的雷电引到自己身上，可当雷甲，也能吸收对方攻击|Draws lightning into the caster's own body as armour or to absorb an enemy's attack|莫凡|848,923,1269|以身引雷/引雷
+释雷|Thunder Release|雷系技巧|把吸进体内的雷电一次放出，成排扫过前方|Releases all absorbed lightning in one sweeping volley|莫凡|1046
+超度雷|Thunder of Deliverance|中阶衍生|手指落雷，震荡之力把地表岩石震成粉末；莫凡调侃的叫法|A pointed strike whose tremor powders the rock; Mo Fan's joking name|莫凡|772
+雷鞭|Thunder Whip|初阶衍生|把多道雷印拧成一根握在手里的长鞭|Twists many marks into a hand-held whip|莫凡|783,1342
+雷策|Thunder Lash|初阶衍生|雷电化成粗壮电鞭抽打，威力好控制，适合人多的地方|Thick electric whips whose force is easy to control in a crowded place|莫凡|1336
+电策|Electric Drive|初阶加空间系|数千道雷印顺着念控的虚空之手传过去，抓住的同时鞭打|Thousands of marks run along a telekinetic hand, holding and whipping at once|莫凡|1166
+狂暴霹雳|Berserk Thunderbolt|中阶衍生|先用巨影钉定住，再用霹雳瞬秒的连招|Combo: pin with Giant Shadow Nail, then execute with a thunderbolt|莫凡|1017
+战斧绝雷|Battle-Axe Thunder|雷系（带森绿萤火）|一柄雷电战斧劈下，附带的绿色萤火能穿过防御|A lightning axe whose green glow slips through defences|瑞迪（德国）|1121
+寂雷臂铠|Silent Thunder Gauntlets|高阶衍生|双臂雷电交叉成高压电区，近身时再激发死光|Crossed lightning on both arms makes a high-voltage zone, then fires the ray point-blank|莫凡|1313
+大雷爆|Great Thunder Burst|高阶衍生|两道寂雷死光交汇在一点爆炸，用来轰杀妖魔首领|Two rays meet at one point and explode; used to kill a monster chief|莫凡|1313,1314
+巨雷爆|Colossal Thunder Burst|高阶衍生（跨阶威力）|用霆默之手充能后打出的死光，六七百米内雷弧乱舞|A ray charged through the Hand of Silent Thunder; arcs dance for 600-700 m|莫凡|1551
+霆默之手|Hand of Silent Thunder|魔器（雷系反制）|身边三米形成禁默区，吸收打来的魔法并转成自己的雷电反击（也写作“默霆之手”）|A 3 m field swallows incoming magic and turns it into lightning to strike back|莫凡|1255,1551,1610|霆默之手/默霆之手
+闪电狂链|Wild Lightning Chains|雷系|锁链状闪电在空中随机交错，封锁飞行路线|Chains cross the sky at random to block flight paths|莫凡|1832
+雷界|Thunder Realm|领域技|十几道通天电弧环绕并跟着施法者移动|A dozen towering arcs surround the caster and move with him|莫凡|1527
+雷戟|Thunder Halberd|超阶单点用法|把九戒之禁压在怪物身体一处，封住关键部位|Focuses the Nine Prohibitions on one body part to seal it|莫凡|1913,2073
+裂雷爪|Thunder-Rending Claw|雷系近身|双手撕开雷丝，爪痕迸射，能拆掉石屋和山岗|Tears lightning apart by hand; claw marks burst through stone buildings|莫凡|2250
+追雷蟒|Hunting Thunder Pythons|雷系加混沌系|十几条雷蟒带混沌印记，会拐弯追击|A dozen lightning pythons that curve after the target thanks to a chaos mark|莫凡|2207
+弹片闪电|Shrapnel Lightning|雷系远程|抛出的闪电在落点炸成弹片，封死闪避空间|Thrown lightning bursts into shrapnel that leaves no room to dodge|莫凡|2115
+雷剪|Thunder Shears|雷系|两道雷切交叉剪断目标，再用电网罩住尸体|Two cuts cross like scissors, then a net covers the remains|莫凡|2489
+雷指|Thunder Finger|雷系|一指射出雷光束，足以摧毁山峦|A beam from one fingertip strong enough to destroy a hill|莫凡|2498
+排山雷幕|Mountain Thunder Curtain|超阶（长蓄力）|成排的巨型柱雷像山幕一样推过江面|Rows of giant thunder columns push across the river like a wall of mountains|莫凡|2500,2501
+飞霆地塌|Flying Thunder Stomp|超阶（蓄力）|把吸来的雷全压在双脚，跃起踩落，震开山川|All stored lightning goes to the feet for one crushing stomp|莫凡|2665
+暗雷陨|Dark Thunder Fall|雷加暗影|暗影腐蚀加雷电穿透，专打金石一样坚硬的身躯|Shadow corrosion plus lightning penetration, made for rock-hard bodies|莫凡|2849
+黑龙电爪|Black Dragon Electric Claw|雷加魔具|黑龙臂铠化成爪刺，带万钧之雷撕开坚甲并麻痹|The Black Dragon gauntlet becomes a claw that tears armour and paralyses|莫凡|2850
+雷穹天劫|Thunder Vault Tribulation|恶魔系禁咒级|小小一颗法球引动几百公里雷火花，威力不输要长时间引导的禁咒|A small orb triggers lightning for hundreds of kilometres, equal to a long-channelled forbidden curse|莫凡（恶魔化）|2565
+群雷霹雳|Massed Thunderbolts|协同魔法|十几名雷系法师同时聚雷，对被赶进水里的敌人放电|A dozen lightning mages strike together at enemies herded into water|莫凡与学生|1927
+宙斯神罚|Zeus's Punishment|超阶群法|帕特农封号骑士合力编织的灭魔囚笼，布满穿魂戒雷锥|Parthenon's titled knights weave a cage lined with soul-piercing spikes|宙斯等封号骑士|3135
+鹰夺|Eagle Seizure|雷系（神印礼赞加雷穴增幅）|雷漩中飞出成群苍雷巨鹰，用利爪撕空而下，与赵京的红色电蛟对撞|Giant lightning eagles pour from a vortex and tear downward, meeting Zhao Jing's red dragons|莫凡|2689
+月符·千蛟|Moon Rune: Thousand Flood Dragons|超阶（借月符之力）|月符加持下召出上千条红色电蛟|Backed by the Moon Rune, a thousand red lightning dragons appear|赵京|2689|千蛟
+魔幽船|Ghost Ship|超阶|雷电凝成的幽灵巨船从天压下，众人苦苦抵挡|A ghostly ship of lightning bears down from the sky|赵京|2663
+雷神鼓|Thunder God Drum|天种绝对禁界|禁界没破之前，在里面施法的人内脏都会受到重击|Until it is broken, anyone who casts inside takes blows to the organs|赵京|2689
+恶魔雷矛|Demon Thunder Spear|恶魔系形态技|见恶魔系“雷电长矛”|See Demon: Lightning Spear|莫凡|326|雷电
+雷暴|Thunder Burst|高阶衍生|双臂同时推出两道雷束死光，交汇成一点爆开|Two death rays meet at one point and explode|莫凡|955,1121
+雷引|Thunder Lure|雷系|蓄足力量引下超强雷击，配合黑暗禁锢用|A fully charged strike pulled down onto a bound target|莫凡|923,1313,2114
+海纳百川|All Rivers to the Sea|领域技|暴君领域里站着硬吃雷系魔法，吸收后铠衣更亮|Stands inside the tyrant domain and absorbs enemy lightning|莫凡|1121,1138
+以雷克雷|Thunder against Thunder|雷系技巧|借天雷给雷穴充电，再用来对付雷系强敌|Charges his acupoints on natural lightning to fight a stronger thunder user|莫凡|2742
+雷电刺球|Thunder Spike Ball|雷系（带附效）|弹跳、埋地都行，“绽放”时射出无数雷长针，穿透力比一般雷电强十倍|Balls that bounce or lie buried, then bloom into needles with ten times the piercing power|奈尔孙|2231,2232|雷电刺球|雷刺

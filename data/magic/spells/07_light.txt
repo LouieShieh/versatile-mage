@@ -1,0 +1,50 @@
+@光系|Light
+## 初阶：光耀
+光耀·净化|Radiance: Purify|初阶|光团驱散周围的毒气、死气、瘴气和负面侵蚀，还能照亮大片区域|A ball of light that clears poison, death aura and miasma, and lights up a wide area|通用|46,188,612,727
+光耀·失明|Radiance: Blind|初阶|近距离爆出强光，让目标短暂失明；书里说它是“初阶最废的技能”，用得巧却能翻盘|A flash that blinds at close range; called the weakest basic skill, yet decisive in clever hands|薛木生、赵满延|98,104,152,723
+光耀·驱散|Radiance: Dispel|初阶|驱散死气、毒雾和黑暗，对暗影系、亡灵环境特别有用|Dispels death aura, toxic mist and darkness|通用|587,1120|光耀，驱散/驱散与净化
+坐标光耀|Beacon Radiance|初阶军用变式|升空的信号光，用来报位置、传信息|A signal light sent up to mark a position or pass a message|军法师、猎人|90,242,576|坐标光耀|光耀信号|传递信息和位置
+光耀之箭|Radiance Arrow|初阶变式|命中后留下光之印记，让遁影中的敌人现形|Leaves a mark of light that exposes someone hidden in shadow|乔森|1120
+圣言净化|Holy Word: Purify|初阶进阶变式|靠一种古老念诵把光耀的净化推到极致，专门对付亡灵和污秽生灵|An ancient chant pushes Radiance's purification to its limit against undead and unclean beings|狄克（学府联盟的光系法师）等|1874,1875
+## 中阶：光佑
+光佑·圣盾|Light Ward: Holy Shield|中阶一级|金色弧面盾从巴掌大迅速展开，防御极强，是中阶里最硬的防御之一|A golden curved shield unfolds from palm size; among the toughest mid-tier defences|赵满延等|187,192,468,925
+圣盾·庇佑|Holy Shield: Shelter|中阶（指向他人）|把圣盾施加在同伴身上，金色坚盾包住全身|Places the holy shield on an ally, wrapping them completely|宋霞|261,262,303
+光佑·画壁|Light Ward: Painted Wall|中阶二级|空中编织出悬浮光壁，能吸收并分解范围轰击；快速连放五道可围成光墙牢笼|Weaves a floating wall that absorbs area attacks; five in a row would form a cage of light|赵季、赵满延|426,451,468,484|画壁
+圣握|Holy Grasp|防御阵法（阶位未明）|金紫色的光之手掌把四个人整个握住保护起来，嗜心狱妖多次撞击不破；由音系法师托尼布下，不确定算不算光系|A hand of gold and violet light closes around four people and holds off a fiend; set up as an array by the sound mage Tony, so its element is uncertain|托尼|1106
+## 高阶：光落漫丈（也写作光落曼丈）
+光落漫丈|Falling Light|高阶|星座成形后数百道光丈从天泄落，可化成箭、剑、矛等利器，对黑暗生物有致命伤害|Hundreds of beams fall from the sky and can take the form of arrows, swords or spears; deadly to dark creatures|离曼、赵满延等|340,382,1610|光落[漫曼]丈
+光落漫丈·圣言|Falling Light: Holy Word|高阶变式|光丈附上圣言之力，专门驱散、镇压亡灵|Beams carrying holy words that put down the undead|光系法师|345,346|圣言
+光鳞圣衣|Light-Scale Raiment|高阶防御变式|把进攻的光落改成贴身护衣，和水、土防御层层叠加|Turns the attack into a protective robe that stacks with water and earth defences|赵满延|1123
+光鳞铠|Light-Scale Armour|高阶防御变式|光之斑点落到队友身上组成金色铠甲；穿上后可无视高阶以下的魔法，光层还能叠加|Specks of light form golden armour on allies; wearers can ignore anything below high tier|赵满延|969,1115,1531
+光落曼丈·圣墙|Falling Light: Holy Wall|高阶防御变式|八边形光璃连成弧形盾墙|Octagonal panes of light join into a curved shield wall|赵满延|1628|圣墙
+光落漫丈·飞星刺|Falling Light: Flying Star Spike|高阶变式|陈河蓄好但没有放出来|Charged by Chen He but never released on the page|陈河|3225|飞星刺
+## 超阶：圣绝（也写作圣决）
+圣绝·审魔剑|Holy Severance: Demon-Judging Sword|超阶|一柄巨型光剑从天而降，超阶里单体威力最强的魔法之一，对黑暗生物是重创|A giant sword of light drops from the sky; among the strongest single-target super-tier spells|巴沙缪、朱校长等|599,1106,1609,1653,1666|审魔剑|圣绝
+圣绝·审之剑|Holy Severance: Sword of Judgment|超阶|审魔剑的另一种叫法|Another name used for the Demon-Judging Sword|光系超阶法师|645
+圣绝大阵|Holy Severance Grand Array|超阶合击|五名金耀骑士各自完成星宫，五柄光剑同时落下|Five Golden Knights complete their star palaces and drop five swords together|金耀骑士|1176
+圣决·佑天剑|Holy Severance: Heaven-Guarding Sword|超阶防御变式|圣蓝色十字天剑插在身前，剑光形成隔绝屏障|A blue-white cross-shaped sword plants itself in front as an isolating barrier|赵满延|1629|佑天剑
+圣绝·刑光斧|Holy Severance: Axe of Punishing Light|超阶变式|光斧从天劈下，差点砍断雌狼王的脖子|An axe of light that nearly takes off the she-wolf king's head|赵满延|2420|刑光斧
+圣绝·裂天剑|Holy Severance: Sky-Splitting Sword|超阶变式|莫凡在战场上看到的他人施法|Seen on the battlefield, cast by an unnamed mage|光系超阶法师|2511|裂天剑
+圣绝·剑格|Holy Severance: Sword Parry|超阶防御变式|两柄光之古剑交叉格挡，碎裂时还会灼伤来者|Two ancient swords cross to parry; when they shatter they burn the attacker|赵满延|2659|剑格
+圣熊之拥|Embrace of the Holy Bear|光系魔具|父亲送给赵满延的防御魔具；金色圣熊之影护住全队，也削弱周围的黑暗气息|A defensive magic tool from Zhao Manyan's father: a golden bear shields the team and weakens the darkness around it|赵满延|1609
+光线跃迁|Light Leap|光系位移|沿一束白光直接出现在五公里外|Travels along a beam of white light and appears 5 km away|赵满延帮助莫凡|2419
+圣轮光切|Holy Wheel Cut|禁咒级人物招式|圣轮转动，向四周无序斩出远强于圣绝的剑光|A turning wheel throws out blades of light far stronger than Holy Severance|克野|3036
+月之壳|Moon Shell|超阶（魔器提供魔能）|月光一样的光壳罩住一小片区域，挡下多名法师围攻|A shell of moonlight over a small area holds off many attackers|赵满延|2239
+虎跃|Tiger Leap|光系（推定）|一拳轰出由灼光组成的虎王，扑碎砸来的浓烟山|A punch releases a tiger of blazing light that smashes a falling mountain of smoke|曹小寒|2675
+隐镜结界|Hidden-Mirror Barrier|光系|用光的折射把巨大的银青巨鲸藏起来|Hides a giant whale behind bent light|赵满延|2640
+## 禁咒与圣城的光
+光禁咒·天国悲虹|Rainbow of Heaven's Sorrow|禁咒|天国之门泻下无数虹光丝，组成上百座跌水圣坛；连恶魔化的莫凡都一度化成白骨|A gate of heaven pours out rainbow threads that form a hundred falling altars; even demon-form Mo Fan is reduced to bone for a moment|西哲|2557,2558,2559|天国悲虹|光系禁咒
+光明索|Chain of Light|圣城天使之力|炽热的光之锁链，能融化、击碎冰雪禁界|A burning chain that melts and shatters the ice forbidden domain|法尔|3184,3187,3188
+圣赐炽天使|Bestowed Seraph|圣城天使之力|唤出体内的天使胎魂，升为十二翼炽天使|Awakens the angel soul within and becomes a twelve-winged seraph|雷米尔|3187,3193|炽天使
+神圣天芒|Sacred Radiance|圣城天使之力|莎迦的天书自行释放的神圣光芒|Holy light released by Shajia's heavenly book on its own|莎迦|2549
+星剑厉芒|Star-Sword Glare|圣城阵法|封魔梵葵的花蕊射出密不透风的星剑光芒|The stamens of the sealing sunflower array fire a gapless storm of star swords|圣城|2085
+除魔之羽|Demon-Purging Feather|圣城天使之力|米迦勒的职位被赐予的神力，借天神之羽降魔|Power granted with Michael's office: feathers that purge demons|米迦勒|2088
+青芒圣蔑权杖|Green-Radiance Sceptre|圣城大天使之力|羽芒权杖不断扩大，像神之法杖一样立在大地与夜幕之间|A feathered sceptre swells until it stands between earth and night|米迦勒|2085
+圣光天剑阵（裂天剑）|Sky-Splitting Sword Array|光系军团法阵|每隔一段时间落下一柄巨型裂天剑，攻击阵内魔物，逼退海王骷髅|At intervals a giant sword of light falls on anything inside|军方|2513|裂天剑
+神圣花坛大阵|Sacred Flowerbed Array|城市防御大阵|银色瀑布帘连着各栋大楼，把海底亡灵挡在江对岸|A silver curtain strung between towers keeps undead across the river|魔都|2621,2622|神圣花坛
+天穹弧结界|Sky-Arc Barrier|城市结界|弧形结界罩住陆家嘴|A dome over the city centre|魔都|2514
+光系驱魔法阵|Light Exorcism Array|光系法阵|由猎人小队护送布置，用来杀伤成群亡灵|Set up by hunters to kill undead in numbers|古都军方|579,598|光系法阵|驱魔法阵
+圣光禁制|Holy Light Ward|圣城禁制|亡灵进圣城如同进火葬场|For the undead, entering the Holy City is like entering a furnace|圣城|2060
+天虹之域|Rainbow Domain|圣城大天使之力|虹辉编成一片堪比圣城的梦幻之域，流光不断变形重组|Rainbow light weaves a dreamlike realm as large as the Holy City|米迦勒|3177
+圣羽屏障|Holy Feather Barrier|圣城大天使之力|金色圣羽像金属法球一样护住全身|Golden feathers close around the body like a metal sphere|米迦勒|3203
+天使之拳|Angel's Fist|圣城大天使之力|拳芒像漫天飞星，第二拳如同星辰爆炸|The first blow scatters stars, the second explodes like one|米迦勒|3198
