@@ -1,0 +1,799 @@
+## 小节标题|Section headings
+正统技能|Standard spells
+衍生与个人打法|Derived and personal techniques
+炎姬与恶魔形态|Flame Belle and demon form
+禁咒|Forbidden curses
+暴君荒雷的附带技|Skills that come with the Tyrant Wild Thunder seed
+冰晶刹弓的箭|Shots of the Ice Crystal Bow
+禁界与禁咒|Forbidden zones and forbidden curses
+穆宁雪的超然力|Mu Ningxue's transcendent powers
+群法与战争|Group magic and war
+岩牙系列（莫凡的土系）|The Rock Fang line (Mo Fan's earth magic)
+大地血约与沙之国（天种能力）|Earth Blood Pact and Land of Sand (heaven-seed abilities)
+其他人的土系招式|Other people's earth spells
+初阶：光耀|Basic: Radiance
+中阶：光佑|Intermediate: Light Ward
+高阶：光落漫丈（也写作光落曼丈）|Advanced: Falling Light
+超阶：圣绝（也写作圣决）|Super: Holy Severance
+禁咒与圣城的光|Forbidden curses and the light of the Holy City
+初阶：藤变|Basic: Vine Shift
+中阶：坤之林|Intermediate: Forest of Earth
+高阶：鬼木手|Advanced: Ghost-Wood Hand
+超阶与特殊木种|Super tier and special wood seeds
+初阶：遁影|Basic: Shadow Escape
+中阶：巨影钉|Intermediate: Giant Shadow Nail
+高阶：司夜统治|Advanced: Night Dominion
+黑暗物质一系（夜煞、诅影、暗脉）|The dark-matter line (Night Fiend, Curse Shadow, Dark Vein)
+超阶：虚暗|Super: Void-Dark
+其他人的暗影系|Other people's shadow magic
+初阶：念控|Basic: Mind Control
+中阶：空间律动|Intermediate: Spatial Rhythm
+高阶：瞬息移动|Advanced: Blink
+超阶：空间罗盘|Super: Spatial Compass
+有名字或有具体描写的禁咒|Forbidden curses that are named or described
+神赋（踏入禁咒时得到的“法神天赋”）|Divine gifts (talents gained on reaching forbidden level)
+概念|Concepts
+火系|Fire
+雷系|Lightning
+冰系|Ice
+土系|Earth
+风、水、光、木、暗影|Wind, water, light, plant, shadow
+超然力|Transcendent powers
+天生天赋|Inborn talents
+精神与修炼境界|Mental and cultivation realms
+盾、铠、靴、斗篷|Shields, armour, boots, cloaks
+斩魔具与武器|Slaying tools and weapons
+增幅、恢复与法器|Amplifiers, recovery and artefacts
+## 阶位|Tiers
+初阶一级|Basic level 1
+初阶二级|Basic level 2
+初阶三级|Basic level 3
+中阶一级|Intermediate level 1
+中阶二级|Intermediate level 2
+中阶三级|Intermediate level 3
+中阶四级（精魄强化）|Intermediate level 4 (spirit-essence upgrade)
+中阶（九蛟之上的层次）|Intermediate (a step above Nine Dragons)
+高阶一级|Advanced level 1
+高阶二级|Advanced level 2
+高阶三级|Advanced level 3
+超阶|Super
+超阶（莫凡自创打法）|Super (Mo Fan's own version)
+中阶衍生|Intermediate, derived
+附体技|Possession skill
+初阶衍生|Basic, derived
+高阶衍生|Advanced, derived
+高阶变式|Advanced, variant
+高阶四级变式|Advanced level 4, variant
+高阶|Advanced
+高阶（加空间系）|Advanced (plus space)
+领域技|Domain skill
+中阶衍生（接近超阶）|Intermediate, derived (close to super)
+元素种技|Seed skill
+矛技|Spear skill
+超阶衍生|Super, derived
+超阶（神火阎王形态）|Super (Divine-Fire Yama form)
+中阶衍生（重明神火）|Intermediate, derived (Chongming Divine Fire)
+冲撞技|Charge skill
+军团叠加魔法|Legion stacked spell
+魂种特性技|Soul-seed trait skill
+领域|Domain
+火系加空间系|Fire plus space
+高阶（喊招）|Advanced (called-out name)
+天种能力|Heaven-seed ability
+施法技巧|Casting technique
+火系法阵|Fire array
+恶魔系形态技|Demon form skill
+炎姬大招|Flame Belle ultimate
+附体形态|Possession form
+恶魔系禁咒级|Demon, forbidden level
+炎姬技|Flame Belle skill
+禁咒|Forbidden
+初阶四级|Basic level 4
+中阶五级（精魄强化）|Intermediate level 5 (spirit-essence upgrade)
+高阶四级（精魄强化）|Advanced level 4 (spirit-essence upgrade)
+超阶（比九戒之禁高一级）|Super (one step above Nine Prohibitions)
+超阶（九戒之禁升级）|Super (upgraded Nine Prohibitions)
+超阶（加混沌系）|Super (plus chaos)
+超阶巅峰|Peak super
+魂种附效|Soul-seed effect
+魂种技（相当于高阶）|Soul-seed skill (about advanced)
+魂种技（逼近超阶）|Soul-seed skill (close to super)
+魂种技|Soul-seed skill
+灵种附效|Spirit-seed effect
+雷系技巧|Lightning technique
+初阶加空间系|Basic plus space
+雷系（带森绿萤火）|Lightning (with green firefly light)
+高阶衍生（跨阶威力）|Advanced, derived (power above its tier)
+魔器（雷系反制）|Magic device (lightning counter)
+雷系|Lightning
+超阶单点用法|Super, single-point use
+雷系近身|Lightning melee
+雷系加混沌系|Lightning plus chaos
+雷系远程|Lightning long range
+超阶（长蓄力）|Super (long charge)
+超阶（蓄力）|Super (charged)
+雷加暗影|Lightning plus shadow
+雷加魔具|Lightning plus tool
+协同魔法|Combined spell
+超阶群法|Super group magic
+雷系（神印礼赞加雷穴增幅）|Lightning (boosted by the Divine Seal and thunder acupoints)
+超阶（借月符之力）|Super (using a Moon Rune)
+天种绝对禁界|Heaven-seed absolute forbidden zone
+雷系（带附效）|Lightning (with extra effect)
+中阶（一至三级通用名）|Intermediate (name shared by levels 1–3)
+中阶二级起|Intermediate from level 2
+超阶三级|Super level 3
+冰系陷阱|Ice trap
+领域技（冰加风）|Domain skill (ice plus wind)
+冰系|Ice
+冰加风|Ice plus wind
+中阶变式|Intermediate, variant
+冰域防御|Ice-domain defence
+冰系近中程|Ice, close to mid range
+冰系防御|Ice defence
+冰系反制|Ice counter
+冰系超然力|Ice transcendent power
+冰系变招|Ice feint
+超阶封印|Super seal
+超阶（冰笔雪砚）|Super (Ice Brush and Snow Inkstone)
+冰箭|Ice arrow
+冰系近战|Ice melee
+超然力（冰笔雪砚）|Transcendent power (Ice Brush and Snow Inkstone)
+法器技（冰笔雪砚）|Artefact skill (Ice Brush and Snow Inkstone)
+冰系法阵|Ice array
+祖传魔弓|Ancestral magic bow
+魔弓箭技|Magic-bow shot
+魔弓（后期）|Magic bow (late)
+禁咒级箭技|Forbidden-level shot
+魔弓形态|Magic-bow form
+天种禁界|Heaven-seed forbidden zone
+军团协同|Legion teamwork
+中阶（推定三级）|Intermediate (inferred level 3)
+高阶（推定三级）|Advanced (inferred level 3)
+超阶一级|Super level 1
+超阶（比千叶风刃高一级）|Super (one step above Thousand-Leaf Wind Blades)
+超阶叠加|Super, stacked
+军团叠加阵法|Legion stacked array
+风系防御|Wind defence
+风系|Wind
+风沙组合技一|Sand-wind combo 1
+风沙组合技二|Sand-wind combo 2
+风沙组合技三|Sand-wind combo 3
+风系超然|Wind transcendent
+风系近身|Wind melee
+风系超然力|Wind transcendent power
+风灵絮羽的一种|A form of Wind Spirit Down
+风系领域技|Wind domain skill
+风系协同|Wind teamwork
+风系工具技|Wind utility
+风系（白幽烈风）|Wind (White Ghost Gale)
+空间念控加混沌（推定）|Space control plus chaos (inferred)
+风系领域|Wind domain
+风系结界|Wind barrier
+超阶以上|Super or above
+风系身法|Wind movement
+军团群法|Legion group magic
+风舰主炮|Wind-warship main gun
+军团法|Legion spell
+小队阵法|Squad array
+初阶（推定一级）|Basic (inferred level 1)
+初阶（推定二级）|Basic (inferred level 2)
+初阶四级（强化）|Basic level 4 (upgraded)
+中阶（推定二级）|Intermediate (inferred level 2)
+高阶（推定二级）|Advanced (inferred level 2)
+中阶（借泉戒加持）|Intermediate (boosted by a spring ring)
+中阶（灵种加持）|Intermediate (boosted by a spirit seed)
+中阶加高阶组合|Intermediate and advanced combo
+水系防御|Water defence
+魔器技|Magic-device skill
+水系禁咒|Water forbidden
+水系|Water
+初阶|Basic
+初阶（高掌控）|Basic (high control)
+中阶（推定一级）|Intermediate (inferred level 1)
+中阶（推定二级以上）|Intermediate (inferred level 2 or above)
+元素种附效|Seed effect
+元素种附效（超阶级防御）|Seed effect (super-level defence)
+高阶（天种加持）|Advanced (heaven-seed boost)
+初阶变式|Basic, variant
+土系防御|Earth defence
+中阶|Intermediate
+土系|Earth
+土系（借沼泽）|Earth (using a swamp)
+碎石圈技（瞬发）|Rubble Ring skill (instant)
+碎石圈技|Rubble Ring skill
+天种第四附效|Fourth heaven-seed effect
+天种技|Heaven-seed skill
+天种技加黑龙炎|Heaven-seed skill plus black dragon flame
+印记加持|Boosted by a mark
+超阶（土系）|Super (earth)
+超阶防御|Super defence
+土系超然力|Earth transcendent power
+高阶以上|Advanced or above
+土系法阵|Earth array
+防具技（土系）|Armour skill (earth)
+古长城传承|Ancient Great Wall legacy
+古长城禁制|Ancient Great Wall ward
+古长城异变|Ancient Great Wall mutation
+初阶军用变式|Basic, military variant
+初阶进阶变式|Basic, improved variant
+中阶（指向他人）|Intermediate (cast on others)
+防御阵法（阶位未明）|Defence array (tier unclear)
+高阶防御变式|Advanced defence, variant
+超阶合击|Super, joint strike
+超阶防御变式|Super defence, variant
+超阶变式|Super, variant
+光系魔具|Light tool
+光系位移|Light movement
+禁咒级人物招式|Move of a forbidden-level character
+超阶（魔器提供魔能）|Super (powered by a magic device)
+光系（推定）|Light (inferred)
+光系|Light
+圣城天使之力|Power of a Holy City angel
+圣城阵法|Holy City array
+圣城大天使之力|Power of a Holy City archangel
+光系军团法阵|Light legion array
+城市防御大阵|City defence array
+城市结界|City barrier
+光系法阵|Light array
+圣城禁制|Holy City ward
+初阶（推定三级）|Basic (inferred level 3)
+初阶铺垫技|Basic, set-up
+植物系（特殊树种）|Plant (special tree seed)
+植物系防御|Plant defence
+植物系防御（推定）|Plant defence (inferred)
+植物系|Plant
+超阶（特殊木种）|Super (special wood seed)
+四十多人合击|Joint strike by over forty mages
+植物系变式|Plant, variant
+植物系身法|Plant movement
+超阶（推定）|Super (inferred)
+植物系秘术|Plant secret art
+圣城全城阵法|City-wide Holy City array
+超阶（诡异种子）|Super (strange seed)
+植物系用法|Use of plant magic
+初阶（四级起）|Basic (from level 4)
+高阶以上（黑暗物质）|Advanced or above (dark matter)
+中阶（暗脉强化）|Intermediate (Dark Vein boost)
+暗脉衍生|Derived from the Dark Vein
+暗影系|Shadow
+高阶加中阶组合|Advanced and intermediate combo
+高阶（暗脉强化）|Advanced (Dark Vein boost)
+黑暗物质衍生|Derived from dark matter
+超阶级威力|Super-level power
+黑暗物质能力|Dark-matter ability
+暗影系种子（黑暗物质）|Shadow seed (dark matter)
+诅影领域效果|Curse Shadow domain effect
+超阶晋升所得|Gained on reaching super tier
+高阶加黑暗物质|Advanced plus dark matter
+恶魔化时使用|Used in demon form
+暗脉加虚暗|Dark Vein plus void-dark
+禁咒级掌控|Forbidden-level control
+暗影剑技|Shadow sword skill
+暗影剑技（威压超阶）|Shadow sword skill (on par with super)
+暗影剑技（禁咒级对手）|Shadow sword skill (used by a forbidden-level enemy)
+圣裁院结界|Holy Tribunal barrier
+暗影加混沌（推定）|Shadow plus chaos (inferred)
+禁术|Forbidden art
+召唤物技|Summon's skill
+暗影系法阵|Shadow array
+圣城刑阵|Holy City execution array
+诅咒系（推定初阶）|Curse (inferred basic)
+超阶（祖家传承）|Super (Zu family legacy)
+诅咒系或心灵系（原文没写明）|Curse or mind (not stated)
+借体战技|Possession combat skill
+诅咒系|Curse
+石化异术|Petrifying art
+亡灵系主体能力|Core undead ability
+借外物|Using an outside object
+秘法、大型仪式|Secret rite, large ritual
+亡帝之力|Undead Emperor's power
+三系融合召唤|Three-element fusion summon
+亡灵系|Undead
+亡灵系加铁笔|Undead plus iron brush
+高阶（推定）|Advanced (inferred)
+人物特殊能力|Personal ability
+毒系（虫巫师）|Poison (insect sorcerer)
+毒系修行路线|Schools of poison magic
+治愈系（阶位未明）|Healing (tier unclear)
+帕特农神庙秘法|Parthenon Temple, secret art
+帕特农神女专属|Only for the Parthenon Goddess
+妖魔能力|Monster ability
+治愈系|Healing
+治愈系高阶以上|Healing, advanced or above
+中阶（推定）|Intermediate (inferred)
+祝福系|Blessing
+仪式|Ritual
+祝福系高阶以上|Blessing, advanced or above
+叶心夏的光明独角兽能力|Ability of Ye Xinxia's Light Unicorn
+圣城战阵口号|Holy City battle chant
+祝福系群法|Blessing group magic
+祝福或心灵系（推定）|Blessing or mind (inferred)
+神庙秘法|Temple, secret art
+神女专属|Only for the Goddess
+初阶（推定）|Basic (inferred)
+中阶以上陷阱|Trap, intermediate or above
+心灵系|Mind
+结界|Barrier
+心灵系法阵|Mind array
+心灵系（推定）|Mind (inferred)
+契约变体|Contract variant
+高阶（魔具或圣地加持）|Advanced (boosted by a tool or holy ground)
+超阶（第一座魔门）|Super (the first gate)
+超阶二级|Super level 2
+超阶顶端到禁咒级|Top super to forbidden
+契约兽能力|Contracted beast's ability
+通灵系特殊能力（无正式系别）|Special spirit-sight ability (no official element)
+初阶（需中境界精神力）|Basic (needs middle-realm mental strength)
+初阶蓄力型|Basic, charged type
+初阶变式（高精神境界）|Basic, variant (high mental realm)
+初阶加中阶组合|Basic and intermediate combo
+初阶念控的应用|Basic use of Mind Control
+空间系（阶位未明）|Space (tier unclear)
+初阶以上（意念用法）|Basic or above (use of willpower)
+中阶一级变式|Intermediate level 1, variant
+中阶变式（防御）|Intermediate, variant (defence)
+中阶防御|Intermediate defence
+空间系|Space
+空间系秘法|Space, secret art
+高阶顶端（大阵）|Top advanced (grand array)
+次元强者招式|Move of a dimensional master
+超阶象征|Super, symbol
+圣器技（空间系加霜）|Holy-relic skill (space plus frost)
+次元法神级|Dimensional god-mage level
+初阶（大范围）|Basic (wide area)
+高阶领域|Advanced domain
+高阶军团法|Advanced legion spell
+禁咒级对决中使用|Used in forbidden-level duels
+混沌系|Chaos
+禁咒级|Forbidden level
+禁咒级、神赋级|Forbidden level, divine-gift level
+法阵（推定混沌系）|Array (inferred chaos)
+法阵|Array
+混沌系法阵|Chaos array
+中阶叠加|Intermediate, stacked
+音系辅助|Sound support
+音系天赋能力|Sound talent ability
+恶魔化技能|Demon-form skill
+恶魔化加魔具|Demon form plus tool
+初阶融合|Basic fusion
+火加土|Fire plus earth
+雷加火|Lightning plus fire
+火加空间加混沌|Fire plus space plus chaos
+魔具合击|Tool combo
+火加召唤|Fire plus summoning
+召唤加雷|Summoning plus lightning
+禁咒级境界|Forbidden-level state
+伪禁咒|Pseudo-forbidden
+概念|Concept
+双领域叠加|Two domains stacked
+天生天赋|Inborn talent
+空间加混沌|Space plus chaos
+光系禁咒|Light forbidden
+火系禁咒|Fire forbidden
+见火系|See Fire
+禁咒前置|Step before forbidden
+冰系禁咒|Ice forbidden
+圣城最高禁咒|Highest forbidden curse of the Holy City
+冰系禁咒阵|Ice forbidden array
+水系禁咒阵|Water forbidden array
+未说明|Not stated
+禁咒专属|Forbidden only
+神赋|Divine gift
+神赋（听说）|Divine gift (hearsay)
+神赋级|Divine-gift level
+神赋（植物系）|Divine gift (plant)
+神庙传承|Temple legacy
+圣城军团法|Holy City legion spell
+骑士合击|Knights' joint strike
+守城结界|City-defence barrier
+防御阵|Defence array
+空间法阵|Space array
+学院大阵|Academy grand array
+水系法阵|Water array
+邪术|Evil art
+黑教廷秘器|Black Vatican secret device
+秘术|Secret art
+罹术|Calamity art
+器物秘术|Artefact secret art
+黑教廷秘术|Black Vatican secret art
+世家秘术|Family secret art
+家族大阵|Family grand array
+血族能力|Blood-clan ability
+兽化能力（金色圣火）|Beast-form ability (golden holy fire)
+魂种能力|Soul-seed ability
+魂种以上或天生|Soul seed or above, or inborn
+天种分级|Heaven-seed grades
+火系灵种（2.5 倍）|Fire spirit seed (2.5x)
+火系灵种|Fire spirit seed
+火系魂种（5 倍）|Fire soul seed (5x)
+火系魂种|Fire soul seed
+火系魂种（5.5 倍）|Fire soul seed (5.5x)
+火系天种|Fire heaven seed
+火系天种，后升大天种|Fire heaven seed, later a great heaven seed
+火系高阶火种|Fire high-grade fire seed
+雷系灵种（2 倍）|Lightning spirit seed (2x)
+雷系魂种（近 6 倍）|Lightning soul seed (nearly 6x)
+雷系天种|Lightning heaven seed
+天生冰系领域|Inborn ice domain
+冰系魂种|Ice soul seed
+冰系领域|Ice domain
+土系灵种|Earth spirit seed
+土系元素种|Earth element seed
+土系天种|Earth heaven seed
+天生附效|Inborn effect
+天种第三附效|Third heaven-seed effect
+风系灵种|Wind spirit seed
+风系魂种|Wind soul seed
+水系魂种|Water soul seed
+光系灵种|Light spirit seed
+光系魂种|Light soul seed
+光系天种|Light heaven seed
+植物系灵种|Plant spirit seed
+黑暗物质（胜过魂种）|Dark matter (better than a soul seed)
+雷系超然力|Lightning transcendent power
+火系超然力|Fire transcendent power
+混沌系超然力（未完成）|Chaos transcendent power (unfinished)
+暗影系超然力|Shadow transcendent power
+雷火超然力|Lightning-fire transcendent power
+超然力加法器|Transcendent power plus artefact
+水系超然力|Water transcendent power
+火系超然力（推定）|Fire transcendent power (inferred)
+次元系标准|Dimensional standard
+次元系|Dimensional
+盾魔具|Shield tool
+靴魔具|Boots tool
+铠魔具|Armour tool
+斗篷魔具|Cloak tool
+重铠魔具|Heavy armour tool
+守护魔具|Guard tool
+戒指|Ring
+盾魔具（推定）|Shield tool (inferred)
+靴魔具主动技|Boots, active skill
+护身魔器|Protective device
+黑龙套装界域|Black Dragon set, realm
+黑龙套装技|Black Dragon set, skill
+斩魔具|Slaying tool
+天生魂器|Inborn soul weapon
+魂火之剑|Soulfire sword
+炽火巨剑|Blazing greatsword
+重魔具|Heavy tool
+魔器|Magic device
+水系法器|Water artefact
+超然力法器|Transcendent artefact
+融合法器|Fusion artefact
+黑暗位面加持|Boost from the dark plane
+黑龙套装|Black Dragon set
+黑龙套装能力|Black Dragon set, ability
+一次性道具|Single-use item
+觉醒道具|Awakening item
+特殊魔物|Special magic item
+探查魔器|Detection device
+## 使用者|Users
+通用|General
+莫凡、东方烈（天赋）|Mo Fan, Dongfang Lie (talent)
+东方烈|Dongfang Lie
+曾广烈、莫凡|Zeng Guanglie, Mo Fan
+穆栩棉|Mu Xumian
+莫凡|Mo Fan
+莫凡、小炎姬、博瑞等|Mo Fan, Little Flame Belle, Borui and others
+莫凡（神火阎王）|Mo Fan (Divine-Fire Yama form)
+莫凡、小炎姬|Mo Fan, Little Flame Belle
+弗朗、莫凡|Fran, Mo Fan
+决斗对手|A duel opponent
+万迪|Wandi
+镇北关守军|Zhenbei Pass garrison
+曾广烈|Zeng Guanglie
+莫凡、奈尔孙|Mo Fan, Nelson
+极南征召队|Far South expedition
+莫凡（恶魔化）|Mo Fan (demon form)
+小炎姬|Little Flame Belle
+火法神|Fire God Mage
+汉娜、莫凡|Hannah, Mo Fan
+祝蒙、罗冕、莫凡|Zhu Meng, Luo Mian, Mo Fan
+海隆|Hylon
+赵京|Zhao Jing
+瑞迪（德国）|Reddy (Germany)
+莫凡与学生|Mo Fan and students
+宙斯等封号骑士|Titled knights such as Zeus
+奈尔孙|Nelson
+穆宁雪|Mu Ningxue
+韩寂|Han Ji
+朱杞|Zhu Qi
+穆婷颖|Mu Tingying
+裴历|Pei Li
+雨衣女子|The woman in the raincoat
+穆白|Mu Bai
+穆白、朱杞|Mu Bai, Zhu Qi
+狄克军佐|Officer Dick
+白豹|White Leopard
+侯泽|Hou Ze
+穆隐凤|Mu Yinfeng
+穆飞鸾|Mu Feiluan
+穆飞鸾、范宁（借用）|Mu Feiluan, Fanning (borrowed)
+范宁一方|Fanning's side
+法者白豹|White Leopard the Caster
+军方|The military
+军方阵法法师|Military array mages
+军队|The army
+张小侯|Zhang Xiaohou
+芬纳、萨斯|Fenna, Sass
+芬纳|Fenna
+斩空（黑影）|Zhankong (shadow)
+圣城法师团、穆宁雪等|Holy City mage corps, Mu Ningxue and others
+祖向天|Zu Xiangtian
+庞莱|Pang Lai
+猫眼叛军|Cat-Eye Rebels
+云上法师|Cloud mages
+黑教廷|Black Vatican
+童舟正|Tong Zhouzheng
+风系法师队、祖向天|Wind mage squad, Zu Xiangtian
+哲罗|Zheluo
+凡雪山|Fanxue Mountain
+莫凡与学员、叛军|Mo Fan and trainees, rebels
+风舰|Wind warship
+褐色叛军|Brown Rebels
+自由神殿成员|Members of the Temple of Liberty
+赵满延等|Zhao Manyan and others
+赵满延|Zhao Manyan
+赵满延、李敬宇等|Zhao Manyan, Li Jingyu and others
+皮诺尔、赵满延等|Pinor, Zhao Manyan and others
+金波特|Kimport
+黎灵|Li Ling
+南荣熙|Nanrong Xi
+阮姐姐|Sister Ruan
+广濑|Hirose
+朝赫|Zhao He
+艾琳|Irene
+萧院长|Dean Xiao
+狱中水法|A water mage in prison
+罗宋等|Luo Song and others
+岩石怪人|The rock man
+陆年、军法师等|Lu Nian, military mages and others
+冷青、卡索等|Leng Qing, Casso and others
+邵和谷|Shao Hegu
+林七辉一方|Lin Qihui's side
+岩氏法师|Yan family mages
+肖申|Xiao Shen
+莫凡、冷虎|Mo Fan, Leng Hu
+卡索|Casso
+瓦尼|Vani
+周冬浩|Zhou Donghao
+冷虎|Leng Hu
+卓纳|Zhuo Na
+葛雄|Ge Xiong
+审判员|An Enforcer
+文霞|Wen Xia
+文霞等五人|Wen Xia and othersand four others
+米奥斯|Mios
+彬蔚|Bin Wei
+彬蔚在场|With Bin Wei present
+薛木生、赵满延|Xue Musheng, Zhao Manyan
+军法师、猎人|Military mages, hunters
+乔森|Jorson
+狄克（学府联盟的光系法师）等|Dick (light mage of the college league) and others
+宋霞|Song Xia
+赵季、赵满延|Zhao Ji, Zhao Manyan
+托尼|Tony
+离曼、赵满延等|Li Man, Zhao Manyan and others
+光系法师|Light mages
+陈河|Chen He
+巴沙缪、朱校长等|Bashamiu, Principal Zhu and others
+光系超阶法师|Super-tier light mages
+金耀骑士|Golden Knights
+赵满延帮助莫凡|Zhao Manyan helping Mo Fan
+克野|Ke Ye
+曹小寒|Cao Xiaohan
+西哲|Xizhe
+法尔|Farr
+雷米尔|Remiel
+莎迦|Shajia
+圣城|Holy City
+米迦勒|Michael
+魔都|Magic City (Shanghai)
+古都军方|Ancient Capital military
+庄离风、牧奴娇|Zhuang Lifeng, Mu Nujiao
+牧奴娇|Mu Nujiao
+暗处偷袭的女法师|A female mage attacking from hiding
+石少菊|Shi Shaoju
+岳棠心|Yue Tangxin
+牧奴娇、菁菁|Mu Nujiao, Jingjing
+望月千熏|Mochizuki Chikaoru
+南珏|Nan Jue
+望月千熏、南荣倪|Mochizuki Chikaoru, Nanrong Ni
+南荣倪|Nanrong Ni
+芍雨|Shaoyu
+程英|Cheng Ying
+佐薇|Zoe
+巴沙缪|Bashamiu
+赤松猎人团|Red Pine Hunters
+布兰妾|Bulanqie
+叶梅|Ye Mei
+雀衣阿公|Grandpa Queyi
+圣城军团|Holy City legion
+莫凡、唐月|Mo Fan, Tang Yue
+莫凡、罗冕|Mo Fan, Luo Mian
+唐月、莫凡|Tang Yue, Mo Fan
+贾振龙、莫凡|Jia Zhenlong, Mo Fan
+许明聪、莫凡|Xu Mingcong, Mo Fan
+艾伦、莫凡|Allen, Mo Fan
+卑匠、莫凡|Beijiang, Mo Fan
+卑匠传给莫凡|Passed from Beijiang to Mo Fan
+明步松|Akibe Matsu
+莫凡、卑匠|Mo Fan, Beijiang
+阿莎蕊雅|Asha'ruiya
+莫凡、影裔王|Mo Fan, the Shadow-Kin King
+圣裁院|The Holy Tribunal
+卑匠|Beijiang
+红衣九婴、莫凡|Red-Robed Nine Infants, Mo Fan
+苏鹿|Su Lu
+影裔长者（莫凡召唤）|Shadow-Kin Elder (summoned by Mo Fan)
+圣影康纳|Holy Shadow Connor
+米迦勒、圣城|Michael, Holy City
+朝赫、罗冕、鬼妇|Zhao He, Luo Mian, Ghost Woman
+史瑞夫、恶犬类召唤物|Shreve, hound summons
+艾江图、贝利、白布人鬼妇|Ai Jiangtu, Bailey, White-Cloth Ghost Woman
+叶心夏|Ye Xinxia
+莫凡（影裔长者附身）|Mo Fan (possessed by the Shadow-Kin Elder)
+奥霍斯诅咒系学员|A curse student of Alps-Ohos
+犬男的地狱犬|The Dog Man's hellhound
+潘西|Pansy
+米奥斯、史瑞夫、方谷等|Mios, Shreve, Fang Gu and others
+史瑞夫一方|Shreve's side
+黑教廷、米奥斯、九幽后等|Black Vatican, Mios, the Nine-Netherworld Empress and others
+褐色叛军的亡灵法师|Undead mage of the Brown Rebels
+林康|Lin Kang
+斩空（亡帝）|Zhankong (Undead Emperor)
+黑教廷杀手|Black Vatican assassin
+赛义德|Sayed
+罗教授|Professor Luo
+祖吉明|Zu Jiming
+洋介|Yosuke
+石千寿|Shi Qianshou
+超阶毒系法师|A super-tier poison mage
+红魔陆昆|Red Demon Lu Kun
+安卡曼（虫巫师）|Ankaman (insect sorcerer)
+苏小洛、石千寿|Su Xiaoluo, Shi Qianshou
+叶心夏等|Ye Xinxia and others
+叶心夏、南荣倪|Ye Xinxia, Nanrong Ni
+佩丽丝、南荣倪|Peris, Nanrong Ni
+关溪溪|Guan Xixi
+叶心夏（帕特农神魂）|Ye Xinxia (Parthenon divine soul)
+韩寂、庄越等|Han Ji, Zhuang Yue and others
+海王骷髅|The Sea King Skeleton
+治愈系法师|A healing mage
+帕特农神庙|Parthenon Temple
+帕特农女贤者|Parthenon sage
+帕特农神庙殿母等|The Parthenon Temple Mother and others
+南荣倪、叶心夏|Nanrong Ni, Ye Xinxia
+叶心夏、光明独角兽|Ye Xinxia, the Light Unicorn
+圣城法师|Holy City mages
+殿母帕米诗|Temple Mother Pamishi
+叶心夏、丁雨眠|Ye Xinxia, Ding Yumian
+蒋少絮|Jiang Shaoxu
+丁雨眠、蒋少絮|Ding Yumian, Jiang Shaoxu
+国府赛对手|A World College Tournament opponent
+白布人鬼妇|White-Cloth Ghost Woman
+德国队心灵系法师|The German team's mind mage
+丁雨眠|Ding Yumian
+敌方心灵系能力|An enemy mind mage
+北欧圣熊一方|The Nordic Holy Bear side
+灵隐老僧|The old monk of Lingyin
+阿帕丝等|Apase and others
+范宁|Fanning
+莫凡、江昱等|Mo Fan, Jiang Yu and others
+陆正河（幽纹暴狼）、莫凡（小炎姬）|Lu Zhenghe (Dark-Stripe Wolf), Mo Fan (Little Flame Belle)
+乌纳斯、蓝蝙蝠等|Unas, Blue Bat and others
+江昱（银铠巨犀）、莫凡（白狼群）|Jiang Yu (Silver-Armoured Rhino), Mo Fan (white wolf pack)
+江昱|Jiang Yu
+莫凡、江昱、庞莱|Mo Fan, Jiang Yu, Pang Lai
+未出场|Never shown
+艾江图、莫凡|Ai Jiangtu, Mo Fan
+莫凡、艾江图|Mo Fan, Ai Jiangtu
+海蒂|Heidi
+莫凡、海蒂|Mo Fan, Heidi
+紫鬼|Purple Ghost
+莫凡、冷猎王|Mo Fan, Hunter King Leng
+空间法师|Space mages
+艾江图|Ai Jiangtu
+艾江图、莫凡、海蒂|Ai Jiangtu, Mo Fan, Heidi
+鬼济|Guiji
+古都军方空间法师、空间法师团|Ancient Capital military space mages, space mage corps
+耀庭、金耀骑士、莫凡、南荣世家瘦老|Yaoting, Golden Knights, Mo Fan, the thin elder of the Nanrong family
+沙利叶（圣牙法杖）|Sariel (Holy Fang staff)
+圣裁法师|Holy Tribunal mages
+沙利叶|Sariel
+海蒂、莫凡|Heidi, Mo Fan
+撒朗一方（山峰之尸上的人）|Salan's side (the person on the mountain corpse)
+混沌系军团、莫凡|Chaos legion, Mo Fan
+幸存学生一方|The surviving students
+洛欧夫人|Madam Luo'ou
+洛欧夫人、莫凡|Madam Luo'ou, Mo Fan
+鹰翼少黎|Eagle-Wing Shaoli
+迪拜云上法师|Dubai cloud mages
+苏鹿手下|Su Lu's men
+古埃及、帕特农|Ancient Egypt, Parthenon
+南珏、海蒂|Nan Jue, Heidi
+南珏、傅英|Nan Jue, Fu Ying
+海蒂等|Heidi and others
+聂冷山|Nie Lengshan
+梅若拉|Merola
+音系法师|Sound mages
+火法神（魔都）|Fire God Mage (Magic City)
+克野、圣城|Ke Ye, Holy City
+米迦勒、莫凡|Michael, Mo Fan
+黑发黑须的军首|The black-bearded army chief
+萧院长、莫凡|Dean Xiao, Mo Fan
+莫凡、灵隐老僧等|Mo Fan, the old monk of Lingyin and others
+番外女性角色|A woman in the epilogue
+番外|Epilogue
+禁咒法师|Forbidden mages
+西蒙斯|Simmons
+欧洲一名光系禁咒法师|A European light forbidden mage
+海隆、帕特农封号骑士|Hylon, titled Parthenon knights
+军法师|Military mages
+边疆军法师|Frontier military mages
+联邦军、叛军|Federation army, rebels
+褐色叛军冰系部队|Ice unit of the Brown Rebels
+混沌系军团|Chaos legion
+空间系法师|Space mages
+圣城法师团|Holy City mage corps
+各大城市|Major cities
+叶梅等|Ye Mei and others
+撒朗、北欧圣熊等|Salan, Nordic Holy Bear and others
+明珠学府|Pearl Institute
+凡雪山一方|Fanxue Mountain side
+黎凯风|Li Kaifeng
+穆氏一方|The Mu family side
+撒朗|Salan
+奥霍斯圣学府、虫巫师|Ohos Holy College, insect sorcerer
+秦羽儿、穆宁雪|Qin Yu'er, Mu Ningxue
+穆氏|Mu family
+蓝蝙蝠|Blue Bat
+红衣九婴|Red-Robed Nine Infants
+图尔斯世家|Tulus family
+岩氏|Yan family
+聂东（吸血鬼）|Nie Dong (vampire)
+博拉（吸血鬼）|Bola (vampire)
+柳茹（吸血鬼）|Liu Ru (vampire)
+柳茹|Liu Ru
+杨格尔|Younger
+魂种拥有者|Holders of a soul seed
+天种拥有者|Holders of a heaven seed
+莫凡等|Mo Fan and others
+俞师师|Yu Shishi
+贾振龙|Jia Zhenlong
+唐月|Tang Yue
+灼原所得|Obtained in the Scorched Plains
+莫凡（小炎姬淬炼）|Mo Fan (refined by Little Flame Belle)
+小炎姬、莫凡|Little Flame Belle, Mo Fan
+吴苦|Wu Ku
+赵季|Zhao Ji
+穆方舟|Mu Fangzhou
+望月千熏（另一朵归其兄长）|Mochizuki Chikaoru (her brother has the twin)
+祝蒙|Zhu Meng
+狄克|Dick
+2753 章的水系对手|The water mage of ch. 2753
+一位大将军|A great general
+东方明|Dongfang Ming
+瑞迪|Reddy
+蓝星骑士|Blue Star Knight
+远鹰|Yuan Ying
+次元系法师|Dimensional mages
+宇昂|Yu Ang
+小峰|Xiaofeng
+明珠学府学员|Pearl Institute students
+萧院长所赠|Gift from Dean Xiao
+国府学员|National team members
+黑教廷女执事|Black Vatican deaconess
+李俊巍|Li Junwei
+灵灵|Lingling
+明聪|Mingcong
+阿莎蕊雅、黑暗剑主|Asha'ruiya, the Dark Sword Lord
+穆白、萧院长介绍|Mu Bai, introduced by Dean Xiao
+日本队女法师|A female mage of the Japanese team
+吴苦、赵满延|Wu Ku, Zhao Manyan
+冯州龙、莫凡|Feng Zhoulong, Mo Fan
+撒朗等|Salan and others
+觉醒者|The newly awakened
+阿尔卑斯学府|Alps Institute
