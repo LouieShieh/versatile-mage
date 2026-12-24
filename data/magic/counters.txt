@@ -1,0 +1,36 @@
+## 系与系之间|Element against element
+火系|Fire|克|beats|植物系|Plant|植物碰到火转眼就烧成灰；校园对战里有人反过来利用这一点，把植物当燃料放大火势|Plants burn to ash at once; one team even used that, feeding plants to the fire to make it bigger|256,1087,1655|火.{0,25}(克制|更克).{0,6}(植物|木)
+冰系|Ice|克|beats|植物系|Plant|义务教育就会教的常识；火比冰更克植物|Taught in basic schooling; fire is even better at it|1087|冰系克制植物系
+水系|Water|克|beats|火系|Fire|水系防御对火特别有效；大雨会减弱火势|Water defences work especially well on fire, and rain weakens flames|133,562,1906,2373|水饶之盾抵挡中阶火系|水克制火|大雨.{0,20}火
+火系|Fire|互克|is in mutual counter with|冰系|Ice|谁强谁赢：凡火会被灵冰克制，更强的火又会反过来克冰|The stronger one wins: ordinary fire loses to spirit ice, but a stronger fire turns the tables|259,1052,1260,1959|(火|冰).{0,60}克制
+土系（岩系）|Earth (Rock)|克|beats|雷系|Lightning|雷穿不透岩体，也没法在岩体里传导|Lightning can neither pierce rock nor travel through it|421,1561,1594,1782,1959,2232|(岩|土).{0,20}(克制|克星|克).{0,12}雷|雷.{0,45}克星|雷本就受土克
+雷系|Lightning|穿透|pierces|铠甲、水系防御|armour and water defences|雷最擅长穿透铠甲，也能直接穿过水；除非遇上属性克制|The best element at piercing armour and water, unless it meets its counter|133,1096|直接穿过水|穿击铠衣
+冰系|Ice|疑似克|may beat|土系（岩系）|Earth (Rock)|505 章说冰系对岩系比较克制，2427 章又说土系克制冰系，见第五部分|Ch. 505 says ice counters rock, ch. 2427 says earth counters ice; see part 5|505,2427|冰系对她岩系|土系克制冰系
+植物系|Plant|克|beats|土系|Earth|由 2606 章“你的土将不惧植物”反推出来，只有这一处|Inferred from a single line in ch. 2606|2606|土将不惧植物
+光系|Light|克|beats|暗影系|Shadow|强光下没有影子，遁影、巨影钉都很难施展；光耀能照出隐身的人|No shadows under strong light, so Shadow Escape and Shadow Nail fail; light also reveals the hidden|426,1094,1569,1959|(光|暗影).{0,40}(克制|克星)
+光系、心灵系|Light and Mind|破解|can undo|诅咒系|Curse|火系、暗影系都解不了诅咒，要靠心灵系或光系|Fire and shadow cannot lift a curse; mind or light magic can|129|心灵系或者光系
+音系|Sound|克|beats|心灵系|Mind|原文直接说“音系是最克制心灵系的”；也用来打断心灵系启动的魔器|Stated outright in the text; also used to interrupt a mind mage's magic tool|1078,1130|音系是最克制|音系了
+心灵系|Mind|克|beats|毁灭系法师（火、雷等）|destruction mages (fire, lightning)|单挑几乎无敌，能让同阶法师一个技能都放不出来；弱点是很难同时锁定两个以上的人（2659）|Nearly unbeatable one on one; its weakness is locking on to more than one person (ch. 2659)|853,1099,1114,1116,2659|心灵.{0,60}(无敌|克星|克制)|克星
+混沌系|Chaos|克|beats|毁灭系法师|destruction mages|把打来的魔法加强后反弹回去；但对以身体为着力点的冲撞技没用|Returns spells stronger than they came, but cannot turn attacks delivered with the body|1137|混沌
+防御型法师|Defence mages|克|beats|毁灭系法师|destruction mages|靠防御拖到对方魔能耗尽|They outlast the attacker's magic power|1110,1137|毁灭法师|防御类
+祝福系|Blessing|对立|opposes|黑暗物质|dark matter|白魔法和黑暗物质完全对立|White magic and dark matter are complete opposites|2601|祝福系是白魔法
+毒系|Poison|阻碍|blocks|治愈系|Healing|伤口带毒时，治愈魔法难以起效|Poisoned wounds resist healing|299|毒
+风系|Wind|化解|disperses|毒粉、毒虫|poison powder and insects|风能吹散毒蜂、挡住毒粉；反过来，毒也能藏在风里|Wind scatters venom bees and powder, though poison can also ride the wind|808,1057|风
+## 对怪物和特殊目标|Against monsters and special targets
+光系|Light|克|beats|亡灵、黑暗生物、吸血鬼|undead, dark creatures, vampires|吸血鬼不怕太阳，怕的是光系魔法|Vampires do not fear the sun; they fear light magic|441,449,587,1609,2079|光.{0,40}(克星|克制|震慑|克暗|黑暗)
+光系|Light|唯一有效|is the only thing that works on|幽灵|ghosts|幽灵没有身体，对光系以外的元素魔法免疫|Ghosts have no body and ignore every element but light|1145|对除光系之外
+冰系|Ice|最克|is best against|亡灵|undead|亡灵身体结构简单，冻住就动不了；其次是植物系|Simple bodies are easily frozen solid; plant magic is second best|859,1144|冰系(最)?克制
+雷系|Lightning|克|beats|骷髅|skeletons|骨头又硬又脆，怕雷电的震荡；但没有肌肉的亡灵不会被麻痹（1584）|Hard brittle bones shatter under the shock, but undead without muscle cannot be numbed (ch. 1584)|682,1584|骷髅是惧怕雷电|没有肌肉
+火系|Fire|有一定克制|partly beats|亡灵|undead|高温能烧掉木乃伊一类的亡灵|Heat can burn away mummies and the like|914|烈火对亡灵
+烈霞之炎（火系魂种）|Sunset Blaze (fire soul seed)|克|beats|虫群|insect swarms|能点燃虫甲并一只传一只，尘暴魔蜢、殷蝎虱子都怕它；番外的金属壳龙蝗除外|Ignites shells and spreads from bug to bug; the metal-shelled dragon locusts of the epilogue resist it|1226,1237,1498,2561,番12|克星
+冰系|Ice|克|beats|蛇类|snakes|冷血动物怕冷；但也遇到过能反过来冰冻人的蛇（1537）|Cold-blooded prey, though one snake freezes people instead (ch. 1537)|1533,1537|冰系法师
+植物系|Plant|以柔克刚|overcomes by softness|泰坦巨人|titans|柔韧的藤木能缠住靠蛮力的巨人|Supple vines tie down giants that rely on brute strength|2142|以柔克刚
+混沌裂痕|Chaos rifts|无视|ignore|鳞甲、厚皮|scales and thick hide|裂空箭这类次元力量能无视绝大多数鳞甲|Dimensional force such as the rift arrows ignores most natural armour|2857|无视绝大多数鳞甲
+## 会改变克制的条件|What can change a counter
+元素强弱|Element strength|改变|changes|克制结果|the outcome|克制看谁更强，强的一方会绝对压制弱的一方|Counters depend on strength; the stronger element dominates|1260|克制在于哪一方要更强
+领域、禁界|Domains and forbidden zones|压制|suppress|其他系魔法|other elements|魂种带来的领域会加强自己、削弱别系；再碰上属性相克，莫凡的火系曾被削掉四到五成|A domain strengthens its own element and weakens others; combined with a counter it once cut Mo Fan's fire by 40–50%|990,2103|领域
+昏明黎暗界域|Realm of Dusk and Dawn|颠倒|reverses|克制关系|counters|火反过来克冰和水，暗反过来压光，土不再怕植物|Fire beats ice and water, dark beats light, earth no longer fears plants|2606,2614|颠倒
+目标沾水|Wet targets|加强|strengthen|雷系|Lightning|湿身更容易导电；大雨和洪水里雷会乱传，容易误伤|Wet bodies conduct better, but in rain and floods lightning spreads and may hurt bystanders|348,1894|导电|传递
+雷系抗性|Lightning resistance|吸收|absorbs|雷系攻击|lightning attacks|暴君领域里的莫凡能把打来的雷吸收，再一口气放出去|Inside the Tyrant domain Mo Fan absorbs lightning and releases it all at once|1121,1137|吸收
+暗脉|Dark Vein|抵消|cancels|光系压制|suppression by light|黑暗之力在体内流动，强光下也能用影墨|Dark power flows inside the body, so some shadow magic still works in full light|1959|黑暗之脉
+元素反应|Elemental reactions|变克为用|turn counters into combos|雷加火、火加水等|lightning + fire, fire + water|番外里莫凡先挂雷再上火打出“超载”，用火蒸水打出“蒸发”|In the epilogue Mo Fan combines lightning and fire into "Overload" and fire and water into "Vaporise"|番3|超载|蒸发

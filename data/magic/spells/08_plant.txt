@@ -1,0 +1,36 @@
+@植物系|Plant
+> 植物系需要“生长”的铺垫，时间越久越强；火系克制木系（1655）。| Plant magic needs time to grow and gets stronger the longer it is prepared; fire counters it (ch. 1655).
+## 初阶：藤变
+藤变·缠绕|Vine Shift: Entangle|初阶一级|目标脚下长出带倒钩刺的藤蔓，把它缠住；属于陷阱类技能|Barbed vines sprout underfoot and hold the target; a trap-type spell|庄离风、牧奴娇|161,261|藤[变蔓].{0,2}缠绕
+藤蔓·鞭挞|Vine Lash|初阶（推定二级）|藤须像鞭子一样抽打，再顺势捆住后腿|A tendril whips the target and then ties its legs|牧奴娇|275
+魔藤·勒身|Demon Vine: Constrict|初阶（推定三级）|青色魔藤极快地缠上全身并锁死|Green vines race up the whole body and lock it|暗处偷袭的女法师|491
+魔藤·束缚|Demon Vine: Bind|初阶（推定三级）|藤蔓编成坚韧绳索，绊住大型尸物的双腿|Tough ropes of vine tangle the legs of a large undead|石少菊|524,574|魔藤.{0,2}束缚
+魔藤·生长|Demon Vine: Grow|初阶铺垫技|用魔法催化埋在土里的魔藤幼苗，先铺满场地|Speeds up buried seedlings to cover the field first|岳棠心|855
+魔藤·追袭|Demon Vine: Pursue|初阶|长成的魔藤一起追击目标|Every grown vine chases the target at once|岳棠心|855
+## 中阶：坤之林
+坤之林·囚牢|Forest of Earth: Prison|中阶|瞬间长出大片藤蔓、灌木、荆棘，把一群人困在丛林里；在植物铺垫过的土地上威力更强|A thicket of vine, shrub and thorn imprisons a whole group; stronger on ground already seeded|牧奴娇、菁菁|167,255,279,855|坤之林
+叶舞|Leaf Dance|植物系（特殊树种）|锋利如刀的树叶成片飞舞，切碎木乃伊的铁肌|Razor leaves whirl over an area and shred iron-hard mummies|牧奴娇|1145
+花骨裹盾|Flower-Bud Shield|植物系防御|桔梗花的五片棱盾花瓣合拢成一人高的花苞；雷电的摧毁和麻痹都不起作用|Five petals close into a man-high bud; lightning neither breaks it nor numbs the caster|望月千熏|783
+莹木之盾|Glowing Wood Shield|植物系防御（推定）|发光木盾挡在身前，被统领一撞即碎|A shining wooden shield, broken by a commander's charge|南珏|730
+## 高阶：鬼木手
+鬼木手|Ghost-Wood Hand|高阶|地面毫无征兆地伸出巨大鬼木，拍打、刺穿、拖拽；形态随灵种、魂种不同而变，会自主攻击靠近的敌人|Huge wooden hands burst from the ground without warning; the form varies with the caster's seed, and they attack on their own|望月千熏、南荣倪|707,787,940
+鬼木须|Ghost-Wood Tendril|高阶|四五道鬼木手同时朝锁定位置拍打|Several ghost-wood limbs strike one spot together|南荣倪|922,1053
+鬼木陷阱|Ghost-Wood Trap|高阶|岩石碎裂，粗壮鬼木像手臂一样把一群人死死按住|Limbs break through rock and pin a group down|牧奴娇|1228
+食人鬼花|Man-Eating Ghost Flower|高阶变式|韩寂的鬼木手：弹出一粒种子，两秒后开成小山般的黑色巨花，一口吞下两三百只亡灵|Han Ji's version: one flicked seed becomes a hill-sized black flower that swallows 200–300 undead|韩寂|655,656,787|巨花|花骨|食人鬼花
+吞溺花|Drowning Flower|高阶变式|暗红色喇叭巨花从脚下吞人，用腐蚀液淹溺|A dark red trumpet flower swallows the target and drowns them in acid|芍雨|1325
+食人葵|Man-Eating Sunflower|植物系|青色光点落处长出食人葵，专从死角咬人；胃壁很厚，被吞越久越虚弱|Sunflowers sprout where specks land and bite from blind spots; the longer inside, the weaker the prey|程英|1356
+食人花|Man-Eating Flower|高阶以上|范围超过百米的巨花从地下张口合拢|A flower over 100 m wide opens under the target and snaps shut|佐薇|708,1545
+## 超阶与特殊木种
+魔牙|Demon-Fang Wood|超阶（特殊木种）|带倒钩的尖木从任意方向高速刺出，能穿透岩石，还能排成一排防御；被三魂火腾蛟烧穿|Hooked wooden spikes strike from any direction, pierce rock and can form a wall; burned through by three-soul fire|巴沙缪|1652,1655
+青须木·龙须菊索阵|Dragon-Beard Chrysanthemum Cable Array|四十多人合击|成百上千条青木须从花丛窜出，像吊桥钢索一样定住泰坦巨人|Over forty mages send up hundreds of fibres like bridge cables that pin a titan|赤松猎人团|2142|龙须菊索阵
+禁足草|No-Step Grass|植物系|撒下的魔草铺满地面，谁动攻击念头就把谁捆住拖进土里|Scattered grass covers the ground and drags under anyone who intends to attack|布兰妾|1516
+叶缚甲|Leaf-Bind Armour|植物系变式|用内侧开刃的叶片给敌人“穿上”一件甲，越挣扎伤得越重|Dresses the enemy in leaves bladed on the inside; struggling cuts deeper|穆白|2182
+狂藤魔绳|Mad-Vine Rope|植物系变式|像缝合伤口一样穿编魔绳，不用超阶就困杀对手|Woven like surgical stitches to trap a foe without super-tier magic|穆白|2315
+移花换木|Swap Flower for Wood|植物系身法|本体换成一支花藤，敌人碰到时花藤旋转放出花刃反杀|The caster is replaced by a flowering vine that spins out blades when touched|叶梅|2777
+万木穿心|Ten Thousand Trees Pierce the Heart|超阶（推定）|无数坚木横向飞出，把冰斧海牛兽钉穿|Countless trunks fly sideways and nail a frost sea-cow through its armour|牧奴娇|2834
+邪木古藤|Evil Ancient Vine|超阶以上|古藤拧成山峰般的木龙之爪，一击拍碎赵满延十三颗水佛珠|Vines twist into a mountain-sized dragon claw that shatters all thirteen of Zhao Manyan's water beads|赵京|2663
+木铠树人|Wood-Armoured Giant|植物系秘术|古老木铠膨化成与山齐平的树人，施法者像心脏一样坐在胸膛；被重明神火焚毁|Ancient wood armour swells into a mountain-high tree giant with the caster as its heart; burned down by divine fire|雀衣阿公|2760,2761
+封魔梵葵|Demon-Sealing Sunflower|圣城全城阵法|以圣城街道为根茎的巨型花阵，不断剥夺斩空的亡灵气数，花蕊放出星剑厉芒|A city-sized flower array that drains the undead lord's power|圣城军团|2083,2085,3195,3196|梵葵
+灾降|Calamity Descent|超阶（诡异种子）|种子入土后天空变红，一颗颗红色流星砸落|A strange seed turns the sky red and brings down meteors|赵京|2693
+花刃|Petal-Blade Strangle|植物系|身体化成花藤，被碰到就旋转放出花刃风暴|The body turns into a flowering vine that spins out blades when touched|叶梅|2777|花刃
+藤网|Vine-Net Camp|植物系用法|藤蔓在空中铺网，供队伍扎营|Vines spread a net in mid-air for a camp|军方|2463|藤网

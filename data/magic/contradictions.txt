@@ -1,0 +1,21 @@
+## 名字写法不一|Spelling variants
+烈拳·地煞|地刹（主要在 234–278 章）、地煞（278 章起）|用“地煞”|Two spellings of the ground level of Blazing Fist; the later one is far more common|278,2353
+寂雷死光|寂雷死光（19 章）、寂灭死光（7 章）|用“寂雷死光”|"Silent Thunder" 19 chapters, "Silent Annihilation" 7|955,1118
+光落漫丈|光落漫丈（先出现，14 章）、光落曼丈（18 章）|用“光落漫丈”|Two spellings, 14 and 18 chapters|340,948
+水华天幕|水华天幕（38 章）、水花天幕（18 章）|用“水华天幕”|Two spellings, 38 and 18 chapters|633,271
+圣绝|圣绝（20 章）、圣决（2 章）|用“圣绝”|Two spellings, 20 and 2 chapters|645,599
+圣绝·审魔剑|审魔剑（22 章）、审之剑（1 章）|用“审魔剑”|Two names for the same sword, 22 and 1 chapters|599,645
+千叶刃·屠风斩|千叶刃-屠风斩、泯风千刃-屠风斩|用“千叶刃·屠风斩”|The parent spell is named differently in ch. 651|651,1030
+岩浆拳河|岩浆拳河（3 章）、溶浆拳河（8 章）|用“岩浆拳河”|Two spellings, 3 and 8 chapters|2351,2355
+霆默之手|霆默之手（8 章）、默霆之手（2 章）|用“霆默之手”|Two spellings, 8 and 2 chapters|1481,1255
+雷罚天惩·十二禁戒|十二戒禁、十二禁戒（各 1 章）|用“十二禁戒”|Word order differs|2418,2491
+雷印·雷场|雷场、雷印力场、雷印立场|用“雷场”|Three spellings|348,513,1147
+天诛九锁|天诛九锁、天蛛九锁|待定，网状锁链更像“天蛛”|"Heaven's Verdict" or "Heavenly Spider"; the web shape suits the latter|2068,2070
+血饮邪风|血饮邪风、饮血邪风，同一章里两种都有|待定|Both word orders, even within one chapter|2079,2084
+水御·化解|水域·解化（46）、水御·化解（58）|用“水御·化解”|An early chapter writes it differently|46,58
+浩劫水啸|浩劫水啸（12 章）、海皇水啸、浩劫海啸（各 1 章）|用“浩劫水啸”|Three names, 12, 1 and 1 chapters|645,1076,1188
+## 设定对不上|Setting conflicts
+高阶有多少颗星子|377 章写一个星座 243 颗；664 章起都是 343 颗|用 343（7×7×7，和初阶 7、中阶 49、超阶 2401 正好成倍）|243 stars in ch. 377, 343 everywhere later; 343 fits the ×7 pattern|377,664,2279
+冰系和土系谁克谁|505 章：冰霜能连岩石一起冻住，冰克岩；2427 章：“土系克制冰系”|待定|Ice beats rock in ch. 505, earth beats ice in ch. 2427|505,2427
+黑魔法有几个系|第 1 章只列三个：亡灵、诅咒、暗影；后来毒系也算黑魔法|算四个，加上毒系|Three elements in ch. 1; poison is counted later|1,1750,2205
+虚暗刑场是不是超阶|1935 章标题写“超阶虚暗刑场”；1937 章说它靠暗月凝晶成形，还算不上真正的超阶魔法|当作借外力的超阶级技能|The title of ch. 1935 says super tier; ch. 1937 says it is not truly one|1935,1937

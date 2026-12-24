@@ -1,0 +1,83 @@
+@火系|Fire
+## 正统技能
+火滋·灼烧|Fire Burst: Scorch|初阶一级|命中后点燃表面，持续燃烧；也可落在脚边当护身火圈|Ignites the surface it hits and keeps burning; can be dropped at the feet as a fire ring|通用|17,47,80
+火滋·焚骨|Fire Burst: Bone Burn|初阶二级|火从目标体内烧出来，单体持续伤害强；鳞甲太厚就烧不进去|Fire erupts from inside the target; strong single-target burn, stopped by thick scales|通用|47,49,193
+火滋·爆裂|Fire Burst: Blast|初阶三级|火团炸开，范围爆破加击飞，可延迟引爆|Fireball explodes for area damage and knockback; can be detonated on command|通用|49,60,81
+烈拳·轰天|Blazing Fist: Skyburst|中阶一级|把火焰凝在拳上直线轰出，中阶里破坏力数一数二|Flames gathered on the fist and punched out in a straight line; among the hardest-hitting intermediate spells|通用|127,131,194
+烈拳·地煞|Blazing Fist: Earth Fury|中阶二级|拳砸地面，火焰沿地表冲到目标脚下喷发，会持续燃烧一段时间（原文也写作“地刹”）|Punch the ground; fire runs along the surface and erupts under the target, then keeps burning|通用|234,278,426|地刹
+烈拳·九宫|Blazing Fist: Nine Palaces|中阶三级|九道火柱按九宫排列同时喷发，中间被火团填满，大范围毁灭|Nine fire pillars erupt in a 3x3 grid with flames filling the gaps; wide-area destruction|通用|131,371,426
+烈拳·九蛟|Blazing Fist: Nine Flood Dragons|中阶四级（精魄强化）|九条蛟龙状火柱呈扇形喷出，威力不逊于高阶火系魔法|Nine dragon-shaped pillars fan outward; as strong as an advanced fire spell|莫凡、东方烈（天赋）|621,622,633|九蛟
+烈拳·炎龙|Blazing Fist: Flame Dragon|中阶（九蛟之上的层次）|九蛟合一，化成一条炎龙横冲直撞|The nine dragons merge into one charging flame dragon|东方烈|923
+天焰葬礼·焰雨|Skyfire Burial: Flame Rain|高阶一级|火雨从天而降，铺成持续燃烧的火海；范围极广，打单个统领级目标不算最强|A rain of fire that leaves a lasting sea of flames; huge area, weaker against a single strong target|通用|651,734,935,1168|天焰葬礼
+天焰葬礼·地狱火|Skyfire Burial: Hellfire|高阶二级|改为一颗巨大的地狱火石从天砸下，威力比焰雨强数倍（也写作“地狱火石”）|One giant hellfire boulder crashes down; several times stronger than Flame Rain|通用|1114,1160,1168
+天焰葬礼·千瓣焰花|Skyfire Burial: Thousand-Petal Bloom|高阶三级|天空开满火焰之花，上千火瓣像流星雨一样砸下|Fire flowers fill the sky and thousands of petals fall like a meteor shower|曾广烈、莫凡|1266,1469
+炎狱之门·熔脉|Gate of Flame Hell: Magma Vein|超阶|两扇炎门在目标两侧打开，蓝色熔火对冲夹击；开门位置不受限制|Two gates open on either side of the target and streams of blue magma collide in the middle; gates can open anywhere|穆栩棉|1468,1469|炎狱之门
+熔岩门图·红瀑|Lava Gate: Red Falls|超阶|空中打开烈焰门图，几万吨熔浆像瀑布一样冲下|A flaming gate opens in the sky and pours down a waterfall of lava|莫凡|2210
+天火图|Skyfire Diagram|超阶|火系星宫化成巨大火图，引出火山般的熔浆柱；小炎姬也会用|A palace-tier diagram that unleashes volcanic lava columns; Little Flame Belle can cast it too|莫凡、小炎姬、博瑞等|2184,2343,2351
+天火图·岩浆拳河|Skyfire Diagram: Lava Fist River|超阶（莫凡自创打法）|把整张天火图用拳打出，熔浆成河冲向一条线，过后还会留下熔浆封路（也写作“溶浆拳河”）|The whole diagram is punched out as a river of lava that also blocks the path afterwards|莫凡|2351,2352,2396|[熔溶]浆拳河
+炼狱·九火瀑|Purgatory: Nine Fire Falls|超阶|九道火瀑从云层高度浇灌而下|Nine firefalls pour down from cloud height|莫凡（神火阎王）|2371
+## 衍生与个人打法
+陨拳|Meteor Fist|中阶衍生|小炎姬附体后的烈拳，像流星一样高速贯穿，威力超过四级烈拳|Blazing Fist cast while fused with Little Flame Belle; flies like a meteor and pierces, stronger than tier-4 Blazing Fist|莫凡|596,597,632
+飞翼陨拳|Winged Meteor Fist|中阶衍生|借火翼喷射冲刺，人随拳到，威力超过天焰葬礼|Fire wings launch the caster together with the punch; stronger than Skyfire Burial|莫凡|917,975,1074
+火翼飞拳|Fire-Wing Flying Fist|中阶衍生|裹着火焰连续冲撞开路，用来打碎石墙|Wrapped in flame, the caster rams forward to break through stone walls|莫凡|930
+飞翼冲天|Wings to the Sky|附体技|靠火羽爆破的反冲力垂直升空对撞|Blasts straight up on the recoil of exploding feathers to meet an attack head-on|莫凡|1074
+火焰喷射|Flame Jet|附体技|让背后火羽瞬间爆破，产生极强的冲刺推力（也写作“烈火喷射”）|Detonates the feathers on the back for an extreme burst of speed|莫凡|832,917|烈火喷射
+千层火羽|Thousand Fire Feathers|附体技|上千片火羽飞散，每片触碰即爆，威力堪比高阶|Thousands of feathers scatter and explode on contact; comparable to an advanced spell|莫凡、小炎姬|747,788
+千羽火凤|Thousand-Feather Fire Phoenix|附体技|数千火羽合成一只火凤撞向目标，爆出蘑菇云|The feathers merge into a fire phoenix that rams the target|莫凡|993
+火滋千羽|Fire Burst: Thousand Feathers|初阶衍生|四级火滋爆裂结合千层火羽，等于上千个火滋齐射，清杂兵极强|Tier-4 Blast combined with the feathers, like a thousand Fire Bursts at once; superb against crowds|莫凡|1147,1237
+千层火滋|Thousand-Layer Fire Burst|初阶衍生|火羽散开填满目标周围的空间，再一起引爆|Feathers fill the space around the target and detonate together|莫凡|1168
+蛟拳|Flood Dragon Fist|中阶衍生|单条火蛟扑出的强化烈拳，比高阶魔法还猛（也写作“蛟龙火拳”）|An empowered Blazing Fist in the form of a single flame dragon; stronger than an advanced spell|莫凡|1075,1093
+九宫·蛟炎龙|Nine Palaces: Flood Flame Dragons|中阶衍生|九条火蛟从地面按九宫阵冲天而起，水御和水花天幕都挡不住|Nine flame dragons burst from the ground in a grid; Water Ward and Water Curtain cannot hold it|莫凡|1328
+爆裂拳|Bursting Fist|中阶衍生|拳出即在身前炸开火团，近身逼退用|Explodes right in front of the caster to force enemies back|莫凡|1268
+天焰拳雨|Skyfire Fist Rain|高阶衍生|把天焰葬礼的火雨变成火拳砸下（西班牙的弗朗首创，莫凡学去，也写作“天焰雨拳”）|Turns Skyfire Burial's rain into falling fists; created by Fran of Spain and copied by Mo Fan|弗朗、莫凡|1075,1087,1121
+天焰陨拳|Skyfire Meteor Fist|高阶衍生|向山外轰出一拳，化成倾斜砸落的火拳雨幕|One punch becomes a slanted curtain of falling fire fists|莫凡|1727
+天焰九宫|Skyfire Nine Palaces|高阶衍生|九道岩浆柱从天而落，把目标砸进地下|Nine lava pillars fall from the sky and hammer the target into the ground|莫凡|1269
+炎剑|Flame Sword|高阶变式|把火系星座凝成十米以上的巨剑斩落，单体威力极强|Condenses the fire constellation into a 10 m+ greatsword; extreme single-target damage|莫凡|680,832,1077
+天焰葬礼·炎姬剑羽|Skyfire Burial: Flame Belle Sword Feathers|高阶四级变式|几十柄炎剑像羽毛一样排在高空，再一起扎下（也写作“炎剑羽”“火羽剑”）|Dozens of flame swords line up in the sky like feathers and stab down together|莫凡|1733,1790,1962|火羽剑/炎剑羽
+火魔图|Fire Demon Diagram|高阶|火环扩大到框住整个决斗场，在地面织成火焰魔图|A ring of fire expands around the whole arena and weaves a flaming diagram|决斗对手|1036
+火晶烛|Fire Crystal Candle|高阶（加空间系）|用空间系把大量火元素压缩成一根小烛，解除限制时爆成冲击波；蓄力约需两个高阶魔法的时间|Space magic compresses huge fire energy into a tiny candle that bursts into a shockwave; needs about two advanced casts to charge|莫凡|1333,1344,1470
+焚烬火环|Cinder Rings|领域技|双火领域下连续扩散的火环，飞来的岩块碰到就成灰|Expanding rings of fire that turn incoming rocks to ash|莫凡|1482
+烈潭|Blazing Pool|中阶衍生|半跪一拳触地，身前化作火潭，是蓄力起手|A kneeling punch turns the ground into a pool of fire; the wind-up move|莫凡|1455,1499,1732
+烈潭腾蛟|Dragon Rising from the Blazing Pool|中阶衍生（接近超阶）|先蓄火潭，再让火蛟从潭中腾起，飞得越久威力越大；蓄势慢、距离近（也写作“烈潭蛟腾”）|A flame dragon leaps from the pool and grows stronger the longer it flies; slow wind-up, short range|莫凡|1455,1654,2261|烈潭蛟腾
+炎漩波|Flame Vortex Wave|领域技|把周身烈焰旋转着打出去，加次序印记后能追踪|Hurls the surrounding flames in a spinning wave; can home in when marked with chaos magic|莫凡|1839
+烈燃|Fierce Blaze|领域技|三种魂火一起爆发成环形火墙，能化掉冰封灵柩|Three soul-grade fires burst into a ring wall that melts Ice Coffin|莫凡|1959
+烈焰熔池|Molten Furnace|领域技|六角炉状大火，火舌翻到半空卷走成群飞虫|A hexagonal furnace whose flames lash into the air and swallow swarms|莫凡|1921
+烈凤怒卷|Raging Phoenix Sweep|高阶衍生|先“淬火”提高密度，再化成火凤冲开兽群|Flames are tempered to higher density, then sweep out as a phoenix through a horde|莫凡、小炎姬|1906,1907
+爆羽烈拳|Exploding-Feather Fist|中阶衍生|单凭一个星图就打出火拳雨和火蛟，附带爆裂羽|A single star-map cast that yields a rain of fists plus a flame dragon|莫凡|2167
+爆裂羽|Bursting Feather|元素种技|火羽在命中处炸开的附带效果|Feathers that explode on the target as an added effect|莫凡|2177
+爆星炎|Star-Burst Flame|矛技|矛尖连续射出爆裂火星，正常能摧毁一座山岩|A spear thrust that fires bursting sparks able to shatter a crag|万迪|1958
+炎王扇|Flame King Fan|超阶衍生|两面通天火扇把烈焰吹成狂息，追着目标烧|Two towering fans of fire blow the flames into a gale that chases the target|莫凡|2421
+火神柱|Fire God Pillars|超阶衍生|一拳贯通地下熔浆，百道熔浆汇成擎天火柱|A punch taps underground lava and joins a hundred jets into one giant pillar|莫凡|2143,2438
+八火图|Eightfold Fire Diagram|超阶（神火阎王形态）|八个方向八面火图对冲，交汇点就是目标，满修强者也被烧焦|Eight fire diagrams fire inward from eight directions and meet on the target|莫凡|2695
+炎空裂|Flame Sky Rift|超阶（神火阎王形态）|隔空一撕，半空裂开一道流淌熔浆的裂谷，可伤人也可拦路|Tears a lava-filled rift in mid-air, to wound or to block the way|莫凡|2695,2698
+黄昏火线|Twilight Fire Line|超阶（神火阎王形态）|展开双臂，一条火线分割天地，线下全被火海吞没；接近半禁咒|A line of fire divides the sky; everything below is swallowed. Close to half-forbidden level|莫凡|2697
+神鸟烈拳|Divine Bird Fist|中阶衍生（重明神火）|烈拳化成火凤凰扑出，威力超过超阶星宫（也写作“神鸟拳”）|Blazing Fist takes the shape of a phoenix; stronger than a palace-tier spell|莫凡|2696,2760|神鸟拳
+火龙咆哮|Fire Dragon Roar|冲撞技|全身裹火正面冲撞|A full-body charge wrapped in fire|莫凡|1608,2586
+炎之冲撞|Flame Charge|冲撞技|把烈焰包在身上高速撞击，小炎姬也学会了|Wraps the body in fire and rams at speed; Little Flame Belle learned it too|莫凡、小炎姬|1584
+超级烈拳|Super Blazing Fist|军团叠加魔法|一大群中阶火法叠加出城楼大小的火拳|A mass of intermediate fire mages stack their maps into a fist the size of a gate tower|镇北关守军|1383
+流蔓|Spreading Flow|领域技|让火势沿地面四处蔓延，把范围越扩越大|Sends fire crawling outward so the burning area keeps growing|莫凡|1498
+愈烈|Ever Fiercer|魂种特性技|烈霞之炎的效果：火海越大，威力越往上翻|The Sunset Blaze effect: the wider the fire, the harder it hits|莫凡|1498
+炎孔雀羽横移|Flame Peacock Sidestep|附体技|所有炎羽打向一侧，喷射反推做高速横移|All flame feathers fire to one side and jet the caster sideways|莫凡|2178|炎孔雀羽
+金焰领域|Golden Flame Domain|领域|曾广烈的金色火焰领域|Zeng Guanglie's domain of golden fire|曾广烈|1267|金焰|金色
+炎斩|Flame Cleave|高阶变式|抡起巨型炎剑一剑斩落，是莫凡当时单体威力最强的火系魔法|One chop of the giant flame sword, his strongest single-target fire at that point|莫凡|1077,1469,3000
+万羽|Ten Thousand Feathers|附体技|千层火羽的放大版，一脚踏地惊起上万片火羽连环爆破|A larger Thousand Fire Feathers: one stamp sends up ten thousand exploding feathers|莫凡|1035,1410
+曜日|Blazing Sun|火系加空间系|目标头顶生成一轮坠落的烈日，外层裹着空间之力；也有“曜日冲撞”的用法|A falling sun wrapped in spatial force appears over the target|莫凡|833,1036
+天焰礼|Skyfire Rite|高阶（喊招）|莫凡第一次用高阶火系时的喊法，星子连到 256 颗时失手，没放出来|His early shout for the high-tier spell; he slipped at the 256th star and it failed|莫凡|773
+潜龙飞渊|Hidden Dragon Leaves the Abyss|中阶衍生|烈焰潭里一拳轰出，火蛟从潭中冲天飞出，越飞越旺|A punch into the blazing pool sends a fire dragon soaring, growing as it flies|莫凡|1595
+炎铠固化|Solid Flame Armour|天种能力|灼原天火凝成晶莹的红羽铠片|Heaven-rank fire hardens into crystal-red feather plates|莫凡、小炎姬|2176
+元素凝聚|Elemental Convergence|施法技巧|用意念把元素聚到目标身上做印记，随后的魔法会锁定它（奈尔孙在公开课教的）|Gathers an element on a target as a marker for the next spell; a trick taught in class by Nelson|莫凡、奈尔孙|2252
+炎火天图|Flaming Sky Diagram|高阶衍生|一团团炙火在头顶上空拼成火图，再整片压下（天火图的前身）|Balls of fire arrange themselves into a burning diagram overhead; a forerunner of the Skyfire Diagram|莫凡|1357,1358
+恶火冲撞|Evil-Fire Ram|冲撞技|裹着烈焰从街头撞到街尾，蓄力距离越长越猛，一下破开瓦尼的防御|Wrapped in fire he charges the length of a street, stronger the longer the run-up|莫凡|1563
+清火法阵|Pure-Fire Array|火系法阵|设在冰轮飞舟里，给全队的身体和血脉保暖，会慢慢失效|Built into an ice craft to keep a team's blood warm; slowly fades|极南征召队|3009
+## 炎姬与恶魔形态
+炎姬之怒|Wrath of the Flame Belle|恶魔系形态技|天火像瀑布一样灌下，火势足以覆盖整个鼓浪屿|Skyfire pours down like a waterfall over an entire island|莫凡（恶魔化）|1329
+恶魔芒拳|Demon Radiance Fist|恶魔系形态技|一拳引出几千道火柱和熔浆火网，覆盖方跋平原|One punch raises thousands of fire pillars across a whole plain|莫凡（恶魔化）|1409
+火神·湮凰|Fire God: Annihilation Phoenix|炎姬大招|火山般的烈焰中飞出火凰，贴地掠过时翼息展开一公里以上，大片焚尽|A phoenix sweeps low over the land with a wing-blast over a kilometre wide|莫凡、小炎姬|2373,2844
+火神·涅凤|Fire God: Nirvana Phoenix|炎姬大招|与湮凰成对，召出重生的火凤，横扫大军|The paired form of Annihilation Phoenix; a reborn phoenix sweeps an army|莫凡|2844
+神火阎王|Divine-Fire Yama|附体形态|小炎姬成熟后与莫凡合体，全身化火，是他后期最强的常规形态|Full fusion with the mature Flame Belle; Mo Fan's strongest regular late form|莫凡|2370,2690,2818|火阎王
+恶火宇宙|Evil-Fire Cosmos|恶魔系禁咒级|把对手困进一片满是火舌与耀斑的火焰空间，引力规则随机改变|Traps the foe in a space of flares and fire tongues where gravity changes at random|莫凡（恶魔化）|2556
+跨天火弓|Sky-Spanning Fire Bow|炎姬技|炎姬女王唤出横跨天空的火弓，射杀桀海蛇龙|The Flame Belle Queen draws a bow across the sky and shoots a sea dragon|小炎姬|2154
+黑焰阎王|Black-Flame Yama|附体形态|黑色之火在黑暗世界里聚成火焰行星再炸开，圣影误以为是火系禁咒|Black fire gathers into a burning planet and bursts; an enemy mistakes it for a forbidden curse|莫凡|3036
+## 禁咒
+天池之火|Fire of the Heavenly Lake|禁咒|红色天池悬在空中，向海面倾倒火海，威力可比超阶群法|A red lake in the sky tips its fire onto the sea; rivals a massed super-tier barrage|火法神|2877
+火系禁咒（莫凡）|Fire Forbidden Curse (Mo Fan)|禁咒|番外里莫凡第一次完成的正统禁咒，炎姬女神之影护持；没有给出专名|Mo Fan's first true forbidden curse, guarded by the Flame Goddess's shadow; never named|莫凡|番12,番13

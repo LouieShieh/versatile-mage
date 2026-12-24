@@ -2,3 +2,5 @@
 node_modules/
 # macOS 自动生成的文件 | Files macOS generates automatically
 .DS_Store
+# Python 运行时生成的缓存 | Cache files created by Python
+__pycache__/

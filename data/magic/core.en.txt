@@ -1,0 +1,19 @@
+Fire|Fire Burst (Scorch, Bone Burn, Blast)|Blazing Fist (Skyburst, Earth Fury, Nine Palaces, Nine Flood Dragons)|Skyfire Burial (Flame Rain, Hellfire, Thousand-Petal Bloom)|Gate of Flame Hell, Lava Gate, Skyfire Diagram, Purgatory: Nine Fire Falls
+Lightning|Thunder Mark (Python Scar, Wild Lash, Fury Strike, Thunder Field)|Thunderbolt (Crown Strike, Yaksha, Wild Dance, Electric Calamity, Chain Lightning)|Silent Thunder Death Ray (Thunder Arm, Thunder Burst), Magnetic Heavy Cannon|Thunder Commandment (Nine Prohibitions, Annihilation Chart), Heaven's Punishment: Twelve Prohibitions, Thunder Crow, Thunder Dragon Tail, Flashing Thunder Palace
+Ice|Ice Creep (Chill, Freeze, Shroud)|Ice Chains (Bone Crush)|Ice Coffin|Snow Maiden's Tears (Rain of Sorrow, Cloud-Ice Realm)
+Wind|Wind Track (Swift, Flash Step, Drifting Shadow)|Wind Disc (Tornado, Heaven's Net, Bone Grinder)|Wings of Wind (Guard, Six-Wing Guard)|Thousand-Leaf Blades (Slaughter Slash), Vacuum Storm
+Water|Water Ward (Guard, Dissolve, Cycle, Grand Cycle)|Raging Wave (Expel, Billows, Flood Roll)|Water Curtain (Barrier)|Cataclysm Tsunami
+Earth|Earth Wave (Shift, Slow, Sink)|Rock Barrier (Jagged Wall, Mountain Screen)|Eyes of the Rock Fiend (Petrify, Sky Gauze, Earth Dragon Spike, Giant's Body, Gravity Zone)|Rock Dragon Vein, Sinking of the Earth, Moving the Mountain, Rock Whale
+Light|Radiance (Purify, Blind, Dispel)|Light Ward (Holy Shield, Painted Wall)|Falling Light|Holy Severance (Demon-Judging Sword, Sword of Judgment)
+Plant|Vine Shift: Entangle, Demon Vine (Bind, Constrict, Pursue)|Forest of Earth: Prison|Ghost-Wood Hand, Ghost-Wood Tendril|Demon-Fang Wood, Calamity Descent, Ten Thousand Trees Pierce the Heart
+Shadow|Shadow Escape (Slip, Illusion)|Giant Shadow Nail (Twins, Pear Thorns)|Night Dominion, Black Demon Pool|Void-Dark Zone, Void-Dark Partition, Void-Dark Ocean
+Curse|Haze of Fear|Evil Spider Trap|Ghost Punishment|Curse Possession
+Undead|Undead Summoning|—|Skeleton Fiend Tree|Undead Purgatory
+Poison|—|Poison Den: Devouring Bees, Vengeance Flies|Venom Fang, Poison Mutation|All-Devouring Wind, Poison Dissolution
+Healing|Light of Healing|Healing Sprite|Aquarius Seat|Super-Tier Healing
+Blessing|—|Blessing Chant: Empower|Holy Chant: Empower|Moon Rune
+Mind|Ripple of Mind: Soothe, Mind Shock|Mind Wall, Mind Thorn|Mind Turmoil, Soul-Seizing Heart Control|Mind Painting: Serenity, Blazing-Heart Phantom Eye
+Summoning|Dimensional Summon|Contract Summon|Summoned Beast Tide|Ancient Demon Gate (Tower of a Thousand Spirit Clans, Valley of Ten Thousand Dragons, Tomb of Fallen Nations)
+Space|Mind Control (Void Claw, Repel, Rockfall)|Spatial Rhythm (Compress, Time Lag, Rift)|Blink|Spatial Compass: Death Axis
+Chaos|Shift of Order|Chaos Vortex|Gate of Chaos, Chaos Whirl, Chaos Rending Slash|Sky-Rending Arrows, Chaos Cavern
+Sound|Sound Disturbance|Killing Tune (String, Burst), Sound Kill|Soul-Playing Melody|—

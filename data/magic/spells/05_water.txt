@@ -1,0 +1,28 @@
+@水系|Water
+## 正统技能
+水御·守护|Water Ward: Guard|初阶（推定一级）|水带织成贴身水衣，挡部分伤害，强力爪击仍能撕开|Ribbons of water form a coat that absorbs part of a blow; strong claws still tear it|通用|68,69
+水御·化解|Water Ward: Dissolve|初阶（推定二级）|水带交缠成弧形水盾，把射来的能量分解掉（早期一处写作“水域·解化”）|Water weaves a curved shield that breaks down incoming energy|通用|46,58|水[御域].{0,2}(化解|解化)
+水御·循环|Water Ward: Cycle|初阶三级|水流循环再生，可同时叠好几层，适合长时间防守|The water renews itself and can be stacked in layers for long defence|赵满延等|415,468,505
+水御·大循环|Water Ward: Grand Cycle|初阶四级（强化）|循环范围扩大到保护全队|An enlarged cycle that covers teammates|赵满延|1123
+暴浪·驱逐|Raging Wave: Expel|中阶一级|洪水灌满整条街，把目标从街中冲到街尾；冲击为主，杀伤较低|A flood fills a street and sweeps the target to its end; more push than damage|通用|69,72,231|暴浪
+暴浪·惊涛|Raging Wave: Billows|中阶（推定二级）|一层接一层的惊涛，能把近百人一起冲走|Wave after wave that can wash away nearly a hundred people|通用|231
+暴浪·洪卷|Raging Wave: Flood Roll|中阶（推定三级）|水从空中倒灌翻卷，附带虚弱；打湿目标后再接雷系，传导更强|Water pours from above with a weakening effect; soaked targets then take lightning worse|通用|450
+水华天幕|Water Curtain|高阶|半透明的水幕像瀑布一样落下挡在身前，是水系最实用的高阶防御（也写作“水花天幕”）|A translucent curtain falls like a waterfall; the staple advanced water defence|通用|597,633,785|水[华花]天幕
+水华天幕·结界|Water Curtain: Barrier|高阶（推定二级）|水幕闭合成球形或罩形结界，全方位保护多人；天赋者可以有双层|The curtain closes into a dome that protects a group; one talent makes it double-layered|赵满延、李敬宇等|923,1114,1668|水[华花]天幕.{0,2}结界
+浩劫水啸|Cataclysm Tsunami|超阶|掀起整片湖或海的巨浪压下，也写作“海皇水啸”“浩劫海啸”；极耗魔能|Lifts a whole lake or sea into one crushing wave; drains the caster heavily|皮诺尔、赵满延等|645,1076,1593|浩劫水啸/海皇水啸
+浩劫水啸·泥海翻天|Cataclysm Tsunami: Mud Sea|超阶|把方圆半公里的土壤融成泥潭，再整盆倒扣过去|Melts half a kilometre of soil to mud and tips it over the enemy|金波特|2332
+## 衍生与个人打法
+狂暴浪|Berserk Wave|中阶（借泉戒加持）|戒指强化后的暴浪，像洪水怪兽一样扑出|Raging Wave boosted by a ring until it lunges like a beast|赵满延|977
+轩之狂浪|Wild Wave of Xuan|中阶（灵种加持）|特殊水灵种让暴浪效果提升数倍，气势超过一些高阶|A rare water seed multiplies Raging Wave several times over|黎灵|1325
+通天海柱|Sky-Reaching Sea Pillar|中阶加高阶组合|暴浪与水华天幕合成直径约百米的水柱冲天，落下还有二次伤害|Raging Wave and Water Curtain combine into a pillar about 100 m wide; the fall hurts again|南荣熙|1327
+天瀑|Sky Waterfall|高阶变式|把水华天幕倒过来当攻击用，瀑布从头顶砸下，能拍断山人的骨头|Water Curtain used as an attack; a waterfall that breaks a mountain brute's bones|赵满延等|1228,1297,1842
+七色水幕|Seven-Coloured Water Curtain|水系防御|彩虹色的液体罩住多人，强腐蚀液会慢慢融穿|A rainbow dome of water over several people; strong acid can eventually melt it|阮姐姐|2726
+高瀑|High Falls|水系防御|以高处落下的水瀑作屏障，被尖足直接刺穿|A screen of falling water, pierced by a monster's leg|广濑|828
+水饶之盾|Water-Winding Shield|水系防御|旋绕的水盾，对火系特别有效，但雷电能直接穿过|A swirling shield superb against fire, useless against lightning|朝赫|132,133
+鲛皇灵影|Merfolk Emperor's Shade|魔器技|召出鲛皇灵影，存在期间毁灭魔法几乎伤不到全队；可被音系打断|While the shade lasts, destructive magic barely hurts the team; sound magic can break it|艾琳|1130,1131
+禁锢海水|Shackle the Sea|军团协同|一批金蓝袍水法同时出手，锁住海王骷髅周围的海水|A group of water mages lock the sea around the Sea King Skeleton|军方|2511,2512
+高空江河|River in the Sky|超阶|从百米高空倒下几十万吨水；没有专名|Drops hundreds of thousands of tons of water from the sky; unnamed|狱中水法|2396|高空江河
+水遁|Water Escape|水系|身体化成一滩水流走，火焰也蒸不干|The body melts into flowing water that fire cannot dry|赵满延|2240
+## 禁咒
+萧院长的降雨|Dean Xiao's Great Rain|水系禁咒|布出横跨几个省的大雨，复苏古长城、唤醒圣图腾；没有专名|A rain spanning several provinces that revives the ancient Great Wall and wakes the sacred totem; unnamed|萧院长|2837,2858,2869|水系禁咒
+水系禁咒（赵满延）|Water Forbidden Curse (Zhao Manyan)|禁咒|番外里赵满延也踏入水系禁咒，由萧院长指导；没有专名|In the epilogue Zhao Manyan also reaches water forbidden level under Dean Xiao|赵满延|番14,番32|水系禁咒

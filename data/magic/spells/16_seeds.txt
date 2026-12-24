@@ -1,0 +1,75 @@
+@元素种|Element Seeds
+> 元素种决定魔法威力的倍数：凡种 1 倍，灵种一般 2 到 3 倍，魂种 4 到 6 倍，天种约 10 倍以上（126、1041、2103、2761）。天生天赋者的基础威力可到 1.2 到 1.3，神印礼赞可到 1.5（1079）。| An element seed multiplies spell power: ordinary 1x, spirit about 2–3x, soul 4–6x, heaven 10x or more (chs. 126, 1041, 2103, 2761). Inborn talent can lift the base to 1.2–1.3, the Divine Seal to 1.5 (ch. 1079).
+## 概念
+领域|Domain|魂种能力|范围内自己的元素增强，压制别人的元素魔法约两成（穆宁雪的磐冰领域能压三四成），施法也更随意|Strengthens your element and weakens others' spells by about 20% (30–40% for Mu Ningxue)|魂种拥有者|489,1040,1094,2103
+绝对禁界|Absolute Dominion|天种能力|禁界里所有人都必须遵守它的法则，领域和元素种加持都会失效；不能一直开，极耗精神力，也有破解之法|Everyone inside must obey its law; domains and seed bonuses fail. It drains the mind and can be broken|天种拥有者|2103,2430,2434,2658|天种禁界/禁界
+附效|Added Effect|魂种以上或天生|命中后再附加特殊创伤或印记；一个强大的魂种一般也只有一个，莫凡的土系有四个|An extra wound or mark after a hit; even a strong soul seed has just one, Mo Fan's earth has four|莫凡等|1757,1758,1808,2093
+伪天种、亚天种、小天种、大天种|Pseudo, Lesser, Minor and Major Heaven Seeds|天种分级|俞师师的分法，灵种和魂种也可以这样分大小|Yu Shishi's grading, which also applies to spirit and soul seeds|俞师师|2059,2199|亚天种
+## 火系
+玫炎|Rose Flame|火系灵种（2.5 倍）|嫣红色火焰，温度远高于一般灵种，简单粗暴|Crimson fire, far hotter than other spirit fires|莫凡|130,519,1436
+珊炎|Coral Flame|火系灵种|火焰像一片燃烧的珊瑚丛，附带持续灼烧|Looks like a burning coral thicket and keeps burning the target|贾振龙|419,420|珊炎|灼烧
+雀炎|Vermilion-Bird Flame|火系灵种|朱砂红色，霸道而高贵|Cinnabar red and overbearing|唐月|131,132
+涅火|Nirvana Fire|火系灵种|鹅黄色，专门用来锻造魔具|Goose-yellow fire prized for forging magic tools|灼原所得|479,480|涅火|鹅黄色
+天地劫炎（劫炎）|Heaven-and-Earth Calamity Flame|火系魂种（5 倍）|小炎姬的火焰，附体后借给莫凡用|Little Flame Belle's own fire, lent to Mo Fan when they merge|小炎姬|1011,1168,1498|劫炎
+烈霞之炎|Sunset Blaze|火系魂种|会蔓延群燃，烧的东西越多越旺，虫群克星|Spreads and grows with everything it burns; the bane of swarms|莫凡（小炎姬淬炼）|1223,1226,1498,1921|烈霞
+流星绯火|Meteor Scarlet Fire|火系魂种（5.5 倍）|飞得越久越大越猛|Grows larger and stronger the longer it flies|莫凡|1462,1469,1498,1654
+灼原天火|Scorched-Plain Skyfire|火系天种|小炎姬升到天种后得到，火能固化成晶莹的羽铠|Gained when the Flame Belle reaches heaven rank; fire hardens into feathered armour|小炎姬、莫凡|2176
+重明神火|Chongming Divine Fire|火系天种，后升大天种|重明神鸟所赐；有纯粹火焰的地方就能重塑身体，遇木烧木、遇山燃山|Gift of the Chongming bird; the body can be rebuilt wherever pure fire burns|莫凡|2532,2644,2761
+金色火焰（曾广烈）|Golden Flame (Zeng Guanglie)|火系高阶火种|带金焰领域的火|A golden fire with its own domain|曾广烈|1266,1267|金焰|金色
+## 雷系
+千钧|Thousand-Jun Thunder|雷系灵种（2 倍）|命中时冲击空气，附带空间震荡，能震裂骨架|Shakes the air on impact and rattles bones|莫凡|201,278,299,672
+暴君荒雷（萨丁司魂雷）|Tyrant Wild Thunder|雷系魂种（近 6 倍）|带暴君领域，把周围雷元素吸进身体，还有荒雷之痕附效|Its tyrant domain draws in all nearby lightning and leaves thunder marks|莫凡|1040,1041,1121,1963
+绯山天雷|Crimson-Mountain Sky Thunder|雷系天种|红色雷光，绝对禁界是震伤内脏的“雷神鼓”|Red lightning; its dominion is the organ-shaking Thunder God Drum|赵京|2689,2690|绯山天雷|雷系天种
+## 冰系
+磐冰|Bedrock Ice|天生冰系领域|穆宁雪天生的冰，魂种级以上，后来升为天种|Mu Ningxue's inborn ice, later raised to a heaven seed|穆宁雪|1094,1105,1446,2430|磐冰|天级冰种
+凌霄冰霜|Skyward Frost|冰系魂种|布在空气中的冰霜，没有领域|Frost hung in the air; no domain|穆婷颖|1052
+凌霜|Soaring Frost|冰系领域|冷星一样连续飘落，冻结力极强|Falls like cold stars with fierce freezing power|巴沙缪|1650,1651,1652
+## 土系
+流沼|Flowing Mire|土系灵种|坚固时像岩石，柔软时像流沙，能把地波变成黏脚的沼泽|Hard as rock or soft as quicksand; turns Earth Wave into a sticky swamp|张小侯|333,340,343,472
+天淬岩|Heaven-Tempered Rock|土系元素种|与霸下之印合用，施放岩魔之瞳的巨人之身|Used with the Baxia seal to raise a giant's body|赵满延|1382
+曜岩（天岩）|Radiant Rock|土系天种|褐金色，四重附效：坚摧、碎石圈、大地血约、沙之国|Bronze-gold, with four added effects: Shatter, Rubble Ring, Earth Blood-Pact, Kingdom of Sand|莫凡|1777,2094,2591,2809,2846|曜岩|附效|天岩|沙之国
+坚摧|Shatter|天生附效|岩系攻击变得像钻刀一样坚硬，专克坚固的物体和防御|Rock attacks harden like drill bits and break solid defences|莫凡|1757,1760,2094,2314,2356|坚摧|附效
+大地血约|Earth Blood Pact|天种第三附效|血滴到地上就唤出大地魔灵全力反击|Blood that hits the ground calls an earth fiend to strike back|莫凡|2094,2100|大地血约|第三重附效
+## 风、水、光、木、暗影
+灵级风种|Spirit-Grade Wind Seed|风系灵种|让风盘威力翻倍|Doubles the power of a wind disk|穆宁雪|264,297|风种
+风灵絮羽|Wind Spirit Down|风系魂种|淡蓝气流化成羽絮，加快速度，也能探查周围|Pale-blue down that adds speed and senses the surroundings|张小侯|1212,1910,1915|风灵絮羽|风系魂种
+天生水系魂种|Inborn Water Soul Seed|水系魂种|配合水佛珠，能让几百公里连下暴雨|With the water beads it can keep hundreds of kilometres under storm|吴苦|2353,2373|水系?魂种
+灵级光种|Spirit-Grade Light Seed|光系灵种|防御能力大增|Greatly strengthens light defence|赵季|426|光种
+光系魂种（赵满延）|Light Soul Seed (Zhao Manyan)|光系魂种|防御比一般光系高出许多|Far better defence than normal light magic|赵满延|1115|光系魂种
+灭芒|Annihilating Radiance|光系天种|威力倍增，光刃能斩开一切|Multiplies power until light blades cut through anything|穆方舟|2613
+桔梗鬼木（梗蒂）|Bellflower Ghost Wood|植物系灵种|种名叫“梗蒂”，一蒂双花，兄妹各得其一；使出的鬼木手呈灰蓝色，极其灵活|A twin-flowered seed shared by two siblings; gives a nimble grey-blue wooden hand|望月千熏（另一朵归其兄长）|796,797|梗蒂
+魔牙木|Fang Wood|植物系|木尖带着空间波动从地下刺出，还能组成挡住狂磁重炮的木盾墙|Wooden fangs burst from the ground or lock into a wall that stops a magnetic cannon|巴沙缪|1652,1653
+夜煞|Night Fiend|黑暗物质（胜过魂种）|暗影系的“元素种”，会自己寻找宿主；渗透周围，用来追踪和侵染|Shadow's answer to a seed: it finds its own host, seeps outward, tracks and corrupts|莫凡|1351,1358,1568|夜煞|黑暗物质
+@超然力、天赋与精神境界|Transcendent Powers, Talents and Mind Realms
+> 超然力是超阶之后因天赋、属性、经历和专修诞生的专属能力（2281）；天生天赋是觉醒时自带、无法复制的个人特征（514、1350）。| A transcendent power is a personal ability born after super tier (ch. 2281); an inborn talent comes with awakening and cannot be copied (chs. 514, 1350).
+## 超然力
+雷穴（雷魔宫）|Thunder Acupoints (Thunder Palace)|雷系超然力|身体变成雷电储存器，吸收方圆几十公里的雷元素，敌人的雷也能吸|The body stores lightning drawn from tens of kilometres around, even the enemy's|莫凡|2279,2281,2297,2664,2690|雷穴|雷魔宫|雷系超然力
+烈火心脏、烈火神炉之心|Blazing Heart, Divine Furnace Heart|火系超然力|炎心永不熄灭，遇火就能治愈和重生|A fire heart that never dies and heals in flame|莫凡|2531,2587,2891|烈火心脏|烈火神炉
+混沌之眼|Eye of Chaos|混沌系超然力（未完成）|双目变色，看穿次序|Changed eyes that read order itself|莫凡|2311|混沌之眼
+暗影超然力（莫凡）|Shadow Transcendence|暗影系超然力|潜行到近身都难以察觉，心灵系、音系法师最容易被锁定|Near-perfect stealth that singles out mind and sound mages|莫凡|2355,2359|暗影超然力|暗影系超然力
+风之超然力·卍痕|Wind Transcendence: Swastika Mark|风系超然力|见风系|See Wind|穆宁雪|2428|卍痕
+穆宁雪的冰系超然力|Mu Ningxue's Ice Transcendence|冰系超然力|在冰系范围内有绝对掌控权，碾碎一切冰系魔法|Absolute control over ice that crushes every other ice spell|穆宁雪|3015,3026|冰系超然力
+元素斗铠|Elemental Battle Armour|雷火超然力|近战披雷铠，远攻用烈火神弩|Lightning armour up close, a fire crossbow at range|祝蒙|2281
+冰靴与寒冰巨拳|Ice Boot and Giant Ice Fist|冰系超然力|一脚踩出巨型冰靴，一拳打出冰拳|A stomp makes a giant ice boot, a punch a giant ice fist|狄克|2281|寒冰巨拳
+冰系超然力（法者白豹）|Ice Transcendence (White Panther)|冰系超然力|克服了超然力的限制，成为各队争抢的顶尖人物|Overcomes the usual limits of a transcendent power|法者白豹|2352,2358,2359|冰系超然力|领悟了自己的超然力
+奔沙河|Rushing Sand River|土系超然力|把整条沙河搬过来冲刷山坪|Moves an entire river of sand across a mountain|葛雄|2428
+冰脉珊瑚|Ice-Vein Coral|冰系超然力|茫茫冰珊瑚世界，再用“冰瑚异迁”让它天塌地陷|A world of ice coral that he then makes collapse|侯泽|2430|冰脉珊瑚
+冰凤转生|Ice Phoenix Rebirth|冰系超然力|冰凤能让自己复活一次，恢复要耗掉大量冰系天材地宝|The ice phoenix revives her once; restoring it costs vast treasures|穆隐凤|2435,2441|冰凤|穆隐凤
+铁笔飞矛|Iron-Brush Spears|超然力加法器|铁笔幻影化成万千铁矛|A brush's phantoms become countless iron spears|林康|2678,2679|铁笔
+暗影剑术|Shadow Swordsmanship|暗影系超然力|把击剑和暗影魔法结合到极致|Fencing and shadow magic perfected together|阿莎蕊雅|2583,2585|超然力
+铜色液体|Bronze Liquid|水系超然力|能变幻、凝固，坚硬得像铜石|A liquid that shifts, sets and hardens like bronze|2753 章的水系对手|2753|铜色液体
+熔炉之躯|Furnace Body|火系超然力（推定）|身体化成熔炉，把倒退的海流蒸干|The body becomes a furnace that boils away the tide|一位大将军|2514|熔炉
+## 天生天赋
+天生双系|Inborn Twin Elements|天生天赋|每次觉醒都能得到两个系，无法复制|Two elements at every awakening; cannot be copied|莫凡|514,927,1350,2612|天生双系
+星图加速|Swift Star Maps|天生天赋|所有星图描画速度快一倍|Draws every star map twice as fast|东方明|513,514|天生天赋
+火之天赋（东方烈）|Fire Talent (Dongfang Lie)|天生天赋|烈拳威力远超旁人|Fire fists far stronger than anyone else's|东方烈|545,546|天生天赋
+火之天赋（丁雨眠）|Fire Talent (Ding Yumian)|天生天赋|把整个赛场烧成炼狱（她后来另有心灵系）|Turns a whole arena into an inferno|丁雨眠|515,517|天生天赋
+冰系天生灵体|Inborn Ice Spirit Body|天生天赋|对冰元素有特殊亲和力，天生领域和冰晶刹弓都由此而来|A rare affinity that gives her the inborn domain and the ice bow|穆宁雪|862,2445,3007,3015|天生天赋
+毁灭穿透|Destructive Piercing|天生天赋|毁灭魔法穿过元素防御，每多一层防御会被削弱一些|Her destruction magic passes through elemental defences, losing a little at each layer|瑞迪|1114,1122,1123|天生天赋
+一心三用|Triple Focus|天生天赋|同时施展三个魔法|Casts three spells at once|海蒂|1481,1567|一心三用
+融合天赋（卑匠）|Fusion Talent (Beijiang)|天生天赋|天生能融合混沌与黑暗|Fuses chaos and darkness by nature|卑匠|1342,1343,1350|天生天赋|融合
+雄鹰之火|Eagle Fire|天生天赋|火焰带雄鹰振翅，威力高于一般高阶火系|Fire shaped like a beating eagle, stronger than normal high tier|蓝星骑士|1960|天生天赋
+魔感|Magic Sense|天生天赋|几乎能百分之百测出一个人的系别、修为和实力|Reads anyone's elements and strength with near-total accuracy|远鹰|2346|魔感
+## 精神与修炼境界
+精神九境|Nine Realms of Mind|次元系标准|小境界 1 到 3、中 4 到 6、大 7 到 9；境界决定意念的强弱和被打断的概率，第九境约等于有大天种的元素系|Realms 1–3, 4–6, 7–9; they set willpower and the chance of being interrupted. The ninth is like having a major heaven seed|次元系法师|1107,1205,2415,2728|境界
+第十境|Tenth Realm|次元系|莫凡在禁咒之战中踏入的更高境界|A step beyond nine that Mo Fan reaches in his forbidden-tier fight|莫凡|3038|第十境

@@ -1,0 +1,37 @@
+@混沌系|Chaos
+> 混沌系是次元类的“次序魔法”，改变方向、重力、能量等规则（1343）；能把毁灭魔法加强后打回去，但对以身体为着力点轰来的技能没有作用（1137）。| Chaos is order magic: it alters direction, gravity and energy itself (ch. 1343). It returns destructive spells stronger than before, but does nothing against attacks delivered with the body (ch. 1137).
+次序之变|Shift of Order|初阶|让飞来的魔法偏转方向；偏转角度取决于飞行时间和修为|Bends the path of incoming spells|莫凡|1809,1810
+次序之变·轨切|Shift of Order: Track Cut|初阶变式|让自己的魔法中途拐弯，像香蕉球一样命中|Curves the caster's own spell in mid-flight|莫凡|1810,1811|轨切
+次序之变·重力颠倒|Shift of Order: Reversed Gravity|初阶变式|上下颠倒，敌人往天上“掉”；对付狼群时喊作“浮击”|Up becomes down and enemies fall into the sky|莫凡|1811,1886,2006,2850|重力颠倒|浮击|颠倒
+变轨|Track Change|初阶（大范围）|让风舰的风齿轮偏离轨道|Diverts a warship's wind gears|莫凡|2305
+混沌漩涡|Chaos Vortex|中阶|吸收各种元素攻击，再逆转放出去，被集火时最强；可以叠加|Absorbs elemental attacks and reverses to fire them back; strongest under focused fire|海蒂、莫凡|1481,1557,1583,1610,1960
+混沌之门|Gate of Chaos|高阶|身边出现四个混沌曲面，吞掉四面八方的毁灭魔法|Four curved surfaces swallow destructive magic from all sides|哲罗|1132,1133
+混沌之涡|Chaos Whirl|高阶|小型曲面，触发后把攻击反射回去；也能像镜盾一样转向敌人|A small surface that reflects attacks like a mirror shield|哲罗|1133,1137
+混沌裂斩|Chaos Rending Slash|高阶|撕开空间裂痕，划过的物质直接消失（也说成“位面裂痕”，是高阶以上技巧）|Tears a rift that erases whatever it crosses|海蒂|1595,2145|混沌裂斩|位面裂痕
+混乱之序|Disordered Order|高阶|冲进裂痕的敌人从别处冲出，撞到自己同伴|Enemies charge into the rift and come out against their own side|莫凡|2008
+混沌之穴|Chaos Cavern|超阶以上|凭空出现，一口吞掉所有超阶法师的合击|Appears from nowhere and swallows the combined attack of many super-tier mages|撒朗一方（山峰之尸上的人）|697,698
+颠覆|Overturn|高阶领域|把一片区域的次序交给自己掌控，连雨水都往天上飞|Takes over the rules of an area; even rain falls upward|莫凡|2311
+拓印之章|Imprint Seal|高阶军团法|三千人十字阵头顶的纹章会把阵内施放的初阶、中阶魔法复制一份|A seal above a 3,000-strong cross formation copies every basic and mid-tier spell cast inside|混沌系军团、莫凡|2306,2336|拓印
+拓印之法|Art of Imprint|禁咒级对决中使用|把对手的本领原样复制来用|Copies an opponent's technique outright|莫凡|2590,3036|拓印
+混沌扭变|Chaos Twist|高阶|让渡江妖群在同一片区域里兜圈子|Keeps a horde walking in circles|莫凡|2501
+混沌戏法|Chaos Trick|混沌系|障眼法，让洞口看起来像洞底|An illusion that makes a passage look like a dead end|幸存学生一方|2504
+混沌迷雾|Chaos Mist|高阶|不遮视线，却让人像走进镜子房间一样产生错觉|Not a real mist: it misleads the eye like a hall of mirrors|莫凡|2349
+混沌之变|Shift of Chaos|高阶以上|突然改变一片区域的重力，把斯芬克斯掉进“天上的坑”|Reverses gravity so that the Sphinx falls into the sky|莫凡|2850
+混沌次序|Chaos Order|禁咒级|一个念头就把高速移动的穆宁雪拉回原地|One thought drags a fast-moving foe back to where she started|洛欧夫人|3025
+时间的次序|Order of Time|禁咒级、神赋级|在一片不大的区域里改变时间次序，把状态倒回去，有范围限制；莫凡后来也掌握|Rewinds conditions within a limited space; Mo Fan later masters it too|洛欧夫人、莫凡|3029,3204|时间的?次序
+裂空箭|Sky-Rending Arrows|超阶|云层下浮现弩箭形的黑色裂痕齐射，无视大多数鳞甲厚肌|Bolt-shaped cracks appear under the clouds and fire together, ignoring most scales and hide|鹰翼少黎|2857
+混沌撕裂一指|Chaos-Tearing Finger|混沌系|隔空一指，直接切断蛟魔的肉角|A pointed finger severs a dragon's horn from afar|鹰翼少黎|2857|混沌撕裂
+物质转换法阵|Matter Conversion Array|法阵（推定混沌系）|把范围内的火、雷、暗影全部变成高密度坚沙|Turns fire, lightning and shadow inside it into dense sand|迪拜云上法师|2591|物质转换
+云幻叠阵|Cloud-Illusion Array|法阵|多名上位者站在云上阵点合力围困|Several masters on cloud nodes trap one target together|苏鹿手下|2553,2554
+混沌禁制|Chaos Ward|混沌系法阵|修为越高的法师受阻越强，金字塔和帕特农神山都有|The stronger the mage, the harder it blocks; used at the pyramids and the Parthenon|古埃及、帕特农|1177,1576|混沌法阵|禁制
+@音系|Sound
+> 音系最难防，声音能穿过水和防御直接震内脏（821、1073、1130）；感知能力是所有系里最强的（1103）。| The hardest element to defend against: it passes through water and shields (chs. 821, 1073, 1130) and has the best sensing (ch. 1103).
+音扰|Sound Disturbance|初阶|嘈杂的魔音让人无法集中精神，施法变慢甚至连不上星子|Noise that ruins concentration and slows or breaks casting|南珏、海蒂|1130,1481,1498
+杀乐·弦|Killing Tune: String|中阶（推定）|音符化成弓弦一样的音波切割目标|A note becomes a bowstring-like cutting wave|南珏|820,930|杀乐.{0,2}弦|音弦
+杀乐·爆|Killing Tune: Burst|中阶（推定）|音爆透过身体，连旁边的敌人都震碎内脏|A blast that ruptures organs even in bystanders|南珏|821
+音杀|Sound Kill|中阶|琴韵化成音弦斩，水系防御挡不住；傅英用的是弓形的“音杀·弓”|Zither notes become slashes that water shields cannot stop; Fu Ying shapes them as bow shots|南珏、傅英|1130,2099
+斗乐章|Battle Movement|中阶叠加|先把音符埋在四周，再用一声高歌引爆，震倒一片军法师|Buried notes are set off by one high cry and drop a whole unit|海蒂|1481,1552|音系狂击/音之百奏
+弄魂曲|Soul-Playing Melody|高阶|用旋律攻击灵魂|A melody that attacks the soul|海蒂等|1480,1481
+弄魂曲·断葬|Soul-Playing Melody: Severing Burial|高阶|像死亡之鼓一样的音律，让一群七彩云雀魂魄碎裂，施法者自己也伤灵魂|A drumbeat of death that shatters the souls of a flock, harming the caster too|聂冷山|1316
+战之鼓|War Drum|音系辅助|鼓声消除己方的恐惧，让裁决法师能顺利施法|Drumbeats that drive fear out of allies|梅若拉|1176
+音波探知|Sonic Sensing|音系天赋能力|靠声波听到方圆几公里的细微动静|Hears the slightest movement for kilometres|音系法师|820,1103|音波|感知

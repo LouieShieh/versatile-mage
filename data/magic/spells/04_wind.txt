@@ -1,0 +1,54 @@
+@风系|Wind
+## 正统技能
+风轨·疾行|Wind Track: Swift|初阶一级|脚下铺出风的轨道，大幅提高奔跑速度，也能带着别人跑|A track of wind underfoot greatly raises running speed; can carry others|通用|1,41,48
+风轨·闪步|Wind Track: Flash Step|初阶二级|短距离急停变向，适合闪避和牵引妖魔|Sudden bursts and turns; good for dodging and luring monsters|通用|55,59,98
+风轨·飘影|Wind Track: Drifting Shadow|初阶三级|风轨最高级，身形飘忽，速度最快|The top form; the body blurs with speed|通用|157,167,171
+风盘·龙卷|Wind Disc: Tornado|中阶一级|召出龙卷风，把车、路灯、妖魔都卷上天；威力要等成形，移动较慢|A tornado that lifts cars, lamp posts and monsters; needs time to form and moves slowly|通用|100,133,166
+风盘·天罗|Wind Disc: Heaven's Net|中阶二级|直接在目标脚下涌起旋风，边撕扯边收拢，躲不开成形过程；也能布成风的陷阱|Rises right under the target, shredding as it closes; can be laid as a trap|通用|264,297,821
+风盘·碾骨|Wind Disc: Bone Grinder|中阶（推定三级）|狂风像无数利鞭甩开，瞬间把一群诅咒畜妖搅成粉|Wind lashes out like whips and grinds a pack to powder|张小侯|1400
+风之翼|Wings of Wind|高阶一级|背后生出风翼，可以自由飞行，是普通法师最主要的飞行手段（也叫“风翼”）|Wings of wind that grant free flight; the main way ordinary mages fly|通用|13,106,316
+风之翼·守佑|Wings of Wind: Guard|高阶二级|风翼收拢到身前当护盾（也写作“庇护”）|The wings fold forward as a shield|穆宁雪|1088,1094|风之翼.{0,3}(守佑|庇护)
+风之翼·六翼守护|Wings of Wind: Six-Wing Guard|高阶（推定三级）|六片风翼叠在身前，是高阶里很强的防御；用完风翼就散掉，要重新召（也写作“六翼庇护”）|Six wings overlap into one of the best advanced defences, but the wings are spent afterwards|穆宁雪|1279,1337|六翼(守护|庇护)
+千叶刃·千叶风刃|Thousand-Leaf Blades|超阶一级|数千风刃，或一道百米长的旋转风刃，成片收割|Thousands of wind blades, or one spinning blade over 100 m long|芬纳、萨斯|1030,1550,1567|千叶风刃
+千叶刃·屠风斩|Thousand-Leaf Blades: Slaughter Slash|超阶（比千叶风刃高一级）|把千叶风刃凝成一道巨大风斩，劈出一公里|Condenses the blades into one slash that reaches a kilometre|芬纳|1030,1186,1567|屠风斩
+泯风千刃·屠风斩|Annihilating Wind: Slaughter Slash|超阶|双手握住由青色冷风凝成的斩剑，一剑分开骷髅海|A sword of condensed cold wind parts a sea of skeletons|斩空（黑影）|651|泯风千刃
+真空风暴|Vacuum Storm|超阶叠加|抽成真空并把物体撕成微粒；圣城版由多名超阶加上百名高阶供能，威力近禁咒|Creates a vacuum that tears matter to particles; Holy City's stacked version nears forbidden power|圣城法师团、穆宁雪等|1337,2082,2521
+白幽烈风|White Ghost Gale|超阶|从海面唤来四道烈风，绵软时缠人，凝聚后成为气斩|Four gales from the sea that cling softly, then harden into cutting air|祖向天|2113,2114,2115
+苍黄天飓|Azure-Yellow Sky Hurricane|军团叠加阵法|镇北关八角哨塔叠加的巨型风盘，比普通风盘大近百倍，相当于超阶|A stacked Wind Disc from eight watchtowers, about a hundred times normal size|镇北关守军|1371
+风劫九界|Wind Calamity: Nine Realms|禁咒|引来异次元的风，化成无数神风之镰切割天地，挡住八岐大蛇|Wind from another dimension becomes countless scythes that carve heaven and earth|庞莱|2782
+## 衍生与个人打法
+风障|Wind Barrier|风系防御|气流盘旋成屏障，专门挡毒粉、烟尘一类靠风传播的东西|Swirling air blocks poison dust and anything carried by wind|穆宁雪|1057
+风切|Wind Cut|风系|以风为刃织成割阵，把飞来的树木切成碎屑|A net of cutting wind that shreds incoming trees|穆宁雪|1140
+风起|Rising Wind|风沙组合技一|身边旋起风丝护体，把靠近的虫子抛飞|Threads of wind spin around the body and fling attackers away|张小侯|1734
+风吸|Wind Draw|风沙组合技二|十几个风印化成旋风，把周围的火焰吸进去|A dozen marks become whirlwinds that suck in nearby fire|张小侯|1734
+风合|Wind Merge|风沙组合技三|所有旋风合成一个带火的巨型飓风|All the whirlwinds merge into one giant burning hurricane|张小侯|1734
+风切翼刃|Wing-Blade Cut|高阶变式|把风之翼拆成无数翼刃瞬间切碎目标，快到来不及痛|Breaks the wings into blades that slice the target before it feels pain|张小侯|1399
+风鲸尾|Wind Whale Tail|风系|脚一踏，气流像鲸尾一样把人掀到空中|A stomp sends up air like a whale's tail and launches the target|张小侯|1399
+风杀奥义·九头蛇|Wind Assassin's Secret: Hydra|风系超然|高速掠过的轨迹化成风蛇，九条齐咬|Each high-speed pass leaves a wind serpent; nine of them bite together|张小侯|2478
+截爪|Intercepting Claw|风系近身|指节刺出锋刃的极速拳，以刺杀对刺杀|A lightning-fast bladed punch used against an assassin|张小侯|2477
+风灵絮羽|Wind Spirit Down|风系魂种|轻羽般的风，能给自己也能施加给队友，带人脱险|Feather-light wind that can be given to allies|张小侯|1905,1914,2477
+浮风之轮|Floating Wind Wheels|风灵絮羽的一种|在脚下形成风轮，让不会风系的人也能踩空而行|Wheels of wind that let even a non-wind mage walk on air|张小侯|1905,1911
+云卷风斩|Cloud-Roll Wind Slash|风系领域技|浑浊风团压在上空，下方变成刀阵，推着对手后退|A murky cloud overhead turns the ground below into a field of blades|奈尔孙|2230
+风湮龙波|Wind Annihilation Dragon Wave|风系|先倒吸气流，再喷出像巨龙吐息一样的风柱|Inhales the air, then blasts it like a dragon's breath|猫眼叛军|2333
+风筝魔牵|Kite Tether|风系协同|七名风法各拉一条风绳缠住目标，像拖着巨大风筝一样寸步难行|Seven wind mages tie ropes of wind to one target, who then drags them like a giant kite|云上法师|2589
+风缆绳|Wind Rope|风系工具技|留在石壁上的风绳，用来逃跑攀爬|A rope of wind left on a cliff for escape|黑教廷|2272
+风荷叶|Wind Lotus Leaf|风系工具技|脚下形成荷叶状气旋，把学员从飞机上安全送到地面|A leaf-shaped cushion of air that carries people down from a plane|童舟正|3218
+风帆|Wind Sail|风系协同|多名风法合力张帆，让整支队伍踏风加速；祖向天的同名招式则是巨型气斩|Several mages raise a sail that speeds the whole party; Zu Xiangtian's version is a giant slash|风系法师队、祖向天|2006,2113
+盾气宫格|Shield-Air Grid|风系（白幽烈风）|上百个气涡小盾绕身旋转|A hundred small whirling air shields circle the caster|祖向天|2114
+箭之狩猎|Arrow Hunt|空间念控加混沌（推定）|空气箭矢从四面八方射出，靠意念精准操控，再用次序之变矫正追踪，躲开一次还会转弯飞回|Air arrows guided by will and corrected by Shift of Order; dodge once and they curve back|莫凡|2354
+风隶领域|Wind-Thrall Domain|风系领域|周身涌动白色气流，自由操控|White currents turn around the caster at will|哲罗|1132
+困风结界|Wind-Trap Barrier|风系结界|在两山之间拦住冷风|Holds back cold wind between two mountains|凡雪山|1264
+风之弓|Wind Bow|风系|用风翼拉开风弦，射出锥形风箭，凿穿冰原圣熊的硬甲|Wings of wind draw a bowstring of wind; the arrow pierces a bear's armour|穆宁雪|3019|风之弓
+死亡风织|Death Weave|超阶以上|走过的风轨变成丝线，最后一针收拢成死亡风篷；克制能预知动作的对手|Every step leaves a wind thread, and one last pull closes the shroud; it beats an enemy with foresight|穆宁雪|3158
+## 穆宁雪的超然力
+卍痕|Swastika Scar (Manji)|风系超然力|压缩气体形成四瓣旋刃，向四方展开“卍”字裂痕，掀起白色气幕；后期一挥可覆盖半座圣城（也写作“风卍痕”）|Compressed air spins out four blades that scar the ground in a 卍 shape and raise a white curtain; later spans half the Holy City|穆宁雪|2428,2438,3183
+风痕灵影|Wind Trace Shadow|风系身法|只在被攻击时才飘开，像蜻蜓一样永远碰不到|Moves only when attacked, like a dragonfly that can never be touched|穆宁雪|2428,2433
+风痕弦|Wind Trace String|风系|拉出一根细如钢丝的风弦，蓄满后弹射|A string of wind as thin as steel wire, drawn back and released|穆宁雪|2428
+风系禁咒（穆宁雪）|Wind Forbidden Curse (Mu Ningxue)|禁咒|她同时是风、冰双系禁咒法师；没有另给专名|She is a forbidden-level mage in both wind and ice; the curse has no name of its own|穆宁雪|3183|风禁咒
+## 群法与战争
+风角八芒阵|Eight-Point Wind Array|军团叠加阵法|哨塔拼出八角形风之图案，是苍黄天飓的起手|Towers form an octagonal wind diagram; the base for the sky hurricane|镇北关守军|1371
+群法·风之战舰|Group Magic: Wind Warship|军团群法|上千名风法的星轨星图拼成一艘空中战舰，载人又能扛超阶攻击|Thousands of wind mages combine their tracks into a flying warship|莫凡与学员、叛军|2294,2295|风之战舰
+风齿轮|Wind Gears|风舰主炮|风舰上旋转射出的巨型风轮，由两千名法师供能，对超阶也有威胁（也写作“风暴齿轮”）|Giant spinning wheels fired from the warship, powered by two thousand mages|风舰|2289,2294,2353
+湮风龙波|Annihilating Wind-Dragon Wave|军团法|磅风之舰的主炮，两公里外的毁灭风波，几乎全灭一个土系军团|Main gun of the giant wind ship: a wave that wipes out an earth corps from two kilometres|褐色叛军|2334,2335
+磅风之舰|Great Wind Ship|军团法|比普通风舰更大，射程和威力都翻倍|A larger wind ship with greater range and power|褐色叛军|2333,2334,2336
+十字风煞阵|Cross Wind-Fiend Array|小队阵法|站在十字阵里的人受风煞保护，来袭的妖物会被卷到半空绞杀|Those inside are guarded by wind that lifts and shreds attackers|自由神殿成员|2769|十字风煞

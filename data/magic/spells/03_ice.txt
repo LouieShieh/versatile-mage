@@ -1,0 +1,73 @@
+@冰系|Ice
+## 正统技能
+冰蔓·冻迟|Ice Creep: Chill|初阶一级|寒气沿地面蔓延，让目标动作变慢|Cold spreads along the ground and slows the target|通用|46
+冰蔓·凝结|Ice Creep: Freeze|初阶二级|把目标脚下的地面整片冻成冰，定住双脚（原文也写作“冻结”）|Freezes the ground under the target and locks its feet|通用|66,79,283|冰蔓.{0,2}(凝结|冻结)
+冰蔓·覆盖|Ice Creep: Shroud|初阶三级|大片区域冰封，能压灭普通火焰；带灵种时约 2 秒冻住一群|Ices over a wide area and smothers ordinary fire; with a spirit seed it freezes a group in about 2 s|通用|80,126,296
+冰锁|Ice Chains|中阶（一至三级通用名）|召出冰链捆住目标，功能以束缚为主|Conjures ice chains that bind the target|通用|146,262,612
+冰锁·碾骨|Ice Chains: Bone Crush|中阶二级起|锁链收紧，把被捆的目标骨头碾碎|The chains tighten and crush bone|穆宁雪|265,277,278
+冰封灵柩|Ice Coffin|高阶|空中落下一口巨大冰棺，把目标整个封进去；魔法师多用来处决或封印|A giant coffin of ice drops from above and seals the target inside|通用|597,811,1530
+雪姬之泣·哀世冰雨|Snow Maiden's Tears: Rain of Sorrow|超阶三级|冰云化作哭泣的女神，泪水成百年不遇的飞雪，天地万物都被冻结|Ice clouds form a weeping goddess whose tears freeze sky, land and everything on it|韩寂|697
+雪姬之泣·云冰晶界|Snow Maiden's Tears: Cloud-Ice Realm|超阶|银白冰晶铺满山海和天空，把大片区域封成冰晶世界|Silver crystal covers mountains, sea and sky in one sealed realm|朱杞|1848,1849|云冰晶界
+冰磐图·羽雀|Ice Rock Diagram: Feather Sparrows|高阶衍生|漫天银羽聚成九只冰羽天雀，俯冲轰击|Drifting silver feathers gather into nine ice sparrows that dive on the target|穆宁雪|1653
+## 衍生与个人打法
+急冻|Flash Freeze|初阶衍生|脚尖一点，海面和水浪瞬间结冰并向下冻透|One touch freezes waves and then the water beneath|穆宁雪|828,2003,2430
+冰锁阵|Ice Chain Array|中阶衍生|地面冰雪飞起，自行组合成无数锁环，从四周围困目标|Ice rises from the ground and links into countless rings that close in|穆宁雪|859,1270,1545|冰锁锁阵
+万冰锁阵|Array of Ten Thousand Ice Chains|中阶衍生|锁链遮天，把一整片战场锁成牢笼；只有瞬息移动这类手段能逃出|Chains blot out the sky and cage the battlefield; only blinking away can escape|穆宁雪|1135
+天诛冰锁阵|Heaven's Verdict Chain Array|冰系陷阱|提前布置的陷阱，粗大冰链绞杀并把寒气灌进血骨|A pre-set trap of thick chains that strangle and freeze blood and bone|穆宁雪|1321
+天诛九锁|Nine Locks of Heaven's Verdict|冰系陷阱|九条巨型冰链从空中罩下，织成冰封蛛网（原文也写作“天蛛九锁”）|Nine huge chains fall and weave a frozen web|穆宁雪|2068,2070,2072|天[诛蛛]九锁
+凌霄冰霜|Skyward Frost|高阶变式|在头顶凝出巨大的冰棺压下，准备较慢，容易被看穿|Forms a huge coffin overhead; slow and easy to read|穆婷颖|1052,1053
+冰风雪暴|Ice-Wind Blizzard|领域技（冰加风）|暴风雪卷散整支队伍，堆出雪山，普通火系完全用不出|A blizzard scatters a whole team and leaves ordinary fire useless|穆宁雪|1060
+粘冰冻息|Clinging Frost Breath|领域技|带粘性的小冰块不断吸附更多冰，越冻越厚越快（也写作“黏冰之息”）|Sticky ice bits attract more ice, freezing faster and thicker|穆宁雪|1278,2072|[粘黏]冰(冻息|之息)
+冰空玫瑰|Ice-Sky Roses|领域技|带刺冰花在目标四周同时绽开，造成上千道细伤口，寒气从伤口侵入|Thorned ice flowers bloom around the target, leaving a thousand cuts for the cold to enter|穆宁雪|1281
+万箭天冰|Ten Thousand Ice Arrows|冰系|数以万计的小冰箭横飞，破防不强，但能让鳞甲变脆|Tens of thousands of small arrows that make scales brittle|穆宁雪|1006
+冰镜幻影|Ice Mirror Phantom|冰系|用纯净的冰镜照出假身，骗过偷袭|A flawless ice mirror shows a false image and fools an ambusher|穆宁雪|1059
+冰凤|Ice Phoenix|冰系|四翼冰凤掠过，整条街道和房屋冻成冰雕|A four-winged phoenix of ice freezes a whole street as it passes|裴历|993
+风矢雪箭|Wind-Snow Arrows|冰加风|风与雪的箭雨连续射落，逼退皮厚的妖魔|A rain of wind and snow arrows drives back thick-skinned beasts|穆宁雪|1269
+冰川飞索|Glacier Cables|中阶变式|把束缚用的冰锁改成贯穿用的冰索，能直接打透重甲|Turns binding chains into piercing cables that punch through heavy shell|雨衣女子|1881,1885
+暴冰尘|Ice Dust Storm|冰系|大小不一的锋利冰尘狂刮，适合清理蛇群一类的杂兵|Razor-edged ice dust of all sizes; good at clearing swarms|穆白|1530
+霜咆哮|Frost Roar|冰系|片状冰晶组成旋风席卷出去，成群撕倒敌人|A whirlwind of ice flakes tears down enemies in groups|穆白、朱杞|1583,1854
+天冰凝结|Heavenly Ice Layers|冰域防御|空中凝出层层冰云，削弱落下的审魔剑，使它变小变慢|Layers of ice cloud slow and shrink a falling light sword|穆宁雪|1668
+冰暴流星锤|Ice Meteor Hammer|超阶衍生|手握冰环锁链，末端是巨大冰锤，挥舞成冰霜风暴|A chain of ice rings with a massive hammer head, swung into a frost storm|朱杞|1854,1855
+月冰闪|Moon Ice Flash|冰系近中程|手刀凝霜，挥出直径约十米的冰霜月牙|A hand-blade of frost throws a crescent about 10 m across|穆宁雪|1984
+冰印隔断|Ice Seal Barrier|冰系防御|在两人之间瞬间立起冰印结界|Raises an ice-seal barrier between two people|穆宁雪|2071
+冻息化尘|Freeze to Dust|冰系反制|寒气吹过，未爆的火球直接熄灭成白色尘埃|Cold breath snuffs fireballs into white dust before they explode|穆白|2210
+寒冰巨拳|Giant Ice Fist|冰系超然力|踩出巨型冰靴、打出寒冰巨拳|Forms giant boots and fists of ice|狄克军佐|2281
+冰鵬展翅|Ice Roc Spreads Its Wings|冰系变招|雨中冰屑突然变成尖刺羽绒射出|Ice flakes in the rain suddenly become spiked feathers|穆白|2314
+极寒·冰却|Deep Cold: Ice Quench|超阶|让大片岩浆蒸汽降温成冰块，用来救人灭火|Chills lava steam into falling ice; used to put out fire and save an ally|白豹|2352|极寒，冰却
+零境封印|Zero-Realm Seal|超阶|一层套一层的冰晶镜墙把目标封在里面|Nested walls of crystal mirrors seal the target layer after layer|白豹|2356,2358
+冰铅|Ice Lead|超阶封印|不求伤害，专门封印和控制|A seal used purely for control|白豹|2365,2366
+冰晶体魔方|Ice Crystal Cube|超阶封印|把人困在冰晶魔方中，险些困死莫凡|Traps a person inside an ice cube puzzle; nearly caged Mo Fan|白豹|2365
+冰川天降|Glacier Descends|超阶三级|大地冻成冰原，巨型冰川拔地而起|The land freezes and a vast glacier rises from it|白豹|2368
+冰川崩裂|Glacier Collapse|超阶三级|冰川从空中裂开，空气倒旋，可瞬间毁灭上千人|The glacier splits open overhead; able to wipe out a thousand people at once|白豹|2369
+画术·冰川天陷|Painting Art: Glacier Sky-Fall|超阶（冰笔雪砚）|用冰笔作画，把画中的冰川变成现实砸下（出现在章名）|Paints a glacier with the Ice Brush and makes it real|穆白|2521|冰川天陷/冰川倒挂
+画雪成兵|Snow Painted into Soldiers|超阶（冰笔雪砚）|以雪画出兵阵，威力可比“冰姬雪泣”第三级|Paints an army out of snow; rivals level 3 of Snow Maiden's Tears|穆白|2663,2664
+天冰地晶|Heaven Ice, Earth Crystal|冰箭|冰箭飞过，海水、岩石、海风全部冻结|An arrow that freezes sea, rock and even the wind|穆宁雪|2522
+急冻冰掌|Flash-Freeze Palm|冰系近战|剑斩之后另一只手补上的冻结掌击|A freezing palm strike that follows a sword cut|穆宁雪|2520
+冰脉珊瑚|Ice-Vein Coral|冰系超然力|冰晶像珊瑚一样不停生长，把整片竹林变成冰珊瑚|Ice grows like coral until a whole grove is covered|侯泽|2430
+翅冰银晶|Silver-Winged Ice|超阶|冰翼扇击，贯骨冰霜横扫半公里|Ice wings beat out a bone-piercing frost half a kilometre wide|穆隐凤|2433
+天凤散羽|Heaven Phoenix Scatters Feathers|超阶|冰凤银翅洒下漫天锐羽，每片都能打穿山石|Silver wings rain razor feathers that each pierce rock|穆隐凤|2433
+冰羽爆|Ice Feather Burst|超阶|青色冰羽与地上的锐羽相触就连环爆炸|Blue feathers detonate on contact with those already on the ground|穆飞鸾|2439
+冰空苍鸾|Ice-Sky Azure Luan|超阶三级|召出遮天的青色冰鸾俯瞰战场，另一处写作“冰鸾俯瞰”|An azure ice bird fills the sky above the battlefield|穆飞鸾、范宁（借用）|2437,2613|冰空苍鸾/冰鸾俯瞰|薄冰苍鸾
+雪松冰森|Snow-Pine Ice Forest|超阶|冰雪松林压低全场温度，用来废掉对手的火系|A forest of ice pines lowers the temperature to cripple fire magic|范宁一方|2613
+瞬凝|Instant Freeze|高阶|目光带着冰系星座射出，把冲到面前的海柱瞬间冻住|A glance backed by a constellation freezes an onrushing pillar of sea|穆宁雪|1327
+冰画|Ice Painting|领域技|天空、沙滩、海水同时冻结，像时间静止一样|Sky, beach and sea freeze together as if time had stopped|穆宁雪|1668
+冰屿|Ice Isle|冰系超然力|一座冰岛像巨兽一样高速撞过来|An island of ice charges like a beast|侯泽|2431
+杀画·万锁绞杀|Killing Painting: Ten Thousand Chains|超然力（冰笔雪砚）|用笔尾甩出无数环扣冰锁，从四面八方绞杀|Flicks endless ice chains from the brush to strangle the target from all sides|法者白豹|2366|杀画
+冰刃咆哮|Roaring Ice Blades|冰系|冰刃群攻，用来打黑暗剑主|A volley of ice blades used against the dark swordsman|穆白|1609
+雪砚山|Snow Inkstone Mountain|法器技（冰笔雪砚）|雪砚变成山峦砸下，方圆十几公里化为冰河冰川|The inkstone becomes a mountain and freezes more than ten kilometres of land|穆白|2664
+冰冻法阵|Sea-Freezing Array|冰系法阵|在海面冻出体育馆大小的冰面扎营|Freezes a stadium-sized camp out of the sea|军方|2463
+冰雪封魔阵|Ice-Snow Demon-Sealing Array|冰系法阵|许多阵法法师合力封锁一片区域，透支施法会丧命|Many mages seal an area; overdrawing it kills them|军方阵法法师|500,504|冰雪封魔
+冻结之阵|Freezing Array|军团协同|大队冰系法师同时施法，把长沟防线冻上一米厚的冰|A company of ice mages freezes a trench line under a metre of ice|军队|1527|冻结之阵
+## 冰晶刹弓的箭
+冰晶刹弓|Ice Crystal Bow|祖传魔弓|以灵魂唤出的冰弓，威力远超自身修为，但消耗魂力和寿命|An heirloom bow called from the soul; far above the user's level but costs soul and lifespan|穆宁雪|299,595,2442
+粉碎箭|Shatter Arrow|魔弓箭技|时间像停住一样，箭过之处掀起粉碎风暴|Everything stands still, then a pulverising storm follows the arrow|穆宁雪|1105
+寂止箭|Arrow of Stillness|魔弓箭技|箭飞过一片寂静，所有东西变成冰川，连黑暗气息也冻住|Total silence; all it passes becomes glacier, even dark energy|穆宁雪|1141
+镇灵箭|Spirit-Quelling Arrow|魔弓箭技|箭插入地面，涟漪形成冰息镇地，减弱上空的威压|Planted in the ground, it spreads a calming field that weakens pressure from above|穆宁雪|2437
+冰渊·屠灵箭|Ice Abyss: Spirit-Slaying Arrow|魔弓箭技|箭还没落地，山峰已一座座泯灭；再用等于自杀|Peaks vanish before it even lands; using it again would be suicide|穆宁雪|2441,2442|屠灵箭
+极尘冰弓|Polar Dust Ice Bow|魔弓（后期）|极南归来后的冰弓，禁咒层次|Her later bow after the far south, at forbidden-curse level|穆宁雪|3184,3185
+异元·冰寂冥界|Otherworld: Silent Ice Netherworld|禁咒级箭技|用异空之霜凝成的箭，造出一个没有光也没有生命的死寂冰界|An arrow of otherworldly frost that creates a realm with no light and no life|穆宁雪|3189|冰寂冥界
+血释|Blood Release|魔弓形态|冰晶刹弓的最后一层封印：全身和弓都燃成邪红色，把周围打入极寒；代价是燃烧魂力|The bow's last seal: wielder and bow burn crimson and the land plunges into deep cold, at the cost of soul power|穆宁雪|2440
+## 禁界与禁咒
+绝对禁界·雪神蔑|Absolute Forbidden Domain: Snow God's Disdain|天种禁界|雪白光轮扫过，对方的冰系力量立刻静止，修为再高也要服从规则|A white wheel of light sweeps out and the opponent's ice simply stops, whatever their level|穆宁雪|2430,2434|雪神蔑
+绝对禁界·叛逆元素|Absolute Forbidden Domain: Rebel Elements|天种禁界|让范围内的元素背叛原来的施法者|Elements inside the area turn against whoever commanded them|穆宁雪|3015
+冰禁咒（穆宁雪）|Ice Forbidden Curse (Mu Ningxue)|禁咒|她在极南踏入冰系禁咒；书中没有给出这个禁咒的专名|She reaches ice forbidden level in the far south; the curse itself is not named|穆宁雪|3183|冰禁咒
