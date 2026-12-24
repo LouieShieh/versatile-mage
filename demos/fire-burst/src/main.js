@@ -16,7 +16,7 @@ const TEST = location.hash === '#test';
 function start() {
   const canvas = $('#c');
   const gl = canvas.getContext('webgl2', { antialias: false, alpha: false, powerPreference: 'high-performance', preserveDrawingBuffer: TEST });
-  if (!gl || !(gl.getExtension('EXT_color_buffer_float') || gl.getExtension('EXT_color_buffer_half_float'))) { $('#load').textContent = '这个浏览器不支持所需的 3D 功能（WebGL2），请换新版 Chrome 或 Safari 打开。'; return; }
+  if (!gl || !(gl.getExtension('EXT_color_buffer_float') || gl.getExtension('EXT_color_buffer_half_float'))) { $('#load').textContent = '这个浏览器不支持所需的 3D 功能（WebGL2），请换新版 Chrome 或 Safari 打开。 | This browser lacks the required 3D support (WebGL2). Please use a recent Chrome or Safari.'; return; }
   gl.getExtension('OES_texture_float_linear');
   const renderer = new THREE.WebGLRenderer({ canvas, context: gl, antialias: false, powerPreference: 'high-performance' });
   renderer.toneMapping = THREE.NoToneMapping; renderer.outputColorSpace = THREE.LinearSRGBColorSpace; renderer.setPixelRatio(1);
@@ -36,7 +36,7 @@ function start() {
   };
 
   // ---------- 尺寸与画质 | Size and quality ----------
-  const QL = [{ n: '高', d: 1.5, v: 620e3, q: 1 }, { n: '中', d: 1.15, v: 380e3, q: .6 }, { n: '低', d: .85, v: 210e3, q: .25 }, { n: '极低', d: .6, v: 120e3, q: 0 }];
+  const QL = [{ n: '高 High', d: 1.5, v: 620e3, q: 1 }, { n: '中 Medium', d: 1.15, v: 380e3, q: .6 }, { n: '低 Low', d: .85, v: 210e3, q: .25 }, { n: '极低 Very low', d: .6, v: 120e3, q: 0 }];
   let W = 0, HH = 0;
   function resize() {
     const w = innerWidth, h = innerHeight; const q = QL[quality]; const dpr = Math.min(window.devicePixelRatio || 1, q.d); W = Math.round(w * dpr); HH = Math.round(h * dpr);
@@ -47,13 +47,13 @@ function start() {
   // ---------- 界面 | Interface ----------
   const dots = Array.from({ length: 7 }, () => { const i = document.createElement('i'); $('#dots').append(i); return i; });
   const ui = {
-    star: () => {}, info: (e) => { if (cine) return; $('#dist').textContent = `落点 ${spell.last.dist.toFixed(1)} 米`; $('#dist').className = 'on'; clearTimeout(ui.t); ui.t = setTimeout(() => ($('#dist').className = ''), 1800); },
+    star: () => {}, info: (e) => { if (cine) return; $('#dist').textContent = `落点 Impact ${spell.last.dist.toFixed(1)} 米 m`; $('#dist').className = 'on'; clearTimeout(ui.t); ui.t = setTimeout(() => ($('#dist').className = ''), 1800); },
     tick: () => { const c = spell.state === 'cast', h = spell.state === 'hold'; dots.forEach((d, i) => { const on = h || (c && spell.u > StarTrack.lockAt(i)); d.className = on ? (h || spell.u > StarTrack.CONV ? 'on hot' : 'on') : ''; }); $('#dots').className = c || h ? 'show' : ''; $('#cross').style.opacity = started && !cine && view === 0 ? 1 : 0;
-      const s = []; if (slowOn) s.push('慢放中（Q 恢复）'); if (P.detonate === 'manual') s.push(spell.armed() ? '火团待爆：按 F 或右键握拳' : '手动引爆模式'); if (cine) s.push('自动演示中（C 退出）'); if (view === 1) s.push('正面视角'); if (view === 2) s.push('落点视角'); const x = s.join('　'); if ($('#stat').textContent !== x) $('#stat').textContent = x; },
+      const s = []; if (slowOn) s.push(['慢放中（Q 恢复）', 'Slow motion (Q to resume)']); if (P.detonate === 'manual') s.push(spell.armed() ? ['火团待爆：按 F 或右键握拳', 'Fireball armed: press F or right-click'] : ['手动引爆模式', 'Manual detonation']); if (cine) s.push(['自动演示中（C 退出）', 'Auto demo (C to exit)']); if (view === 1) s.push(['正面视角', 'Front view']); if (view === 2) s.push(['落点视角', 'Impact view']); const x = [0, 1].map((i) => s.map((p) => p[i]).join('　')).join('\n'); if ($('#stat').textContent !== x) $('#stat').textContent = x; },
   };
-  const SL = [['outerR', '火浪外圈半径', 1, 12, .5, '米'], ['coreR', '中心火球半径', .3, 4, .1, '米'], ['castTime', '释放时间', .2, 4, .1, '秒'], ['speed', '飞行速度', 10, 100, 5, '米/秒'], ['push', '冲击力', 0, 30, 1, ''], ['hush', '爆前停顿', 0, .6, .02, '秒'], ['slow', '慢放倍率', .05, .6, .05, '倍'], ['flash', '闪光强度', 0, 1.5, .1, ''], ['shake', '镜头震动', 0, 1.5, .1, ''], ['volume', '音量', 0, 1, .05, '']];
+  const SL = [['outerR', '火浪外圈半径|Outer radius', 1, 12, .5, '米 m'], ['coreR', '中心火球半径|Core radius', .3, 4, .1, '米 m'], ['castTime', '释放时间|Cast time', .2, 4, .1, '秒 s'], ['speed', '飞行速度|Flight speed', 10, 100, 5, '米/秒 m/s'], ['push', '冲击力|Blast force', 0, 30, 1, ''], ['hush', '爆前停顿|Hush before blast', 0, .6, .02, '秒 s'], ['slow', '慢放倍率|Slow-motion rate', .05, .6, .05, '倍 ×'], ['flash', '闪光强度|Flash', 0, 1.5, .1, ''], ['shake', '镜头震动|Camera shake', 0, 1.5, .1, ''], ['volume', '音量|Volume', 0, 1, .05, '']];
   const fmt = (v, s) => (+v).toFixed(s < .1 ? 2 : s < 1 ? 1 : 0);
-  $('#sl').innerHTML = SL.map(([k, n, a, b, s]) => `<label for="p-${k}"><span>${n}</span><output id="o-${k}"></output><input id="p-${k}" type="range" min="${a}" max="${b}" step="${s}"></label>`).join('');
+  $('#sl').innerHTML = SL.map(([k, n, a, b, s]) => `<label for="p-${k}"><span>${n.replace('|', '<span class="en" lang="en">')}</span></span><output id="o-${k}"></output><input id="p-${k}" type="range" min="${a}" max="${b}" step="${s}"></label>`).join('');
   const sync = () => { for (const [k, , , , s, u] of SL) { $('#p-' + k).value = P[k]; $('#o-' + k).textContent = fmt(P[k], s) + (u ? ' ' + u : ''); } document.querySelectorAll('[data-cast]').forEach((b) => b.setAttribute('aria-pressed', Math.abs(P.castTime - b.dataset.cast) < .01)); document.querySelectorAll('[data-det]').forEach((b) => b.setAttribute('aria-pressed', P.detonate === b.dataset.det)); document.querySelectorAll('[data-q]').forEach((b) => b.setAttribute('aria-pressed', qAuto ? b.dataset.q === 'auto' : +b.dataset.q === quality)); $('#rng').checked = P.showRange; sound.setVol(P.volume); };
   for (const [k] of SL) $('#p-' + k).addEventListener('input', (e) => { P[k] = +e.target.value; if (k === 'coreR' && P.outerR < P.coreR) P.outerR = P.coreR; if (k === 'outerR' && P.coreR > P.outerR) P.coreR = P.outerR; sync(); });
   document.querySelectorAll('[data-cast]').forEach((b) => b.addEventListener('click', () => { P.castTime = +b.dataset.cast; sync(); })); document.querySelectorAll('[data-det]').forEach((b) => b.addEventListener('click', () => { P.detonate = b.dataset.det; sync(); }));
@@ -127,8 +127,8 @@ function start() {
   // ---------- 预热：先把所有着色器编译好，第一次释放不卡 | Warm-up: compile all shaders first so the first cast does not stutter ----------
   resize(); sync(); step(.016); for (const m of vols.scene.children) { m.visible = true; } for (const m of vols.list) { m.position.set(0, 1, 6); } spell.track.mesh.visible = spell.track.stars.visible = true; render(); for (const m of vols.scene.children) m.visible = false; spell.track.hide(); if (!TEST) attract(true); for (let i = 0; i < 30; i++) step(.016); render();
   $('#load').hidden = true; $('#start').classList.add('ready');
-  let last = 0, acc = 0, n = 0, fa = 0, fn = 0; const loop = (now) => { const rdt = Math.min(.05, (now - last) / 1000 || .016); const raw = now - last; last = now; step(rdt); render(); if (raw < 1200) { fa += raw; if (++fn >= 30) { if (panel) $('#fps').textContent = `${Math.round(1000 * fn / fa)} 帧/秒，当前画质：${QL[quality].n}`; fa = fn = 0; } } if (qAuto && started && raw < 1200 && document.visibilityState === 'visible') { acc += raw; if (++n >= 45 || (acc > 2500 && n > 3)) { const avg = acc / n; if (avg > 24 && quality < QL.length - 1) { quality++; resize(); } acc = 0; n = 0; } } requestAnimationFrame(loop); };
+  let last = 0, acc = 0, n = 0, fa = 0, fn = 0; const loop = (now) => { const rdt = Math.min(.05, (now - last) / 1000 || .016); const raw = now - last; last = now; step(rdt); render(); if (raw < 1200) { fa += raw; if (++fn >= 30) { if (panel) $('#fps').textContent = `${Math.round(1000 * fn / fa)} 帧/秒 fps，当前画质 Quality：${QL[quality].n}`; fa = fn = 0; } } if (qAuto && started && raw < 1200 && document.visibilityState === 'visible') { acc += raw; if (++n >= 45 || (acc > 2500 && n > 3)) { const avg = acc / n; if (avg > 24 && quality < QL.length - 1) { quality++; resize(); } acc = 0; n = 0; } } requestAnimationFrame(loop); };
   window.__demo = { step, render, spell, mage, world, sparks, cam, P, pipe, renderer, sound, vols, set: (o) => { if ('yaw' in o) yaw = mage.yaw = o.yaw; if ('pitch' in o) pitch = o.pitch; if ('view' in o) view = o.view; if ('started' in o) { started = o.started; $('#start').hidden = true; $('#hud').hidden = false; } if ('slowOn' in o) slowOn = o.slowOn; if ('quality' in o) { quality = o.quality; resize(); } if (o.keys) Object.assign(keys, o.keys); }, get state() { return { time, cine, trauma, quality, W, HH, locked, view, yaw, pitch }; }, runCine, endCine, resize };
   if (!TEST) requestAnimationFrame((t) => { last = t; loop(t); });
 }
-requestAnimationFrame(() => setTimeout(() => { try { start(); } catch (e) { console.error(e); document.querySelector('#load').textContent = '启动失败：' + e.message; } }, 30));
+requestAnimationFrame(() => setTimeout(() => { try { start(); } catch (e) { console.error(e); document.querySelector('#load').textContent = '启动失败 | Failed to start: ' + e.message; } }, 30));
