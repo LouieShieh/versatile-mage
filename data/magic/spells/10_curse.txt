@@ -1,0 +1,35 @@
+@诅咒系|Curse
+> 诅咒系的技能都是提前布下的，施法者死了诅咒也照样继续（129）；心灵系和光系可以破解（129、506）。| Curses are laid in advance and go on even if the caster dies (ch. 129); mind and light magic can break them (chs. 129, 506).
+邪蛛之阱|Evil Spider Trap|中阶|提前布好的陷阱，用看不见的黑丝捆住全身并一点点夺走灵魂；第三级会化出狂蛛亡魂攻击精神|A trap laid beforehand: unseen black threads bind the body and draw out the soul; at level 3 a spider spirit attacks the mind|朝赫、罗冕、鬼妇|129,392,506,1094
+恐惧之霾|Haze of Fear|诅咒系（推定初阶）|放大目标内心的恐惧，造成幻听、打断星图；修为够高还能酿成噩梦幻觉，让人精神崩溃|Magnifies inner fear, causes voices in the head and breaks star maps; a strong caster can brew full nightmares|史瑞夫、恶犬类召唤物|915
+鬼刑|Ghost Punishment|高阶|身后浮现小山般的恶鬼，直接撕扯灵魂，造成难以愈合的灵魂创伤；属于持续性技能，要不停消耗魔能维持，施法者可以中途解除|A towering ghost tears at the soul and leaves wounds that hardly heal; it must be fed continuously and can be cancelled|艾江图、贝利、白布人鬼妇|504,737,986,1094
+诅咒借体术|Curse Possession|超阶（祖家传承）|把强大妖魔的魂封在魔具里，再借到自己身上，获得它的一部分能力；冥鬼妖主就是其中一个|Seals a monster's soul in a magic tool, then borrows its body and powers|祖向天|2109,2110,2112|诅咒借体|借体
+睡咒|Sleep Curse|诅咒系或心灵系（原文没写明）|古老旋律飘向鲨人巨兽，让它继续昏睡|An old melody that keeps a giant shark-man asleep|叶心夏|2632
+尘暴鬼刀|Dust-Storm Ghost Blade|借体战技|借来的黑暗之力化成尘暴，内含成千上万影刃，一刀吞没上百栋楼（莫凡被影裔长者附身时也用出同级刀法）|A storm of shadow blades that swallows a hundred buildings in one swing|莫凡（影裔长者附身）|2111
+灵魂重创|Soul Trauma|诅咒系|让灵魂遭受刑罚般的折磨，创伤难愈，还会折寿|Torments the soul; the wound may never heal and shortens life|奥霍斯诅咒系学员|2286
+凛咒凝视|Grim-Curse Gaze|召唤物技|凛咒地狱三头犬的精神凝视，被司夜统治的黑暗挡住|The cursed hell-hound's mental stare; blocked by a field of darkness|犬男的地狱犬|1281,1586
+绝瞳石化|Petrifying Gaze|石化异术|目光让对手的腿变成岩石，越来越沉|A look turns the enemy's legs to stone|潘西|1327
+@亡灵系|Undead
+> 亡灵系最接近召唤系，限制是白天不能召唤（600）；只有亡灵系法师天生能采集精魄（70）；许多城市禁止在非战斗时召唤（1021）。| Close to summoning, but usually unable to call in daylight (ch. 600); only undead mages naturally harvest spirit essence (ch. 70).
+亡灵召唤|Undead Summoning|亡灵系主体能力|召唤木乃伊、幽灵祭司、骷髅等亡灵替自己作战；埃及法师多与冥界木乃伊签有特殊契约|Calls mummies, ghost priests, skeletons and the like; many Egyptian mages hold pacts with mummies|米奥斯、史瑞夫、方谷等|853,913,1393,1612|亡灵系
+亡灵无限召唤（法老源泉）|Endless Summoning (Pharaoh's Spring)|借外物|用法老源泉让亡灵法师长时间大量召唤，相当于人人有一个不停的“召唤狂潮”|The Pharaoh's Spring lets undead mages summon on a mass scale for a long time|史瑞夫一方|1578|法老源泉
+冥界之门|Gate of the Underworld|秘法、大型仪式|打开通往冥界的门，借道或召唤冥君蛙一类的冥界生物；开启后维持三年|Opens a way to the underworld to pass through or to call beings such as the underworld frog; stays open three years|黑教廷、米奥斯、九幽后等|1378,1426,1575,1615
+骷髅鬼魔树|Skeleton Fiend Tree|高阶|在沼泽里用大量骸骨养出会蠕动的鬼树，枝叶伸展几百米，骷髅傀儡跟着猎杀活人|Raises a crawling tree of bone in a swamp, with hundreds of metres of branches and skeletal puppets|褐色叛军的亡灵法师|2311,2312,2313,2316|骷髅鬼魔/骷髅沼泽树/鬼魔树
+亡灵炼狱|Undead Purgatory|超阶以上|血雾笼罩成古代战场，踏进去就像进了鬼门|A blood mist becomes an ancient battlefield, like stepping through the gate of the dead|林康|2686
+血饮邪风（饮血邪风）|Blood-Drinking Evil Wind|亡帝之力|穿魂之风（两种写法都有），无视盔甲、魔具和结界，直接把灵魂撕碎|A soul-piercing wind that ignores armour and barriers and shreds the soul|斩空（亡帝）|2079,2084,2088|饮血邪风
+凛咒地狱犬|Hellhound of the Dread Curse|三系融合召唤|召唤系、诅咒系、亡灵系三系合一的特殊仪式，召出位面次序者级别的地狱犬|A ritual fusing summoning, curse and undead magic to call a hound from another plane|黑教廷杀手|1267,1268,1281
+爆体|Corpse Burst|亡灵系|命令木乃伊的头颅膨胀爆炸，骨片横飞|Orders a mummy's head to swell and explode|赛义德|863
+墨河|Ink River|亡灵系加铁笔|一笔写出湍急黑河，淹没冰雪士兵|One stroke of the brush becomes a raging black river|林康|2679
+通灵之术|Spirit Sight|亡灵系|看见不同亡灵的灵魂颜色，用来分辨强弱|Sees the colour of each undead soul to judge its rank|罗教授|2625
+邪龙驭天|Evil-Dragon Host|亡帝之力|三千邪龙席卷倒映圣城|Three thousand evil dragons sweep the mirrored Holy City|斩空（亡帝）|2085
+@毒系|Poison
+> 毒系是最没有固定套路的系别之一，每个人练出来的都不一样（1056）；对高等妖魔很多毒会失效（1858）。| Poison is among the least standardised elements; every mage develops it differently (ch. 1056). Many poisons fail on higher monsters (ch. 1858).
+毒穴·噬蜂|Poison Den: Devouring Bees|中阶|掌心毒穴放出尘埃大小的毒蜂，钻进伤口啃咬，还会腐蚀鳞甲；怕被大风吹散|Dust-sized venom bees swarm into wounds and corrode scales; a strong wind can scatter them|祖吉明|736,737,808|毒穴
+毒牙|Venom Fang|高阶（推定）|目标背后突然出现两颗巨大毒牙，像看不见的毒蟒一样咬下|Two huge fangs appear behind the target and bite like an unseen serpent|祖吉明|1052
+毒变（毒铠之身）|Poison Mutation|高阶|把毒系高阶魔法练到自己身体上，再结合妖魔血脉，变成长着肉刀的毒兽，硬吃一记陨拳只留焦痕|High-tier poison trained into the body and mixed with monster blood: a bladed beast that shrugs off a meteor fist|卡索|975|毒系高阶魔法修炼到他自身
+复仇蝇|Vengeance Flies|中阶|施法者一受伤毒蝇就出现，死追伤害他的人|Flies that appear when the caster is hurt and hunt whoever did it|洋介|1060
+万噬之风|All-Devouring Wind|超阶|由毒飞虫组成的风，过处寸草不生|A wind made of venomous insects that strips everything bare|石千寿|1237
+毒系蚀化|Poison Dissolution|超阶|能把人直接化成血水，也会让周围植物枯败；没有专名|Dissolves a person into blood and withers plants nearby; unnamed|超阶毒系法师|1365|化成血水
+狂液|Rage Fluid|人物特殊能力|从口中喷出血红毒液，铁片沾到就融化|Sprays red venom that melts iron plate|红魔陆昆|2402
+虫偶孵化|Insect Puppet Hatching|毒系（虫巫师）|极速孵化没有灵魂的虫物，一切都来自施法者本体|Hatches soulless insects at speed, all controlled from the caster's own body|安卡曼（虫巫师）|2338|虫偶
+毒系的几条修行路线|Schools of poison magic|毒系修行路线|毒系修行分几路：苏小洛偏重调药（669）；石千寿以养毒虫为修，能攻能守但太依赖虫子；还有一路纯粹用毒进攻、腐蚀（1238）|Different schools: medicine-making (ch. 669); raising insects, versatile but dependent on them; or pure corrosive attack (ch. 1238)|苏小洛、石千寿|669,1238|毒系

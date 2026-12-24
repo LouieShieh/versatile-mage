@@ -1,0 +1,61 @@
+@召唤系|Summoning
+> 召唤系是次元魔法；召唤物的强弱取决于修为、技能级别和已有的次元兽（1518）。高阶召唤的星座构架最慢，最怕被打断（1302）。| Strength depends on cultivation, spell level and the bonded beast (ch. 1518); high-tier summoning is the slowest to construct (ch. 1302).
+次元召唤|Dimensional Summon|初阶|划开位面裂痕，唤来召唤位面的兽作战，魔法结束就回去；莫凡唤的是幽狼兽，后来进阶为疾星狼、飞川皑狼|Tears open a rift and calls a beast from the summoning plane until the spell ends|莫凡、江昱等|141,144,517,1083|召唤
+契约召唤|Contract Summon|中阶|用契约印记烙在妖魔灵魂上，签成契约兽，存进契约空间随时唤出；成长要靠主人喂资源|Brands a contract mark on a monster's soul; the beast lives in a contract space and can be called any time|陆正河（幽纹暴狼）、莫凡（小炎姬）|202,260,268,1618|契约召唤|契约兽
+灵魂契约|Soul Contract|契约变体|高位者可以用自己灵魂受伤为代价，对下位者下达很难违抗的命令|The superior can issue near-irresistible orders at the cost of soul damage|乌纳斯、蓝蝙蝠等|1390,1403
+召唤兽潮|Summoned Beast Tide|高阶|打开次元之门，唤来成群妖兽冲锋践踏；种类跟技能级别和次元兽有关，有第二级|Opens a gate and a whole herd charges through; the species depends on level and bonded beast|江昱（银铠巨犀）、莫凡（白狼群）|924,1018,1302,1518,1702|兽潮|银犀群
+召唤兽潮·白狼盛宴|Beast Tide: White Wolf Feast|高阶变式|唤出噬月白狼和白纹魔狼围猎|Calls packs of white wolves to hunt|莫凡|2161|白狼盛宴
+召唤狂潮|Summoning Frenzy|高阶（魔具或圣地加持）|规模远超普通兽潮，莫凡在帕特农圣裁战里唤出满街白狼|A tide far beyond normal scale|莫凡|1166,1597
+虫领国度·位面之门|Insect Kingdom: Gate of Planes|高阶变式|地面开出黑洞，涌出虫族|A black pit opens and insects pour out|哲罗|1132,2319|虫领国度|位面之门
+猛犸兽潮|Mammoth Tide|高阶变式|十五米高的霜冻猛犸群踏平植物城墙|Fifteen-metre frost mammoths trample a wall of thorns|江昱|2320
+上古魔门|Ancient Demon Gate|超阶|打通召唤位面深处的上古之门，请统治级古兽出战；门有三种，见下|Opens an ancient gate and asks a ruler-class being to fight; there are three known gates|莫凡、江昱、庞莱|2732,2744,2791
+千族精灵塔|Tower of a Thousand Spirit Clans|超阶（第一座魔门）|唤来古老元素精灵，如雷司、魁崖魔君；有随机性，也可能失败；配合融合法门可以指定属性|Ancient elemental spirits such as Leisi; random and may fail; fusion can steer the element|莫凡|2732,2734,2742|千族精灵塔|雷司
+万龙谷|Valley of Ten Thousand Dragons|超阶二级|唤来骨龙一类的远古巨龙|Calls ancient dragons such as a bone dragon|江昱|2737,2783|万龙谷
+亡国兽冢·国兽|Tomb of Fallen Nations: National Beast|超阶顶端到禁咒级|请出沉睡的古国圣兽，要靠十几年诚意沟通，只答应出战一次|Asks a sleeping national beast to fight once, after more than a decade of patient appeal|庞莱|2732,2791,2792|亡国兽
+召唤系禁咒|Summoning Forbidden Curse|禁咒|只提到帝都需要一名召唤系禁咒法师，没有写招式|Only mentioned; no spell described|未出场|2788
+附体|Spirit Possession|契约兽能力|元素契约兽（小炎姬）附在主人身上，火系威力暴涨，拳上带劫炎|An elemental contract beast merges with its master and multiplies fire power|莫凡、小炎姬|546,596,622,681
+通灵术|Spirit Channelling|通灵系特殊能力（无正式系别）|罗教授用通灵之眼看见并召出幽灵，向它问话|A professor sees and calls up ghosts to question them|罗教授|2623,2747
+@空间系|Space
+> 空间系没有灵种、魂种，威力全看精神力，分小、中、大三境共九境（1107）；敌人越擅长硬扛越怕它。| Space magic has no seeds; its power follows mental strength, graded in nine stages over three realms (ch. 1107).
+## 初阶：念控
+念控|Mind Control (telekinesis)|初阶|用意念隔空移动物体或人，可以抓、扯、抛|Moves people and objects by will: grab, pull, throw|艾江图、莫凡|724,906
+念控·虚爪|Mind Control: Void Claw|初阶|虚空之爪抓住目标往回拽或砸向地面|An unseen claw seizes the target and slams it down|莫凡|773,899,900,1205|虚爪|虚空之爪
+念控·退散|Mind Control: Repel|初阶|以自己为中心猛地弹开周围的敌人|Bursts outward and throws back everyone nearby|莫凡、艾江图|906,923|退散
+念控·石落|Mind Control: Rockfall|初阶|用意念操控重物、巨石砸下|Drops heavy objects on the enemy|莫凡|1077|石落
+静止念令|Stillness Order|初阶（需中境界精神力）|伸手一按，飞来的魔法和敌人全部停在半空|A raised palm freezes spells and enemies in mid-air|艾江图、莫凡|1058,1146,1753|静止
+意念重炮|Thought Cannon|初阶蓄力型|不带轨迹的念力炮，一发差点打死大母蛇；海蒂能三重连发|A cannon of pure will with no visible path; Heidi can fire three at once|海蒂|1531,1545,1567|[意念][念力]重炮
+意念千丝万缕|Thought: Countless Threads|初阶变式|同时抓住成群目标，让它们互相撞击|Grabs a whole flock at once and smashes them together|莫凡、海蒂|1481,1847,1887|千丝万缕
+意念·解体|Thought: Dismantle|初阶变式（高精神境界）|先定身，再把食尸骨鱼一根根骨头拆开|Holds bone fish still and takes them apart bone by bone|莫凡|2891|解体
+空气连弩|Air Crossbow|初阶加中阶组合|把气流捏成连发弩箭，配合次序之变还能折返回来|Shapes air into rapid bolts; with chaos magic they turn back for another pass|莫凡|1887,1899,1960|空气连弩|空气箭矢
+空气指|Air Flick|初阶变式|手指一弹，打出万斤重的空气震波|A flick of the finger sends out a crushing shockwave|莫凡|2396
+吊球|Wrecking Ball|初阶念控的应用|操控废车场的实心吊球砸人|Swings scrapyard wrecking balls at the enemy|莫凡|2402
+隔空碎心|Heart Crush at a Distance|空间系（阶位未明）|越过防御直接攻击内脏|Ignores armour and strikes the organs|紫鬼|1401
+隔空移物|Telekinesis|初阶|远距离移动小物件，偷换邪珠时用过|Moves small objects from afar; once used to swap an evil pearl|莫凡、冷猎王|801,2387
+意念成钢|Will of Steel|初阶以上（意念用法）|把意念凝成钢铁裹在脚上踢门，或凝成墙挡住寒铁巨拳|Hardens willpower into a steel boot or wall|莫凡|2165,2168,2363|意念
+## 中阶：空间律动
+空间律动·压缩|Spatial Rhythm: Compress|中阶一级|菱形空间承受几倍到上百倍的压力，也能调成重力|A diamond of space bears from several to a hundred times normal pressure|莫凡|920,940,1462|空间律动.{0,2}压缩|空间压缩
+空间律动·重力|Spatial Rhythm: Gravity|中阶一级变式|把目标压在重力空间里动弹不得，也叫“重力空间”|Pins the target inside heavy gravity|莫凡、艾江图|924,1035,1052,2419|重力
+空间律动·时滞|Spatial Rhythm: Time Lag|中阶二级|让飞来的能量、物体大幅减速，修为够高会完全停住；靠速度取胜的攻击威力打折|Slows everything that flies in, at high skill to a full stop|莫凡|920,923,1205|时滞
+空间律动·裂痕|Spatial Rhythm: Rift|中阶三级|空间裂开，扫过之处直接化为乌有|Space splits and whatever it crosses ceases to exist|空间法师|920|裂痕
+空间律动·剑痕|Spatial Rhythm: Sword Scar|中阶变式|看不见的巨剑从高空刺落|Invisible giant swords plunge from the sky|阿莎蕊雅|1140|剑痕
+空间律动·巨人之踏|Spatial Rhythm: Giant's Tread|中阶变式|像隐形巨人一脚踩下，踩碎一片冥武士|An unseen giant stamps a whole squad flat|莫凡、海蒂|1498,1585|巨人之踏
+空间律动·钢铁意念|Spatial Rhythm: Steel Will|中阶变式（防御）|把意念裹在身上形成意念钢甲|Wraps the caster in armour made of will|莫凡|2118|钢铁意念|意念钢甲
+空间之墙|Wall of Space|中阶防御|六面空间墙护住自己，也能单面挡箭|Six walls of space around the caster, or one as a shield|莫凡、艾江图|923,1052,1095
+囚之空间|Prison Space|中阶变式|六面意念墙把敌人关在里面|Six walls that lock an enemy in|艾江图|1122
+停滞（空间滞留立场）|Stasis Field|空间系|十米范围内一切攻击物停在半空|Everything attacking within ten metres hangs still in the air|艾江图|1058|停滞|空间滞留
+空间之旅，瞬息之变|Spatial Voyage|空间系秘法|借空间剧烈扭曲带两人瞬间远离黑龙|Uses a violent warp to carry two people away from a dragon|阿莎蕊雅|1046|空间之旅
+时滞领域|Time-Lag Domain|空间系|菱形空间里，高速移动的物体都会大幅变慢甚至停住|In a rhombus of space fast things slow down or freeze|莫凡|1414
+空间戏法|Spatial Trick|空间系|让箭矢从意想不到的位置穿出，远近都能射中|Arrows come out where nobody expects them|莫凡|1887,1888
+## 高阶：瞬息移动
+瞬息移动|Blink|高阶|瞬间出现在别处；一级只能自己，二级能越过没有完全封闭的障碍，三级能作用于一片区域或别人；起势较长，用过后不能马上再用|Instant teleport; level 1 self only, level 2 past unsealed obstacles, level 3 affects an area or others; needs a wind-up|艾江图、莫凡、海蒂|726,1455,1553,1666,2169
+以物瞬移|Object-Swap Blink|高阶变式|和物体互换位置来移动|Moves by swapping with an object|鬼济|2181
+群体瞬息移动|Mass Blink|高阶顶端（大阵）|把几百人一起传送|Teleports several hundred people|古都军方空间法师、空间法师团|1411,2277|群体瞬息移动|瞬息移动大阵
+双瞬移|Double Blink|高阶|连续两次瞬移，先后救下两个人|Two blinks in a row to save two people|莫凡|2401
+## 超阶：空间罗盘
+空间罗盘·死轴|Spatial Compass: Death Axis|超阶|一秒内连续穿梭空间节点并刻下印记，节点连成银色罗盘后，一条死亡轴线贯穿要害；杀伤超过圣绝，看破核心节点才能破解|Leaps between nodes in a second, engraving a compass whose axis then runs the target through; beaten only by finding the key node|耀庭、金耀骑士、莫凡、南荣世家瘦老|654,1642,2280,2596,2696|死轴
+空间撕裂劈斩|Space-Tearing Slash|次元强者招式|三处幻影同时撕开空间，只有一处是真的|Three simultaneous rifts, only one of them real|沙利叶（圣牙法杖）|3093|空间撕裂
+空间瞳|Spatial Eye|超阶象征|空间系超阶后双眼的象征，与岩骨、雷穴同类|The bodily symbol of super-tier space magic, like stone bones or thunder acupoints|莫凡|2280
+空间跃迁之门|Gate of Spatial Leap|超阶以上|超远距离空间门，把几十人送到海外神庙，但精度有限、不能久开|Sends dozens of people overseas; imprecise and cannot stay open long|莫凡|番40|空间跃迁
+时空镜像结界|Space-Time Mirror Barrier|超阶|复制出一座没有活人的镜像城市供人交战，破坏不外泄；圣城倒映战场同理|Copies a city without its people so battles leave no real damage|圣裁法师|2069,2070,2074|镜像
+异空之霜|Frost of Outer Space|圣器技（空间系加霜）|从异空取来的一小滴霜，能冻结几十公里山河，也能冻死心脏|One drop of frost from beyond the sky freezes tens of kilometres, or a heart|沙利叶|3093,3094,3096|异空之霜|圣牙
+时间静止|Time Stop|次元法神级|番外里用空间凝固加混沌规则停住一整片区域，被停住的人意识仍在，所以原文称它是“伪时间”|In the epilogue frozen space plus chaos rules halt an area; victims stay conscious, so the text itself calls it "pseudo-time"|莫凡|番25|时间静止

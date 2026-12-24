@@ -1,0 +1,49 @@
+@治愈系|Healing
+> 治愈系不能恢复魔能（1129）；毒素会阻挡疗伤（299）；君主级妖魔附带的元素破伤可能永久不愈（1796）。| Healing cannot restore magic power (ch. 1129); poison blocks it (ch. 299); wounds from sovereign-class monsters may never close (ch. 1796).
+治愈之光|Light of Healing|初阶|贴近伤口慢慢修复，也能补充流失的血；内脏、骨骼、精神类伤要靠它一点点找到创口治|Close-range mending that also restores lost blood; used to find and treat internal wounds|叶心夏等|117,246,809|治愈
+治愈精灵|Healing Sprite|中阶|化出光之蝴蝶，自己寻找伤口，战斗中也能跟在身边不断修复皮肉、血管、筋脉；对内脏、灵魂伤效果很小|A butterfly of light that finds wounds by itself and keeps mending flesh and vessels in battle; weak on organs and soul|叶心夏、南荣倪|246,471,506,809
+宝瓶座|Aquarius Seat|高阶|星芒组成宝瓶守护伤者，大幅治好重伤，连断骨和疲惫都消除；有施法距离限制|Starlight forms a vase around the patient and heals even broken bones and exhaustion; limited range|佩丽丝、南荣倪|1075,1077,1121|宝瓶
+续骨屏|Bone-Mending Screen|治愈系（阶位未明）|给被撕断的下半身伤口整面封口止血|Seals off a torn-away wound|关溪溪|1292
+大治愈礼赞|Great Healing Laud|帕特农神庙秘法|保住将死之人的灵魂和命脉，要每月施一次，损耗施法者灵魂|Keeps a dying person's soul and lifeline from fading; must be repeated monthly and costs the caster's soul|叶心夏|1345
+复活神术|Divine Art of Resurrection|帕特农神女专属|让死者真正复活；对施法者和复活者都有条件，代价极大|Truly raises the dead; strict conditions on both sides and an enormous cost|叶心夏（帕特农神魂）|1109,1196,1948
+超阶治愈|Super-Tier Healing|超阶|只要还有一口气基本都能救活；没有专名|Can save almost anyone still breathing; unnamed|韩寂、庄越等|640,2629,2712|超阶
+黑水治愈|Black-Water Healing|妖魔能力|海王骷髅用黑水修复自己（妖魔技能，只列名）|The Sea-King Skeleton mends itself with black water (a monster skill)|海王骷髅|2525
+血液再生|Blood Renewal|治愈系|补充大量流失的血液|Restores heavy blood loss|治愈系法师|1875
+再生之术|Limb Regrowth|治愈系高阶以上|让断臂慢慢重新长出来（帕特农神庙）|Regrows a lost arm over time, at the Parthenon|帕特农神庙|1612
+肌体复苏之术|Body Revival|治愈系高阶以上|救回处在生死临界点的人，不必用复活神术|Brings back someone on the edge of death without a true resurrection|叶心夏|3123
+生命静息之术|Life Stasis|治愈系|冻结身体、延迟治疗，处理暂时无法解决的诅咒和疾病|Suspends the body so a curse or disease can be treated later|帕特农女贤者|3135
+@祝福系|Blessing
+> 帕特农神庙专属的系别，国内几乎见不到（940）；限制多、强度大。| An element exclusive to the Parthenon Temple (ch. 940).
+祝喃·强化|Blessing Chant: Empower|中阶（推定）|给队友的魔法加威力|Raises the power of allies' magic|南荣倪|940,1052|祝喃|强化祝福
+圣喃·强化|Holy Chant: Empower|高阶（推定）|强化范围更大，威力至少多三四成，对召唤生物也有效|A stronger blessing of 30–40% or more that also works on summoned creatures|叶心夏、南荣倪|1030,1077|圣喃
+祝福·强化|Blessing: Empower|祝福系|威力提升约三成，炎剑会变得更长更大|About 30% more power; a flame sword visibly grows|阿莎蕊雅|1130,1131|祝福
+神印礼赞|Divine Seal Laud|仪式|永久提高一个系的基础威力，一般 1.4 到 1.5 倍，莫凡的雷系得到两倍|A ritual that permanently raises one element's base power, usually ×1.4–1.5; Mo Fan's lightning got ×2|帕特农神庙殿母等|1079,1157,1428,2114
+迅捷思维|Swift Thought|祝福系|轻快节拍让星子自己排列，画星宫快几倍|A light rhythm that makes stars arrange themselves; star palaces are finished several times faster|叶心夏|2665
+月符|Moon Rune|祝福系高阶以上|赐给一名超阶法师，大幅提升毁灭基础威力，一天只能用一次，一次只给一人|Greatly raises one super-tier mage's base destructive power; once a day, one person at a time|南荣倪、叶心夏|2683,2684,2693
+铭文之壁|Wall of Inscriptions|叶心夏的光明独角兽能力|十几圈铭文化成壁垒，单个铭文就能挡下超阶攻击|A dozen rings of inscriptions; a single glyph can stop a super-tier hit|叶心夏、光明独角兽|2659,2666
+神恩浩荡|Boundless Divine Grace|圣城战阵口号|圣城法师齐声高呼的加持和战号，不是单独的攻击魔法|A battle cry and blessing shouted by Holy City mages, not an attack|圣城法师|2078,2087,2090
+星符守护（星符铠盾）|Star-Rune Guard|祝福系群法|给一百多人同时附上星符，自动跳出铠盾，能吸收高阶魔法|Gives over a hundred people runes that spring up as shields and absorb high-tier spells|叶心夏|2684,3135|星符
+安宁之曲|Song of Peace|祝福或心灵系（推定）|减轻大批伤员的痛苦，唤起求生意志|Eases the pain of many wounded and rouses their will to live|叶心夏|2706
+祈愿之法|Rite of Petition|神庙秘法|多人共同祈愿，人越多威力越大，能求风雨、治愈，也能求毁灭|A shared prayer that grows with the number praying; for rain, healing or destruction|殿母帕米诗|3126,3127
+白雀结界（神庙之佑）|White Sparrow Barrier|神女专属|神佑白雀展翅成结界，挡住金耀泰坦的黑斑之火；只有神女能唤醒|Blessed white birds spread into a dome that stops a titan's fire; only the Goddess can wake it|叶心夏|3132,3134,3135|白雀|神庙之佑
+@心灵系|Mind
+> 心灵系的威力取决于精神力，不需要灵种、魂种（1107）；施法极快，专门打断别人（1205）；能破解诅咒（129、506）。| Mind magic depends on mental strength, not seeds (ch. 1107); it is the fastest at interrupting casters (ch. 1205) and can undo curses (chs. 129, 506).
+心灵之涟·安抚|Ripple of Mind: Soothe|初阶|水纹一样的精神涟漪，平复人或妖魔的狂躁（也叫灵漪安抚）|Water-like ripples that calm people or beasts|叶心夏、丁雨眠|465,505,518,1070|安抚
+心灵之涟·躁怒|Ripple of Mind: Fury|初阶变式|红色涟漪让兽群发狂、互相攻击|A red ripple that drives a flock mad|蒋少絮|934|躁怒
+心灵冲击|Mind Shock|初阶（推定）|无形疾光直打精神，打断对方正在画的星轨、星图；对高一个境界的人成功率极低|An unseen bolt that breaks the star track being drawn; rarely works on someone a mental realm higher|丁雨眠、蒋少絮|516,953,1205
+心灵之墙|Mind Wall|中阶（推定）|在自己或同伴心里竖起屏障，挡住精神攻击和诅咒（也叫心墙）|A barrier raised in someone's mind against mental attacks and curses|叶心夏等|504,506,1075|心灵之墙|心墙
+心灵之刺|Mind Thorn|中阶（推定）|贯穿脑海的刺痛攻击|A stabbing pain through the mind|国府赛对手|1099
+心灵乱潮|Mind Turmoil|高阶（推定）|群体冲击，让一队人的几百颗星子同时脱轨|A group attack that throws hundreds of stars off course at once|蒋少絮|1058
+心混囚阵|Mind-Chaos Prison|中阶以上陷阱|预先布置，踩入的人被四面八方的心灵鬼剑刺中|A laid trap whose ghostly swords stab from every side|蒋少絮|993
+摄魂控心|Soul-Seizing Heart Control|高阶|直接操控别人的心智和身体，让他们替自己施法、攻击|Takes over other people's minds and bodies|白布人鬼妇|504,506,518
+摄魂控心·心幻|Soul-Seizing: Illusion|高阶变式|制造逼真幻觉|Creates lifelike illusions|德国队心灵系法师|1116
+碾心奏章|Mind-Crushing Movement|心灵系|更强的心灵冲击，用来切断对手对鬼刑的维持|A stronger shock used to cut off the upkeep of Ghost Punishment|艾琳|1094
+心画·静谧|Mind Painting: Serenity|超阶（推定）|把整片巫火之林瞬间抹成宁静画面，巫火全部消失|Turns a forest of witchfire into a calm painting; the fire vanishes|叶心夏|2658|心画
+烈心幻瞳|Blazing-Heart Phantom Eye|超阶（推定）|金色瞳光像烈日一样照射，和魔沟妖鬼比拼精神|A golden gaze like a burning sun in a contest of minds|丁雨眠|2497
+心灵迷宫|Mind Maze|心灵系|把人困在以自己记忆造出的虚假城市里|Traps a person inside a false city built from memory|敌方心灵系能力|2653
+恐惧墙|Wall of Fear|结界|绕着营地布置，让妖魔一靠近就害怕逃走|Laid around a camp so monsters flee on approach|北欧圣熊一方|2652
+心灵系禁咒|Mind Forbidden Curse|禁咒|只提到灵隐老僧是心灵系禁咒法师，没有写出招式|Only mentioned: the old monk of Lingyin is a mind forbidden mage|灵隐老僧|2883
+心灵恐慌|Mental Panic|心灵系|在兽群中散播恐慌，迫使它们撤退|Spreads panic through a beast horde to make it retreat|蒋少絮|1018
+催眠术|Hypnosis|心灵系|让人立刻入睡|Puts someone to sleep at once|阿帕丝等|1684,2519
+心灵魔法阵网|Mind-Magic Net|心灵系法阵|用砾金属网把安抚之涟放大，安抚整群邪鸟|A metal net amplifies a calming ripple over a whole flock|蒋少絮|1837
+天蝎之尾|Scorpion's Tail|心灵系（推定）|对方一调动星子，头颅就剧痛，无法施法|Splitting pain strikes the skull whenever the victim moves a star|范宁|2614

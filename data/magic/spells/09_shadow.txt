@@ -1,0 +1,68 @@
+@暗影系|Shadow
+> 光系驱散、圣光洗礼可以压制暗影系（1959、1963）；拥有“暗脉”后所有黑暗能力都会质变（2036、2354）。| Light-type dispelling can suppress shadow magic (chs. 1959, 1963); a "Dark Vein" transforms every shadow ability (chs. 2036, 2354).
+## 初阶：遁影
+遁影·穿梭|Shadow Escape: Slip|初阶|整个人沉进影子里移动，能从门缝、阴影间穿过；需要有影子才能衔接|Sinks into a shadow and travels through shadows and door gaps|莫凡、唐月|179,193,678|遁影
+遁影·虚幻|Shadow Escape: Illusion|初阶（四级起）|先分出一个假影子引开敌人，真身留在原地；第四级是两个真假影子，第五级配暗爵斗篷相当于第六级|A decoy shadow lures enemies away while the caster stays put; level 5 plus the Dark Baron's Cloak counts as level 6|莫凡、罗冕|397,470,473,680,1017|遁影
+影分身|Shadow Clone|初阶衍生|就是遁影分出的假身，单独拿来当诱饵|The decoy half of Shadow Escape used on its own|莫凡|680
+虚暗行走|Void-Dark Walk|超阶|身体化成幽灵状态，一切元素魔法都打不中|Turns ghostly; no elemental magic can touch him|莫凡|2358,2589
+影墨|Shadow Ink|高阶以上（黑暗物质）|化成一抹墨影，在毁灭元素里穿梭离开|Becomes a streak of ink that slips out through destructive magic|莫凡|1958,1963
+## 中阶：巨影钉
+巨影钉|Giant Shadow Nail|中阶一级|隐入空气的影钉钉住影子，不造成伤害，却能像点穴一样封住身体和意念，是中阶里禁锢最强的魔法之一|Nails that vanish in the air and pin the target's shadow: no damage, but body and will are both locked|唐月、莫凡|130,196
+巨影钉·双子|Giant Shadow Nail: Twins|中阶二级|主钉锁身体，次钉锁精神，中招后连星子都连不起来|The main nail locks the body and the second locks the mind, so the target cannot even link stars|贾振龙、莫凡|419,429,742
+巨影钉·梨刺|Giant Shadow Nail: Pear Thorns|中阶三级|三枚影钉能潜伏在空气里，等号令再发动，也可以同时控制几个目标|Three nails lie hidden until the order is given and can hold several targets|许明聪、莫凡|537,773,830
+追魂暗影钉|Soul-Chasing Shadow Nail|中阶（暗脉强化）|影钉自动追击，把冷山雪兽钉在冰壁上|Nails that hunt their targets and pin them to an ice wall|莫凡|2035
+暗影剑钉·禁锢魔阵|Shadow Sword Nail: Prison Array|中阶加高阶组合|司夜统治里藏满剑钉，连古铜牙大山人的闪电速度也封得住|A field of hidden sword nails inside the Night Dominion|莫凡|737,1313|暗影剑钉
+暗影禁锢|Shadow Lock|中阶变式|化成匕首分别钉住腰和颈|Daggers of shadow fix waist and neck separately|莫凡|1296
+黑暗影锢|Dark Shadow Lock|中阶（暗脉强化）|随手一招打断对方全部魔法姿态|A casual gesture that breaks off all of the enemy's casting|莫凡|1958
+影刺锢魂|Shadow Spikes: Soul Lock|中阶变式|脚下弹出影刺，同时钉住肩、膝、胸、颈，阻止对方自爆|Spikes from below pin shoulders, knees, chest and neck at once, stopping a suicide blast|莫凡|2288
+绞刑处决|Execution by Hanging|暗脉衍生|巨影钉上的黑暗物质长成影裔侍卫，用黑暗喉链绞杀|Dark matter on the nail grows into a shadow guard that strangles with a chain|莫凡|2035,2036
+影荆棘|Shadow Thorns|暗影系|黑暗荆棘藤缠住双腿往回拽|Thorned vines of shadow grab the legs and drag back|莫凡|2659,2747
+黑暗禁锢|Dark Confinement|中阶|巨影钉的禁锢效果升格，影剑、锁链随意变形，把目标死死锁住|The nail's binding grown freer: blades or chains of shadow lock the target|莫凡|1120,1313,1618
+## 高阶：司夜统治
+司夜统治|Night Dominion|高阶一级|大范围黑幕降临，吞掉光线，困住大群初阶、中阶法师并制造恐惧，不造成直接伤害|A vast curtain of darkness that swallows light, traps masses of low and mid mages and spreads fear, without direct harm|艾伦、莫凡|233,934,2342
+黑魔潭|Black Demon Pool|高阶二级|地面变成黑色泥沼，伸出黑魔之手粘住、拖拽、禁锢|The ground becomes a black mire whose hands stick, drag and hold|卑匠、莫凡|1336,1429,1519
+巨影剑阵|Giant Shadow Sword Array|高阶加中阶组合|司夜统治里万剑齐发，刺穿并腐蚀目标|Countless shadow swords fire inside the Night Dominion and corrode what they pierce|莫凡|1146,1153,1171|影剑阵
+夜影恐惧|Night-Shadow Terror|高阶变式|像一只黑暗巨手拍向万人军营，让人失明、发冷、施不出魔法|Falls like a giant hand on an army of ten thousand: blindness, cold, no casting|莫凡|2342
+噩梦统治|Nightmare Dominion|高阶（暗脉强化）|司夜统治的更强形态，让每个人看到最怕的东西；被困者称为“恐怖电影院”|A stronger form that shows each victim their worst fear; nicknamed the horror cinema|莫凡|2354,2355
+黑暗刑场·断斧|Dark Execution Ground: Broken Axe|暗脉衍生|脚下浮出刑架和镣铐，头顶落下断头铡|Shackles rise from the ground and guillotines fall|莫凡|2355|黑暗刑场
+影煞·死刑广场|Shadow Fiends: Death Square|黑暗物质衍生|每个目标背后都攀上一名死刑恶灵，同时挥斧斩首|An executioner spirit climbs on every target's back and all swing at once|莫凡|1847,1854|死刑广场
+虚暗刑场|Void-Dark Execution Ground|超阶级威力|借暗月凝晶放出的巨型死刑广场，断头影斧斩落（书里说还不算真正的超阶魔法）|A huge version powered by a dark-moon crystal; the book says it is not yet a true super-tier spell|莫凡|1935,1937
+## 黑暗物质一系（夜煞、诅影、暗脉）
+黑暗侵染|Dark Infection|黑暗物质能力|悄悄感染目标和身边的人、物、通讯设备，用来追踪和监视|Quietly infects a target and everything near them, for tracking and spying|卑匠、莫凡|1335,1350,1353
+夜煞|Night Fiend (dark matter)|暗影系种子（黑暗物质）|比魂级元素种还强的黑暗物质，会自己寻找宿主；带来侵染、叛影、影煞等能力|A dark matter stronger than a soul-grade seed that picks its own host|卑匠传给莫凡|1351,1429
+诅影|Curse Shadow (dark matter)|暗影系种子（黑暗物质）|夜煞强化后的新形态，也叫诅挞夜煞；对亡灵起不了多大伤害|An upgraded Night Fiend, also called the Cursing Night Fiend; weak against undead|莫凡|1904,1934|诅影|诅挞夜煞
+鞭刑恶灵|Flogging Spirit|诅影领域效果|领域里谁起敌意或攻击，恶灵就会随机现身鞭打；连超阶法师都防不住，但不能操控|A spirit in the domain that at random lashes anyone hostile; even super-tier mages cannot guard against it, nor can its master command it|莫凡|1807,1854,1856
+暗脉|Dark Vein|超阶晋升所得|身体里长出的黑暗脉络，不断产生黑暗物质，还能预知危险|A vein of darkness in the body that keeps producing dark matter and senses danger|莫凡|1934,2036,2279|筋脉
+叛逆魔影|Rebel Shadow|黑暗物质衍生|祭献残魄，从敌人自己的影子里长出一个复制体，直接割喉并注入凋零物质|Costs a soul remnant: a copy rises from the enemy's own shadow, cuts the throat and injects decay|卑匠、莫凡|1446,1482
+叛影封喉|Rebel Shadow: Throat Seal|黑暗物质衍生|敌人自己的影子爬上他的背，用利刃抹喉|The victim's own shadow climbs on their back with a blade|卑匠、莫凡|1336,1960|叛影封喉|暗影封喉
+叛影弑主|Rebel Shadow: Master Slayer|黑暗物质衍生|给乌银岩巨魔造出同样高大的叛影，反杀本体|Raises a shadow as huge as the rock giant and turns it on its owner|莫凡|1792
+影煞·千军万马|Shadow Fiends: Thousand-Strong Charge|高阶加黑暗物质|被感染的敌人每有一个就生出一个影煞，组成影子大军冲锋|Every infected enemy spawns a fiend and the shadow army charges|莫凡|1520,1962
+影之蜃楼|Shadow Mirage|高阶加黑暗物质|悄悄铺开昏暗区间，影子在里面养成大军，再突然发动；威力不输超阶|A dusk-like zone in which shadows grow into an army before the sudden strike; as strong as super tier|莫凡|1961,1962
+影煞·破碎幽灵舟|Shadow Fiends: Broken Ghost Ship|超阶|黑暗汪洋里驶出破旧巨舰，直接撞碎红魔胸骨|A wrecked ghost ship sails out of a dark ocean and smashes the Red Demon's chest|莫凡|2407|破碎幽灵舟
+落剑影帆|Falling-Sword Shadow Sail|超阶|黑色海面翻起刀一样的影帆，连续斩过|Blade-like black sails rise from the dark sea and slash past|莫凡|2407
+夜煞影杀|Night Fiend Shadow Kill|恶魔化时使用|整片区域陷入黑暗，锁定目标后瞬间斩杀|Darkness covers the area, locks on and kills in an instant|莫凡（恶魔化）|1410
+影狼狂袭|Shadow Wolf Rampage|恶魔化时使用|狼皇魂影分成上千只狼影撕碎蝎人大军|A wolf-emperor shade splits into a thousand wolves|莫凡（恶魔化）|1412
+## 超阶：虚暗
+虚暗区间|Void-Dark Zone|超阶|制造一片属于黑暗的空间，影子在里面像活物一样站立；除非对手能击碎空间，否则打不中藏在里面的人|A region belonging to darkness; whoever hides inside cannot be hit unless the foe can shatter space|莫凡|1962,2109,2110
+虚暗之隔|Void-Dark Partition|超阶防御|张开双臂遁入一层影界，让偷袭者直接穿过去|Opens his arms and slips behind a film of shadow; the attacker passes straight through|莫凡|1937
+虚暗之洋|Void-Dark Ocean|超阶|把整条江面变成分不清方向的黑色汪洋|Turns a whole river into a black, directionless ocean|莫凡|2501
+影裔召唤|Shadowkin Summoning|暗脉加虚暗|召来黑暗位面的影裔侍卫、影裔长者助战，或附身获得幽影漫飞和重刀|Calls shadowkin guards and elders from the dark plane, or lets one possess him|莫凡|1937,2036,2111,2372,2502,2597|影裔
+## 其他人的暗影系
+飞影|Flying Shadow|暗影系|在雪林树冠间无声靠近目标|Closes in silently through the treetops|明步松|1059
+暗蚀|Dark Erosion|高阶|黑暗矛阵刺中后继续腐蚀皮肤|A volley of dark spears that goes on corroding after it hits|乔森|1118,1119
+暗影傀儡|Shadow Puppet|暗影系|留下残影骗过敌人的扑咬，本体借斗篷脱身|Leaves an afterimage for the enemy to bite while the caster escapes|莫凡、卑匠|1153,1270
+暗影傀儡戏法|Shadow Puppet Trick|禁咒级掌控|番外里用傀儡骗过倒吊诡神|Fools the hanging god with a puppet in the epilogue|莫凡|番10
+暗月斩|Dark Moon Slash|暗影剑技|剑影像新月一样斩出|Sword shadows shaped like a new moon|阿莎蕊雅|1140
+黑暗破晓|Dark Daybreak|暗影剑技（威压超阶）|撕开昏暗天地的一剑，没有轨迹，锁定必中|A single slash with no trajectory that never misses a locked target|阿莎蕊雅|1141
+影月剑|Shadow Moon Sword|暗影剑技|一次斩下三只地狱三头犬的头|Takes the heads of three Cerberus hounds|阿莎蕊雅|2579
+影织剑|Shadow Weaving Sword|暗影剑技|密集剑影交织，湖面都留下长久不合的切痕|Woven sword shadows that leave lasting cuts in a lake|阿莎蕊雅|2583
+惊雷影|Thunderclap Shadow|暗影剑技|像黑色惊雷一样瞬间劈下|Falls in an instant like black lightning|阿莎蕊雅|2583
+蚀日剑|Sun-Eclipse Sword|暗影剑技（禁咒级对手）|番外一剑斩碎莉莉丝的盔甲，绽开“日月薪火之树”|An epilogue slash that breaks Lilith's armour and blooms into a tree of sun and moon fire|阿莎蕊雅|番13
+暗影系禁咒|Shadow Forbidden Curse|禁咒|莫凡番外达到，精神世界里是一座黑暗神山，能封住同系高手的影遁；影裔王一度能剥夺它。没有专名|Reached by Mo Fan in the epilogue as a dark mountain in his mind; the Shadowkin King can briefly strip it away. Unnamed|莫凡、影裔王|番13,番23,番24,番26
+黑暗刑场（圣裁院）|Dark Execution Ground (Tribunal)|圣裁院结界|罩住一片城区的黑色光幕，用来隔绝并处决犯人|A dome of black light over a city district that isolates the condemned|圣裁院|1184,1186,1189,1191|黑暗刑场
+黑暗脸谱|Dark Mask|暗影加混沌（推定）|巨大的诡笑脸谱扑来，笑声干扰精神，让星子衔接变慢，把恐惧放大|A huge grinning mask whose laughter slows casting and magnifies fear|卑匠|1341
+傀儡法术|Dark Puppet Swap|暗影系|关键时刻用傀儡替换自己|Swaps the body for a puppet at the last moment|红衣九婴、莫凡|2800|傀儡
+黑暗长河|River of Darkness|禁术|召来黑色天河，把活人全部冲进黑暗位面，施术者自己也控制不住|A black river sweeps the living into the dark plane, beyond even its caster's control|苏鹿|2567,2568,2569|黑暗长河|黑暗激流|邪法
+黑暗魂锁|Shadowkin Soul Lock|召唤物技|影裔长者放出纵横交错的黑暗锁链，盾、铠都挡不住|An elder shadowkin's chains ignore shield and armour|影裔长者（莫凡召唤）|1997,2590|黑暗魂锁|破膛长镰
+黑色影桩法阵|Black Shadow-Stake Array|暗影系法阵|从脚下升起的古老暗影阵，被卍痕风障撕碎|An old shadow array underfoot, torn apart by Mu Ningxue's wind|圣影康纳|3183|影桩法阵
+黑色芒星大阵|Black Star-Ray Array|圣城刑阵|借芒星烙把人的魂气从半空抽走|Draws the soul out through a brand on the body|米迦勒、圣城|3178,3196|芒星
