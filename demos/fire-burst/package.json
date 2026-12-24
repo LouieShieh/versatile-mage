@@ -1,0 +1,15 @@
+{
+  "name": "fire-burst-demo",
+  "version": "1.0.0",
+  "private": true,
+  "description": "火滋·爆裂 可操作技能演示 | Playable demo of the Fire Burst: Blast skill",
+  "license": "UNLICENSED",
+  "type": "module",
+  "scripts": {
+    "build": "node build.mjs"
+  },
+  "dependencies": {
+    "esbuild": "^0.28.2",
+    "three": "^0.188.0"
+  }
+}

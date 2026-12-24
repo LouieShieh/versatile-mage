@@ -1,0 +1,4 @@
+# 依赖包，用 npm install 重新装 | Dependencies; reinstall with npm install
+node_modules/
+# macOS 自动生成的文件 | Files macOS generates automatically
+.DS_Store
