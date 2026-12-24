@@ -1,0 +1,47 @@
+@魔具与法器附录|Appendix: Magic Tools
+> 这里只列带主动效果或会直接影响施法的魔具、法器，每件一行；它们不算魔法，但很多喊招来自它们。| Only tools with an active effect or a direct effect on casting are listed. They are not spells, but many called-out names in the book come from them.
+## 盾、铠、靴、斗篷
+镰骨盾|Sickle Bone Shield|盾魔具|菱形骨盾，挡正面冲击，莫凡第一件盾|A diamond bone shield, Mo Fan's first|莫凡|52,53,193
+冰埃之盾|Ice-Dust Shield|盾魔具|弧形冰盾护住全身|A curved ice shield that covers the body|宇昂|81
+冥离盾|Mingli Shield|盾魔具|挡下战将级全力一击，还能弹出棱刺反击一次|Stops a commander's full blow and fires one spike back|莫凡|203,241,505
+明镜之盾|Clear Mirror Shield|盾魔具|挡下一次打击|Blocks a single strike|小峰|276
+花苞光盾|Bud Light Shield|盾魔具|光之花苞合拢挡住攻击|A closing bud of light|明珠学府学员|298|花苞
+血兽靴|Blood-Beast Boots|靴魔具|血色光芒凝成皮靴，爆发速度和跳跃|Blood-red light becomes boots that give burst speed|莫凡|179,425
+青鳞铠|Green Scale Armour|铠魔具|灵活柔软，风系也能穿，但防御不算强|Light enough for wind mages but not very tough|萧院长所赠|171
+玄蛇铠甲|Black Serpent Armour|铠魔具|玄蛇蛇鳞护住全身，中阶时近乎神器|Serpent scales from head to foot; near-divine at mid tier|莫凡|595,679,1095
+暗爵斗篷|Dark Baron Cloak|斗篷魔具|加强暗影系，尤其是遁影|Strengthens shadow magic, above all shadow-step|莫凡|956,1017
+坦克冲撞|Tank Ram|重铠魔具|重铠一路冲撞|A heavy armour that rams forward|赵满延|1401
+圣熊之拥|Embrace of the Holy Bear|守护魔具|唤出大地圣熊金影，挡在众人前面并削弱黑暗气息|A golden bear shields everyone behind it and thins the darkness|赵满延|1609
+威尼斯之戒|Ring of Venice|戒指|自动挡下大部分攻击|Blocks most attacks|国府学员|1127,1137
+零冰之盾|Zero-Ice Shield|盾魔具（推定）|挡在陨拳前面，让它威力减弱|Weakens a meteor fist|黑教廷女执事|632
+血兽践踏（血兽铁蹄）|Blood-Beast Trample|靴魔具主动技|把力量全灌进双腿，从空中一脚踏下|All its strength goes into one falling stamp|莫凡|210,786|血兽铁蹄
+藤墙|Vine Wall|盾魔具|不断衍生的青黑藤条挡住沙暴|Ever-growing dark vines block a sandstorm|李俊巍|158
+护坠|Guardian Pendant|护身魔器|蜂窝状护盾罩住两个人|A honeycomb shield over two people|灵灵|1337
+黑龙·昏明黎暗之翼|Wings of Dusk and Dawn|黑龙套装界域|双翼展开成黑龙巨影，击碎冰空苍鸾|Wings open into a vast dragon shadow and shatter an ice phoenix|莫凡|2606,2613,2851|昏明黎暗
+龙骨践踏|Dragon-Bone Trample|黑龙套装技|从高处带着巨龙之影踏下|Stamps down with the shadow of a giant dragon|莫凡|2655
+## 斩魔具与武器
+裂光斩|Light-Rending Slash|斩魔具|金色光影长刀|A golden blade of light|明聪|283
+光刃·斩|Light Blade: Cleave|斩魔具|十米长的光之狂刀，在光落曼丈里还会变强|A ten-metre blade, stronger inside his light curtain|赵满延|1401
+一字剑|One-Line Sword|暗影剑技|黑暗气息收到脚尖再刺出，能瞬移到剑痕末端|Darkness gathers to a point, then a thrust that carries the user to its end|阿莎蕊雅、黑暗剑主|1135,1611
+冰晶刹弓|Ice Crystal Bow|天生魂器|穆宁雪的弓，各种箭见冰系|Mu Ningxue's soul bow; its arrows are listed under Ice|穆宁雪|299,595
+炎羽剑|Flame Feather Swords|魂火之剑|火环涟漪生出大量羽状炎剑，倒指天空迎击幻影|Ripples of fire spawn feathered swords that meet falling phantoms|莫凡|1840
+如意神剑|As-You-Wish Divine Sword|炽火巨剑|炽火剑气一剑把几百米的凶树和大地劈开|One stroke of fire splits a tree hundreds of metres tall and the ground beneath|莫凡|2666
+乌斩（乌冰斩）|Black Slash|斩魔具|幻化出妖蛰前臂，使出镰舞风斩|Takes the shape of a mantis arm for a sickle dance|穆白、萧院长介绍|104,172|乌冰斩|乌斩
+岩霸锤（万吨之力）|Rock Tyrant Hammer|重魔具|一锤下去就是一场碾碎风暴，只能用一次|One blow is a crushing storm; single use|赵满延|1401|万吨之力
+## 增幅、恢复与法器
+凝神魔器|Focusing Pendant|魔器|能挡一次精神攻击，让施法不被打断|Absorbs one mental attack so a spell can be finished|莫凡|249
+宁静之坠|Pendant of Serenity|魔器|让全队从精神混乱中恢复|Restores a whole team from mental chaos|日本队女法师|1058
+泉戒之恩|Grace of the Spring Ring|戒指|水御层数近乎翻倍|Nearly doubles the layers of a water guard|赵满延|977
+星源沙漏|Star-Source Hourglass|魔器|直接补充三成魔能|Refills 30% of the user's magic at once|阿莎蕊雅|1129
+魔媒戒|Medium Ring|魔器|加强召唤兽潮，打通召唤位面|Widens the summoning gate for beast tides|莫凡|1518
+水佛珠|Water Buddha Beads|水系法器|御水神器，吴苦留下，赵满延继承后水系直逼半禁咒|A water artefact that lifts Zhao Manyan close to half-forbidden|吴苦、赵满延|2373,2376,2878
+铁笔（法器）|Iron Brush (Focus)|超然力法器|像法杖，让魔法威力倍增|Works like a staff and multiplies spells|林康|2679
+融合手套|Fusion Glove|融合法器|融合魔法的载体，让没有天赋的人也能融合|Carries fusion magic so ordinary mages can use it|冯州龙、莫凡|2535|手套
+黑暗源泉|Dark Wellspring|黑暗位面加持|增强除白魔法以外的一切能力，每次约加五成|Boosts every power except white magic, about 50% each time|莫凡|2587,2588,2592
+黑龙角盔|Black Dragon Helm|黑龙套装|大幅提升精神，附带“龙感”，不穿也能用|Greatly raises the mind and gives lasting dragon sense|莫凡|2605,2606
+龙感|Dragon Sense|黑龙套装能力|超强感知，精神消耗很高|Extreme awareness at a high mental cost|莫凡|2606,2628
+空间卷轴|Spatial Scroll|一次性道具|银丝切开空间，立即撤离|Silver threads cut space for an instant escape|撒朗等|1085,1100,2262
+引导石|Guiding Stone|觉醒道具|觉醒时引向指定的系|Steers an awakening to a chosen element|觉醒者|137,1758
+土之印记|Earth Imprint|戒指|增强土系魔法威力|Boosts earth spells|赵满延|1114
+欺诈之瞳（欺诈之眼）|Eye of Deceit|特殊魔物|完美伪装成别人，也能识破心智操控|A perfect disguise that also sees through mind control|莫凡|2481,2499,3068|欺诈之瞳|欺诈之眼
+觅血之器|Blood-Seeking Tool|探查魔器|查出一个人身上沾过谁的血|Finds whose blood a person carries|阿尔卑斯学府|1495

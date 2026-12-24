@@ -1,0 +1,66 @@
+@禁咒|Forbidden Curses
+> 禁咒比超阶强上百倍，会给一片地带留下无法愈合的破坏（2457、2479）；禁咒法师受魔法协会监管（2061）；要成为禁咒，通常要有天种和地蕊一类的“禁咒钥匙”（3024、3038）。半禁咒介于两者之间（2514、3038）。| A forbidden curse is over a hundred times stronger than super tier and scars the land for good (chs. 2457, 2479). Such mages are supervised (ch. 2061); most need a heaven seed and a key such as an Earth Core (chs. 3024, 3038).
+## 有名字或有具体描写的禁咒
+光禁咒·天国悲虹|Rainbow of Heaven's Sorrow|光系禁咒|见光系|See Light|西哲|2557,2559|天国悲虹|光系禁咒
+天池之火|Fire of the Heavenly Lake|火系禁咒|火法神召出红色天池，把整池火倒向江对岸的海妖；威力接近超阶群法|The Fire Archmage tips a red lake of fire over the sea monsters across the river|火法神（魔都）|2877|天池
+神火阎王、火神系列|Fire Yama and Fire-God forms|见火系|莫凡的火系最高形态，番外正式成为火系禁咒|See Fire; Mo Fan becomes a true fire forbidden mage in the epilogue|莫凡|2844,番12,番13|火神|火系禁咒
+萧院长的降雨|Dean Xiao's Great Rain|水系禁咒|见水系|See Water|萧院长|2837,2869|水系禁咒
+禁咒之笼|Cage of the Forbidden Curse|禁咒前置|禁咒发动时先锁住目标灵魂的牢笼，虚暗空间能摆脱它；莫凡后来能反过来操控它|A soul-locking cage that forms before the curse lands; void-dark can slip it, and Mo Fan later learns to control it|克野、圣城|3037,3038,3206,3207
+禁咒光刃|Forbidden Light Blades|光系禁咒|克野用密集光刃配合预知，封住穆宁雪的所有退路|Dense blades combined with foresight close off every escape|克野|3157,3158|光刃|光禁咒
+冰禁咒（穆宁雪）|Ice Forbidden Curse (Mu Ningxue)|冰系禁咒|见冰系；她同时是风系禁咒|See Ice; she is also a wind forbidden mage|穆宁雪|3183|冰禁咒
+十二系禁咒|Twelve-Element Forbidden Curse|圣城最高禁咒|十六翼炽天使米迦勒的杀招，被莫凡化成一阵微风|The final strike of the sixteen-winged seraph, softened by Mo Fan into a breeze|米迦勒、莫凡|3207
+降魔禁咒|Demon-Quelling Forbidden Curse|冰系禁咒阵|军首用元素钻和万冰法图引导的禁咒，对抗海妖王朝|A curse guided by element drills and an ice diagram, aimed at the sea-monster dynasty|黑发黑须的军首|2483
+摧毁擎天浪的禁咒法阵|Forbidden Array against the Skyward Wave|水系禁咒阵|萧院长吟唱、莫凡用融合魔法当媒介，打破冷月眸妖神的巨浪堡垒|Dean Xiao chants it with Mo Fan's fusion as the medium, to break the fiend's fortress of water|萧院长、莫凡|2874|禁咒法阵
+暗影、召唤、心灵系禁咒|Shadow, Summoning and Mind Forbidden Curses|禁咒|都有法师提到，但没有写出具体招式；国内没有空间系禁咒法师（2277）|Mentioned without any named spell; China has no space forbidden mage (ch. 2277)|莫凡、灵隐老僧等|2277,2788,2883,番13|禁咒
+海月升、岁月辉|Sea Moon Rising, Glow of Years|未说明|番外里一句温柔吟唱引出的力量，原文没有细写|A gentle chant in the epilogue; not explained in the text|番外女性角色|番38|海月升
+魔神脑球|Demon-God Brain Sphere|未说明|番外里莫凡开神视看到的存在，性质没有写清，先列名|Something Mo Fan sees with divine sight in the epilogue; unclear, listed by name only|番外|番37
+## 神赋（踏入禁咒时得到的“法神天赋”）
+神赋|Divine Gift|禁咒专属|成为禁咒后获得的近神能力，决定禁咒法师的上限；少数半禁咒会提前拥有，也可以像天赋一样被“嫁接”|A near-divine talent gained at forbidden level that sets a mage's ceiling; a rare few get it early, and it can be grafted|禁咒法师|3012,3022,3027
+冰系神赋·元素独享|Ice Gift: Sole Claim on the Element|神赋|夺走方圆百公里的冰元素，别人一个冰系魔法都放不出来，禁咒法师也不例外；喊招叫“元素掠夺”|Seizes all ice within a hundred kilometres so nobody else can cast ice, forbidden mages included; she calls it Elemental Plunder|穆宁雪|3026,3027,3184|元素独享|元素掠夺|神赋
+行动预知|Foresight|神赋|看到对方未来一到三秒的动作和元素轨迹|Sees the opponent's next one to three seconds|克野|3037,3158|预知
+自然神赋|Nature's Gift|神赋|操控山川、湖泊、森林，并能让它们复原|Commands and restores mountains, lakes and forests|西蒙斯|3160,3183|神赋
+阳光化武器|Sunlight into Weapons|神赋（听说）|一缕阳光是一柄矛，一片霞光是一把红刀|A ray becomes a spear, a glow becomes a blade|欧洲一名光系禁咒法师|3012|将阳光化为武器
+时间的次序|Order of Time|神赋级|见混沌系|See Chaos|洛欧夫人|3029|时间的?次序
+梵葵锁城|Sunflower City-Lock|神赋（植物系）|整座圣城长成梵葵花林迷宫，锁住敌人并抽走力量|The whole Holy City grows into a flower maze that locks in and drains enemies|米迦勒|3195,3196|梵葵
+圣魂|Holy Soul|神庙传承|古神的战争意志降到骑士身上（阿瑞斯、哈迪斯等），让禁咒级战力再上一层|The war-will of an old god settles on a knight, such as Ares or Hades, and lifts even forbidden-tier power|海隆、帕特农封号骑士|3136,3149,3197
+@军团与圣城阵法|Army and Holy City Arrays
+> 许多法师一起施法叫“群法”，低阶魔法叠起来也能威胁君主级妖魔（1926、2079、2513）。| Many mages casting together ("group magic") can threaten sovereign-class monsters even with low-tier spells (chs. 1926, 2079, 2513).
+魔法方队|Magic Phalanx|军团法|一队中阶法师同时施放同一种魔法，形成毁灭性齐射|A unit of mid-tier mages fires the same spell in one volley|军法师|1644,1926
+叠加魔法阵|Stacked Array|军团法|多幅星图叠加，放出比个人强近百倍的风盘，或加强版烈拳|Star maps overlap to produce a wind disk nearly a hundred times larger, or a boosted fist of fire|边疆军法师|1371,1383|叠加魔?法?阵|叠加阵法
+群法·风之战舰|Group Magic: Wind Warship|军团法|见风系；天空中的风舰，发射风齿轮|See Wind; an airborne ship firing wind gears|联邦军、叛军|2294|风之战舰
+群法·镣锁冰囚|Group Magic: Shackled Ice Prison|军团法|冰系精锐部队用中阶星图定点冰封|An elite ice unit freezes one marked spot|褐色叛军冰系部队|2354|镣锁冰囚
+拓印十字阵|Imprint Cross Array|军团法|见混沌系；三千人十字阵让魔法一分为二|See Chaos; 3,000 mages double every spell|混沌系军团|2306,2336|拓印
+空间压缩桥|Spatial Compression Bridge|军团法|空间法师压缩弹道，让方队的魔法打到更远的海面|Space mages shorten the path so volleys reach further out to sea|空间系法师|1926,2336|空间压缩
+超阶群法·金色刃痕|Super-Tier Group Magic: Golden Blades|圣城军团法|无数超阶光系魔法组成金色刃痕，却没伤到亡帝的铠袍|Countless super-tier light spells form golden slashes, yet fail to mark the undead lord|圣城法师团|2079|超阶群法
+圣绝大阵|Holy Severance Grand Array|骑士合击|见光系|See Light|金耀骑士|1176
+群星困月法阵|Stars-Trap-the-Moon Array|骑士合击|金耀骑士围困银月泰坦的阵法，队长不在就放不出来|A formation to trap silver-moon titans that needs its captain|金耀骑士|2139|群星困月
+封魔梵葵|Demon-Sealing Sunflower|圣城全城阵法|见植物系|See Plant|圣城|2083|梵葵
+帕特农结界|Parthenon Barrier|守城结界|殿主海隆下令开启的护城结界|The temple's city shield|帕特农神庙|3129
+金色结界|Golden Barrier|守城结界|古都城墙的护罩，触碰的腐尸会被灼烂|The ancient capital's shield; rotting undead burn on contact|古都军方|636,690
+守护结界|Guardian Barrier|守城结界|覆盖整座城市的防护罩|A shield over a whole city|各大城市|1259
+宝瓶魔法阵|Vase Array|防御阵|沿蓝银河布置，靠河水流动不断供能，挡住八岐大蛇的吐息|Laid along a river that keeps feeding it; holds off the eight-headed serpent's breath|叶梅等|2774,2780|宝瓶
+空间传送阵|Teleport Array|空间法阵|远距离传送多人，造价高、耗时长、越远越耗能|Moves people long distances at great cost and time|撒朗、北欧圣熊等|1085,1464,2262,2263,2651|传送.{0,2}阵|空间魔法阵
+司夜统治大阵|Night Dominion Array|学院大阵|用多幅暗影星图铺开的巨型黑暗迷宫，新生大赛里用来避免误伤|A giant maze of darkness used in a school contest to prevent accidents|明珠学府|232,233|司夜统治
+水之循环大阵|Water Cycle Array|水系法阵|让一片领地的水自我循环|Keeps the water of a territory circulating|凡雪山一方|1261
+@禁术、异术、邪术|Illicit Arts
+> 魔法纲目以外的力量统称禁术，其中的邪术由异裁院追查，更危险的叫“罹术”，由圣裁院缉拿（1974）。| Power outside the official canon is "forbidden art"; the evil part is hunted by the Inquisition, and the most dangerous kind, "calamity art", by the Holy Tribunal (ch. 1974).
+湛血异术|Blood-Clear Art|禁术|短时间大量抽取魔能，成倍提升威力；各大协会禁止，国府赛中黎凯风偷用过|Drains the body's magic at once to multiply power; banned, used secretly by Li Kaifeng|黎凯风|981
+畜妖炼化|Beast-Fiend Refining|邪术|黑教廷把活人变成黑畜妖、诅咒畜妖，让普通人也能驱使妖物|The Black Vatican turns living people into fiends under command|黑教廷|981,1148,2547|畜妖
+剥夺修为的契约|Cultivation-Stealing Contract|邪术|修炼者不知情，修为却被契约另一方抽走|Quietly drains the partner's cultivation|穆氏一方|1049|剥夺别人修为
+主教血石|Bishop's Bloodstone|黑教廷秘器|认血的身份石，两块一起唤醒时会放出强烈邪性能量|A stone keyed to one bloodline; two awakened together release a flood of evil energy|撒朗|1161,1179
+请愿秘术|Petition Art|秘术|向神灵请愿，把圣灵分身降到自己身上获得力量|Prays a divine avatar down into the caster's body|奥霍斯圣学府、虫巫师|2324
+罹术（冰系罹灾）|Calamity Art|罹术|秦羽儿、穆宁雪这类冰系能力强到会带来天灾，被圣裁院视为罹灾者|Ice power so strong it brings disaster; the Tribunal treats its owner as a calamity|秦羽儿、穆宁雪|1974,3184|罹
+天赋嫁接|Talent Grafting|秘术|穆氏奇才研究出的办法，把天生天赋转借给别人|Transfers an inborn talent to someone else|穆氏|3022,3027|嫁接
+斩裂剑提尔锋（邪书）|Heretic Book: Tyrfing|器物秘术|从邪书里召出古剑，削铁如泥，能斩开钢铁意念|Calls a sword out of a book; it cuts through even hardened willpower|莎迦|2363,2364
+蜘蝎阵、蝎杀|Spider-Scorpion Array|黑教廷秘术|六名邪僧像蜘蛛一样爬行，在暗绿丝线中高速围杀|Six evil monks crawl on dark-green threads and kill at great speed|蓝蝙蝠|2252
+替死傀儡（血块）|Blood-Clot Decoy|黑教廷秘术|用逼真的血块假扮尸体脱身|A lifelike mass of blood fakes a corpse|红衣九婴|2800|血块
+驭神之术|God-Taming Art|世家秘术|控制泰坦巨人心智的古老法术，外传后酿成绿芽城惨案|An old art that controls a titan's mind; once leaked it caused a massacre|图尔斯世家|3115
+弑杀大阵|Slaying Array|家族大阵|岩氏亲手布下、围杀月蛾凰的大阵|A clan array built to kill a guardian beast|岩氏|1318
+灭爪|Annihilation Claw|血族能力|粘稠血团化成能握住人的巨爪，掠过楼层抓来|Thick blood shapes into a claw big enough to hold a person|聂东（吸血鬼）|449
+血鞭|Blood Whip|血族能力|鲜血凝成两条长鞭，抽得白色巨狼皮开肉绽|Two whips of blood that flay giant wolves|博拉（吸血鬼）|1167,1168
+血蝠冲击|Blood Bat Strike|血族能力|身体化成巨大血蝙蝠飞撞，滴下的败血能融掉岩石|The body becomes a giant blood bat whose dripping blood melts rock|博拉（吸血鬼）|1168
+傀控|Puppet Control|血族能力|用血丝像提线木偶一样操控活死人反过来打自己人|Blood threads turn undead against their own side|柳茹（吸血鬼）|601
+雾袭|Mist Raid|血族能力|放出密如雾气的红蝙蝠啃噬目标|A fog of red bats gnaws the target|柳茹（吸血鬼）|909
+血笼|Blood Cage|血族能力|血光编成天地大笼罩住小镇，护住居民并绞杀黑蝙蝠|A cage of blood-light shields a town and kills the black bats|柳茹|2401
+圣熊爆爪|Holy Bear Blast Claw|兽化能力（金色圣火）|靠狂兽血爆发，不用魔法媒介，以金焰重爪拍击|A beast-blood burst, no spellcasting needed, ending in a golden-flame claw|杨格尔|2654
+圣熊火喉|Holy Bear Fire Throat|兽化能力（金色圣火）|从口中喷出金色火息，点燃地上的红油，逼得有大天种的莫凡也吃力|A golden breath that ignites the oil around it and strains even Mo Fan|杨格尔|2657
