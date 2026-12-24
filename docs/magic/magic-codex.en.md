@@ -168,7 +168,7 @@ Only the most standard spells are shown; names in brackets are levels or forms o
 
 ### 1. Fire (火系)
 
-**Counters:** beats Plant (256, 1087, 1655); is in mutual counter with Ice (259, 1052, 1260, 1959); partly beats undead (914); beats insect swarms (1226, 1237, 1498, 2561, E12); Water beats it (133, 562, 1906, 2373).
+**Counters:** beats Plant (256, 1087, 1655); is in mutual counter with Ice (259, 1052, 1260, 1959); partly beats undead (914); Sunset Blaze (fire soul seed) beats insect swarms (1226, 1237, 1498, 2561, E12); Water beats it (133, 562, 1906, 2373).
 
 #### Standard spells
 

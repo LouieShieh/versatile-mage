@@ -53,8 +53,13 @@ def counter_line(element, counters, lang):
                 other = b if element.zh == c.a_zh else a
                 beats.append(f"和{other}{verb}（{where}）" if lang == "zh" else f"{verb} {other} ({where})")
             elif element.zh in c.a_zh:
-                phrase = f"{verb}{b}" if c.verb_zh in TRANSITIVE else f"对{b}{verb}"
-                beats.append(f"{phrase}（{where}）" if lang == "zh" else f"{verb} {b} ({where})")
+                # 只是这个系里的某一种力量时，写明是哪一种 | Name the power when it is only one within the element
+                specific = element.zh not in re.sub("（.*?）", "", c.a_zh).split("、")
+                if lang == "zh":
+                    phrase = f"{verb}{b}" if c.verb_zh in TRANSITIVE else f"对{b}{verb}"
+                    beats.append(f"{a if specific else ''}{phrase}（{where}）")
+                else:
+                    beats.append(f"{a + ' ' if specific else ''}{verb} {b} ({where})")
             elif element.zh in c.b_zh:
                 beaten.append(f"{a}{verb}它（{where}）" if lang == "zh" else f"{a} {verb} it ({where})")
     if not beats + beaten:
