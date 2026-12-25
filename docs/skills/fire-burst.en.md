@@ -6,7 +6,7 @@ The focus is the third level: **Fire Burst: Blast** (火滋·爆裂).
 
 - Source: the TXT of the novel provided by Louie. A full-text search for 火滋 found 338 lines across 117 chapters. Every one was read, and related terms such as 焚骨 (Bone Burn), 爆裂 (Blast), 火团 (fireball), 星轨 (star track) and 初阶魔法 (basic magic) were cross-checked.
 - Numbers in parentheses are chapter numbers. Text in quotation marks is a short phrase translated from the novel; everything else is a summary in our own words. Anything marked "inference" is our own judgment, not something the novel states.
-- Basic Fire magic has **only this one spell**, Fire Burst, which has three levels (47, 3206). Blazing Fist (烈拳) is intermediate and Sky Flame Funeral (天焰葬礼) is advanced, so neither is covered here.
+- Basic Fire magic has **only this one spell**, Fire Burst, which has three levels (47, 3206). Blazing Fist (烈拳) is intermediate and is not covered here. Skyfire Burial (天焰葬礼) is advanced and has [its own reference](skyfire-burial.en.md).
 - English names for skills, characters and creatures are working translations.
 
 ---
