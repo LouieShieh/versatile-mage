@@ -1311,9 +1311,9 @@ def d05():
     for ti, (el, n, L_, w, lo, cl) in enumerate(
         [
             (-44, 11, 0.46, 0.15, 104, 30),
-            (-26, 13, 0.56, 0.16, 88, 34),
-            (-4, 13, 0.66, 0.17, 76, 36),
-            (18, 13, 0.78, 0.17, 62, 36),
+            (-26, 13, 0.56, 0.16, 95, 34),
+            (-4, 13, 0.66, 0.17, 84, 36),
+            (18, 13, 0.78, 0.17, 66, 36),
             (42, 11, 0.90, 0.17, 46, 30),
             (64, 7, 0.98, 0.16, 24, 18),
         ]
@@ -1329,7 +1329,7 @@ def d05():
             hz = norm(o * (1, 1, 0) + (0, 0.12, 0))
             sd = np.cross(up3, hz) * s
             q = [
-                S_(0, 0, 0.02),
+                S_(0, 0, -0.08),  # 发根埋进头皮，不露平口 | bury the root so its flat end stays hidden
                 S_(-3 * s, cl * 0.5, 0.13 + 0.015 * ti),
                 p2,
                 p2 + hz * l * 0.16 + up3 * l * 0.34 - sd * l * 0.10,
@@ -1718,6 +1718,7 @@ def d06():
 
     # 及地的霞光长发，发尾卷成祥云 | floor-length dusk hair ending in cloud scrolls
     def cloudlock(a, e0, L_, spread, w, cr, ph=0.0, wav=0.09, t0=0.0, da=0.0, turns=1.05):
+        cr *= 1.2
         S_ = [H.surf(np.array(a + d), np.array(e), o) for d, e, o in ((0, e0, 0.04), (2, e0 * 0.55 - 4, 0.14), (0, -14, 0.20))]
         an = np.radians(a + da)
         hz = np.array([np.sin(an), -np.cos(an), 0])
@@ -1731,9 +1732,12 @@ def d06():
                 + sd * wav * 0.8 * np.sin(u * 4.4 + ph + 1)
                 - up3 * L_ * (u - 0.10 * u**2)
             )
-        c = Q[-1] + hz * cr * 0.80 - up3 * cr * 0.55
+        # 圆心按发尾走向来定，卷曲和发束接得顺 | centre placed from the end tangent so the scroll flows out of the lock
+        T = norm(Q[-1] - Q[-2])
+        th0 = np.arctan2(-T @ hz, T @ up3)
+        c = Q[-1] - (hz * np.cos(th0) + up3 * np.sin(th0)) * cr
         for k in np.linspace(0.10, turns + 0.22, 11):
-            th = PI * 1.12 + k * 2 * PI
+            th = th0 + k * 2 * PI
             rr = cr * (1 - 0.62 * k / turns)
             Q.append(c + (hz * np.cos(th) + up3 * np.sin(th)) * rr + sd * 0.05 * k)
         return lock(
@@ -1745,7 +1749,7 @@ def d06():
             row=1,
             t0=t0,
             up=None,
-            profile=[(0, 0.8), (0.18, 1), (0.48, 0.90), (0.68, 0.60), (0.86, 0.30), (1, 0.04)],
+            profile=[(0, 0.8), (0.18, 1), (0.42, 0.88), (0.60, 0.50), (0.80, 0.27), (1, 0.05)],
             ridge=0.55,
             sway=(0, 0.9),
             center=HEAD - (0, 0, 0.5),
@@ -1915,7 +1919,7 @@ def d06():
                 sway=0.5,
             )
         )
-    P.append(ring(1.15, 0.452, 0.036, 0.95, (0, -0.02), row=4))
+    P.append(ring(1.15, 0.484, 0.034, 0.95, (0, -0.02), row=4))
     P.append(star3(B_front(B, 0, 1.15, 0.085), (0, -1, 0.12), 0.105, 3, 'glowsolid', 0.035))
     # 云领与蝶结 | cloud collar
     ca = [(np.sin(a) * 0.27, -np.cos(a) * 0.25 + 0.0, 1.665 - 0.02 * np.cos(a), 0.088) for a in np.linspace(0, 2 * PI, 12, endpoint=False)]
