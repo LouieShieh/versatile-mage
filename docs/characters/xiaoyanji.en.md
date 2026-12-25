@@ -1,0 +1,61 @@
+# Xiao Yanji: reference and six designs
+
+**English** · [中文](xiaoyanji.zh-CN.md)
+
+The design sheets, 3D models and comparison page are in [`characters/xiaoyanji/`](../../characters/xiaoyanji/). This document records what the novel says and where the designs are free invention. "Xiao Yanji" (小炎姬, "Little Flame Princess") is a working translation.
+
+## 1. What the novel says
+
+Chapter numbers follow the numbers in the novel's own headings. Descriptions are paraphrased.
+
+### 1.1 The porcelain-doll form (used for all six designs)
+
+| Chapter | Description |
+|---|---|
+| 508 | Hatches from the fire-calamity fruit. Her arm is as thin as Mo Fan's finger, she is made of fire "as faint as a candle", and she picks up bits of shell to eat like a squirrel |
+| 509, 510 | As light as a kitten; called a china doll and a fire-china doll; sits on Mo Fan's shoulder |
+| 511 | Fits in two hands, looks like a girl of two or three, with plump cheeks |
+| 676 | Her calamity fire is brown and can turn into flaming feathers that form great wings at her sides |
+| 692 | During possession a ring-shaped crown of fire appears behind Mo Fan |
+| 983 | Two crimson flame datura blossoms on her head, round eyes like black gems, fire blossoms under her feet |
+| 1018 | Her everyday form looks like a china doll of three or four; she can also become a girl about Lingling's height |
+| 1083 | The blossoms look like lotus-bud hair buns; Mo Fan would like to dress her in a little qipao |
+| 1223 | Reborn with a new soul-fire, Rosy Dusk (烈霞), while keeping the calamity fire; copies Mo Fan and laughs like a little witch |
+
+### 1.2 Later forms
+
+| Form | Chapters | Description |
+|---|---|---|
+| Girl | 983, 1018, 1034 | Slender, with hair down to her heels |
+| Flame Queen | 941, 2154, 2175 | A graceful woman of fire, tongues of flame like a fairy's silk robe, a red gown |
+| Growth stage | 1332 | An adult woman; the head blossoms are gone, hair to the knees, Rosy Dusk like a veil, eyes like star gems |
+| Flame armour | 2176, 2177 | Armour plates part alloy and part agate; wings with distinct fire-peacock feathers |
+| On the fire-cloud | 2266 | Hovers over a sea of fire like a heavenly maiden on a great fire-cloud |
+| Flame Goddess | 2644, 2656, 2661, 2690 | The complete stage, with maple-fire leaves |
+
+### 1.3 What the novel leaves open
+
+The novel does not describe the hair, clothes or detailed features of the doll form. The designs are free invention there, and each one is built around one or two images that the novel does give.
+
+## 2. The six designs
+
+| No. | Name | In one line | Face | Hair | Clothes and props | Chapters |
+|---|---|---|---|---|---|---|
+| 1 | Candlewick (烛芯) | A newborn candle flame, still shy | Roundest face, drowsy down-turned eyes, a candle-drop pupil | Melting wax under one tall candle flame | A cracked fruit shell, with a shard in her hands | 508, 511 |
+| 2 | Datura (曼陀罗) | Twin fire blossoms, the closest to the book | Big round black-gem eyes with a five-petal pupil | Twin blossom buns, licking fringe, long side locks | Stand-collar qipao top, petal skirt, gold frog button | 983, 1083 |
+| 3 | Apsara (飞天) | A little sky-dancer from the Dunhuang wastes | Upswept phoenix eyes, red eye corners, a flame mark on the brow | Double-loop immortal hair and a lotus crown | Flaming halo, azurite scarf, cinnabar skirt | 458, 508, 692, 941 |
+| 4 | Firebird (火羽) | A phoenix chick with her wings out | Upswept cat eyes, slit pupils, a small fang | Layered feathers with a five-plume crest | Fire wings and tail plumes with peacock eyes | 676, 2177 |
+| 5 | Obsidian Ember (劫炎) | A little witch of obsidian and lava | Half-lidded golden slit eyes, a smirk, glowing cracks on the cheek | Dark mane burning upward, two flame horns | Obsidian armour with lava in the seams, hands on hips | 676, 1223, 2176 |
+| 6 | Rosy Dusk (烈霞) | Riding a fire-cloud, carrying two flames | One rose eye and one amber eye, star pupils | Knee-length sunset hair that curls into cloud scrolls | A cloud dress and a fire-cloud to stand on | 1223, 1332, 2266 |
+
+All six share the same body proportions (about two heads tall), and the turnarounds use one scale, so they can be compared directly.
+
+## 3. Waiting for Louie
+
+1. Which design to use. Mixing is fine, for example the face of no. 2 with the hair of no. 3.
+2. After that, the girl, Flame Queen and Flame Goddess forms will grow out of the chosen look.
+
+## 4. Not done yet
+
+- The models have no skeleton, so they cannot walk or act. For now they only blink, and the hair, hems and flames sway.
+- The meshes have not been rebuilt for a game engine. That comes after one design is chosen.

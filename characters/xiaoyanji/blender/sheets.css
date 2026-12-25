@@ -1,0 +1,245 @@
+/* 设计图样式 | Design sheet styles */
+@font-face {
+  font-family: T;
+  src: url(../node_modules/@fontsource/noto-serif-sc/files/noto-serif-sc-chinese-simplified-900-normal.woff2);
+  font-weight: 900;
+}
+@font-face {
+  font-family: S;
+  src: url(../node_modules/@fontsource/noto-sans-sc/files/noto-sans-sc-chinese-simplified-400-normal.woff2);
+  font-weight: 400;
+}
+@font-face {
+  font-family: S;
+  src: url(../node_modules/@fontsource/noto-sans-sc/files/noto-sans-sc-chinese-simplified-700-normal.woff2);
+  font-weight: 700;
+}
+* {
+  box-sizing: border-box;
+  margin: 0;
+}
+body {
+  font:
+    17px/1.5 'Inter',
+    'Liberation Sans',
+    S,
+    sans-serif;
+  color: #fff4e8;
+}
+.shot {
+  position: relative;
+}
+.shot img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+.shot .b {
+  mix-blend-mode: screen;
+}
+h1 {
+  font: 900 104px/1.1 T;
+}
+h2 {
+  font-size: 19px;
+  color: var(--ac);
+  font-weight: 700;
+  margin-bottom: 6px;
+}
+h2 small {
+  font-weight: 400;
+  font-size: 16px;
+}
+.en {
+  color: var(--ac);
+  font-size: 26px;
+}
+small.e {
+  display: block;
+  font-size: 14px;
+  line-height: 1.35;
+  opacity: 0.74;
+}
+#s {
+  position: relative;
+  width: 1760px;
+  height: 1100px;
+  overflow: hidden;
+  background: radial-gradient(ellipse 60% 78% at 25% 46%, var(--g0), var(--g1) 100%);
+}
+.hero {
+  position: absolute !important;
+  left: -10px;
+  top: 0;
+  width: 880px;
+  height: 1100px;
+}
+.hero img {
+  -webkit-mask: linear-gradient(90deg, #000 95%, transparent);
+}
+.no {
+  position: absolute;
+  left: 44px;
+  top: 30px;
+  font: 900 64px/1 T;
+  color: var(--ac);
+}
+.head {
+  position: absolute;
+  left: 900px;
+  top: 34px;
+  width: 380px;
+}
+.line {
+  font-size: 21px;
+  margin-top: 10px;
+}
+.pal {
+  position: absolute;
+  left: 1300px;
+  top: 52px;
+  width: 410px;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px 12px;
+}
+.pal div {
+  display: grid;
+  grid-template-columns: 46px 1fr;
+  column-gap: 10px;
+  align-items: center;
+  font-size: 15px;
+  line-height: 1.25;
+}
+.pal i {
+  width: 46px;
+  height: 46px;
+  border-radius: 50%;
+  box-shadow: inset 0 0 0 1.5px rgb(255 255 255/0.25);
+}
+.pal span {
+  display: block;
+  font-size: 12.5px;
+  opacity: 0.74;
+}
+.turn {
+  position: absolute;
+  left: 890px;
+  top: 247px;
+  display: flex;
+  width: 840px;
+}
+.turn figure {
+  width: 280px;
+}
+.turn .shot {
+  width: 324px;
+  height: 405px;
+  margin: 0 -22px;
+  left: var(--x);
+  top: var(--y);
+}
+.turn img {
+  -webkit-mask: linear-gradient(90deg, transparent, #000 4%, #000 96%, transparent);
+}
+.turn .b {
+  opacity: 0.5;
+}
+.turn figcaption {
+  text-align: center;
+  font-size: 16px;
+  margin-top: -20px;
+  position: relative;
+}
+.turn figcaption span {
+  opacity: 0.7;
+  margin-left: 6px;
+  font-size: 14px;
+}
+figure {
+  margin: 0;
+}
+.face {
+  position: absolute !important;
+  left: 900px;
+  top: 672px;
+  width: 384px;
+  height: 384px;
+  border-radius: 18px;
+  overflow: hidden;
+  background: radial-gradient(circle at 50% 45%, color-mix(in srgb, var(--g0) 80%, #fff 14%), var(--g0));
+}
+.txt {
+  position: absolute;
+  left: 1312px;
+  top: 668px;
+  width: 404px;
+}
+.txt li {
+  margin-bottom: 6px;
+  font-size: 16px;
+  line-height: 1.38;
+}
+ul {
+  list-style: none;
+  padding: 0;
+}
+.txt h2 + ul {
+  margin-bottom: 12px;
+}
+#o {
+  width: 1920px;
+  background: #1b0d12;
+}
+.top {
+  padding: 44px 60px 26px;
+  display: flex;
+  align-items: baseline;
+  gap: 28px;
+}
+.top h1 {
+  font-size: 78px;
+  color: #ffe9cf;
+}
+.top .en {
+  color: #ffc065;
+  font-size: 28px;
+}
+.grid {
+  display: grid;
+  grid-template-columns: repeat(3, 640px);
+}
+.cell {
+  position: relative;
+  height: 850px;
+  background: radial-gradient(ellipse 80% 70% at 50% 45%, var(--g0), var(--g1));
+}
+.cell .shot {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 640px;
+  height: 800px;
+}
+.cap {
+  position: absolute;
+  left: 36px;
+  right: 28px;
+  bottom: 24px;
+  display: flex;
+  align-items: baseline;
+  gap: 14px;
+}
+.cap b {
+  font: 900 50px/1 T;
+}
+.cap .n {
+  color: var(--ac);
+}
+.cap em {
+  font-style: normal;
+  color: var(--ac);
+  font-size: 21px;
+}

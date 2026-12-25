@@ -1,0 +1,8 @@
+# Python 3.13；bpy 就是 Blender 本体的 Python 版 | Python 3.13; bpy is Blender itself as a Python module
+bpy==5.3.1
+numpy
+scipy
+scikit-image
+pillow
+fonttools
+brotli

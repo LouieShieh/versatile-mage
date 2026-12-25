@@ -11,6 +11,7 @@
 | 内容 | 位置 | 状态 |
 |---|---|---|
 | 火系技能可操作演示：火滋·爆裂（初阶第三级）、天焰葬礼（高阶，四级形态） | [`demos/fire-magic/`](demos/fire-magic/) | 第二版已完成 |
+| 小炎姬六种形象：3D 模型、设计图、可转动的对比网页 | [`characters/xiaoyanji/`](characters/xiaoyanji/) · [资料](docs/characters/xiaoyanji.zh-CN.md) | 六款已做好，等选定一款 |
 | 火滋技能资料 | [中文](docs/skills/fire-burst.zh-CN.md) · [English](docs/skills/fire-burst.en.md) | 已完成，有 6 处设定待定 |
 | 天焰葬礼技能资料 | [中文](docs/skills/skyfire-burial.zh-CN.md) · [English](docs/skills/skyfire-burial.en.md) | 已完成，有 5 处设定待定 |
 | 魔法图鉴：全书出现过的魔法、阶位、效果、克制关系和章号 | [中文](docs/magic/magic-codex.zh-CN.md) · [English](docs/magic/magic-codex.en.md) | 第一遍已列全，等逐个技能细化 |
@@ -20,10 +21,11 @@
 ## 目录
 
 ```
-demos/    可操作的技能演示，每个系一个文件夹
-docs/     设计资料
-data/     资料的源数据，docs/magic/ 由它生成
-tools/    生成和核对资料的脚本，以及生成火焰贴图的模拟程序
+characters/  角色设计：模型、设计图和生成代码
+demos/       可操作的技能演示，每个系一个文件夹
+docs/        设计资料
+data/        资料的源数据，docs/magic/ 由它生成
+tools/       生成和核对资料的脚本，以及生成火焰贴图的模拟程序
 ```
 
 ## 约定
@@ -44,6 +46,7 @@ An open-world game adapted from the Chinese web novel *Quanzhi Fashi* (《全职
 | Content | Location | Status |
 |---|---|---|
 | Playable Fire magic demo: Fire Burst: Blast (basic, level 3) and Skyfire Burial (advanced, all four levels) | [`demos/fire-magic/`](demos/fire-magic/) | Second version done |
+| Six designs for Xiao Yanji: 3D models, design sheets and a turntable page | [`characters/xiaoyanji/`](characters/xiaoyanji/) · [reference](docs/characters/xiaoyanji.en.md) | Six designs done; one to be chosen |
 | Fire Burst skill reference | [中文](docs/skills/fire-burst.zh-CN.md) · [English](docs/skills/fire-burst.en.md) | Done, with 6 design choices still open |
 | Skyfire Burial skill reference | [中文](docs/skills/skyfire-burial.zh-CN.md) · [English](docs/skills/skyfire-burial.en.md) | Done, with 5 design choices still open |
 | Magic codex: every spell in the novel with its tier, effect, counters and chapters | [中文](docs/magic/magic-codex.zh-CN.md) · [English](docs/magic/magic-codex.en.md) | First full pass done; spells to be detailed one at a time |
@@ -53,10 +56,11 @@ An open-world game adapted from the Chinese web novel *Quanzhi Fashi* (《全职
 ### Layout
 
 ```
-demos/    playable skill demos, one folder per magic element
-docs/     design references
-data/     source data; docs/magic/ is generated from it
-tools/    scripts that build and check the references, and the simulation that makes the flame textures
+characters/  character designs: models, sheets and the code that makes them
+demos/       playable skill demos, one folder per magic element
+docs/        design references
+data/        source data; docs/magic/ is generated from it
+tools/       scripts that build and check the references, and the simulation that makes the flame textures
 ```
 
 ### Conventions
