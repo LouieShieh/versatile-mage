@@ -26,7 +26,7 @@ kbd{font:600 13px/1 ui-monospace,Menlo,monospace;display:inline-block;padding:5p
 #dist{position:absolute;left:50%;top:calc(50% + 48px);transform:translateX(-50%);font-size:14px;color:#ffd9c4;opacity:0;transition:opacity .4s;text-shadow:0 1px 3px #000;font-variant-numeric:tabular-nums}#dist.on{opacity:1}
 #stat{position:absolute;left:50%;top:20px;transform:translateX(-50%);color:#ffd9c4;text-shadow:0 1px 4px #000;white-space:pre;text-align:center;font-size:14px}
 #keys{position:absolute;left:20px;bottom:16px;display:flex;flex-wrap:wrap;gap:6px 16px;max-width:calc(100% - 40px);color:#bdb7b1;font-size:13px;text-shadow:0 1px 3px #000}#keys .en,.chk .en{display:inline;margin-left:.4em;font-size:.92em}.cine #keys,.cine #gear{opacity:0}
-body.set #skills{left:calc(50% - 140px)}#skills{position:absolute;left:50%;bottom:78px;transform:translateX(-50%);display:flex;gap:8px;pointer-events:auto}#skills button{min-height:46px;padding:5px 12px 6px 8px;white-space:nowrap;background:rgba(22,25,32,.78);font-size:14px;text-align:left;display:flex;align-items:center;gap:8px}#skills button[aria-pressed=true]{background:#b8290f;color:#fff}#skills kbd{margin:0}#skills .en{font-size:.78em}.cine #skills{opacity:0;pointer-events:none}
+#skills{position:absolute;left:50%;bottom:78px;transform:translateX(-50%);display:flex;gap:8px;pointer-events:auto}#skills button{min-height:46px;padding:5px 12px 6px 8px;white-space:nowrap;background:rgba(22,25,32,.78);font-size:14px;text-align:left;display:flex;align-items:center;gap:8px}#skills button[aria-pressed=true]{background:#b8290f;color:#fff}#skills kbd{margin:0}#skills .en{font-size:.78em}.cine #skills{opacity:0;pointer-events:none}
 #shout{position:absolute;left:50%;top:24%;transform:translateX(-50%);font-size:clamp(56px,10vw,120px);font-weight:900;line-height:1;color:#fff3e2;text-shadow:0 0 28px #ff4a14,0 0 70px #ff2a08;opacity:0;text-align:center}#shout.on{animation:sh 1.5s ease-out}#shout .en{font-size:.24em;font-weight:700;opacity:1}@keyframes sh{0%{opacity:0;transform:translateX(-50%) scale(1.5)}12%{opacity:1;transform:translateX(-50%) scale(1)}60%{opacity:1}100%{opacity:0;transform:translateX(-50%) translateY(20px)}}
 #gear{position:absolute;right:16px;top:14px;pointer-events:auto;min-height:40px;padding:5px 14px;background:rgba(28,32,40,.72);font-size:14px}
 #re{position:absolute;left:50%;top:42%;transform:translate(-50%,-50%);background:rgba(10,12,16,.82);padding:12px 20px;border-radius:8px;text-align:center}
@@ -37,6 +37,7 @@ body.set #skills{left:calc(50% - 140px)}#skills{position:absolute;left:50%;botto
 .sl label{display:grid;grid-template-columns:1fr auto;margin-top:9px}.sl output{color:#ffb99a;font-variant-numeric:tabular-nums}.sl input{grid-column:1/-1;width:100%;accent-color:#e5452a;height:22px}
 .chk{display:flex;align-items:center;gap:8px;margin:14px 0}.chk input{width:18px;height:18px;accent-color:#e5452a}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
+body.set #keys{max-width:calc(100% - 410px)}body.set #skills{left:calc(50% - 140px);bottom:112px}
 </style></head><body>
 <canvas id="c" tabindex="0"></canvas>
 <div id="hud" hidden><div id="cross"></div><div id="dots"></div><div id="dist"></div><div id="stat"></div><div id="shout">落！<span class="en" lang="en">Fall!</span></div>
