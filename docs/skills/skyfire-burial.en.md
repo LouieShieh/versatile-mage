@@ -159,6 +159,7 @@ Pattern: it is strongest at **clearing crowds**. Against one strong enemy, eithe
 | Hellfire shockwave covers half an arena | Default shockwave radius 75 m (the arena in chapter 1114 is about 300 m wide) |
 | Over a thousand petals | 1008 petals |
 | Dozens of flame swords with sword crowns | 48 swords, each sending out a ring of fire |
+| The level 4 constellation is larger and brighter | The constellation for the sword form is 1.45 times the size, and brighter |
 | Different casters have different fire colours | Crimson, Rose Flame, Golden and Deep green |
 
 The demo is a flat plain, so three effects are not shown yet: melting ice, burning on the sea, and drying up the rain.
