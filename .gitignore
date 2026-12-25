@@ -4,3 +4,6 @@ node_modules/
 .DS_Store
 # Python 运行时生成的缓存 | Cache files created by Python
 __pycache__/
+# 火焰模拟的中间文件，可重新生成 | Intermediate files of the fire simulation; can be regenerated
+tools/fire-flipbook/raw/
+tools/fire-flipbook/firesim
