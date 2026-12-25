@@ -113,7 +113,7 @@ async function start() {
   const shot = (px, py, pz, lx, ly, lz, f) => { camP.set(px, py, pz); look.set(lx, ly, lz); cam.fov = f; }, mv = (k, a, b) => a + (b - a) * k;
   function skyCine(rdt, dt) {
     const c = cine, a = c.t; c.t += dt; for (const k of ['ign', 'fly', 'boom', 'fall', 'rock', 'hit']) if (c[k] >= 0) c[k] += dt; if (a < .3 && c.t >= .3) { sky.aim.set(sky.form === 'sword' ? 4 : 8, 0, sky.form === 'sword' ? 62 : 78); sky.press(); } const H = sky.form === 'flower' ? P.skyH * 1.25 : P.skyH; let s = 1;
-    if (c.ign < 0) { const k = sm(c.t / (P.skyCast * 1.24 + .3)), an = mv(k, 2.5, .22), b = sky.form === 'sword' ? 1.4 : 1, r = mv(k, 6.6, 4.1) * b; shot(Math.sin(an) * r, mv(k, 2.7, .95), Math.cos(an) * r, 0, mv(k, 1.75, 1.62) * (b * .5 + .5), 0, 54); }
+    if (c.ign < 0) { const k = sm(c.t / (P.skyCast * 1.24 + .3)), an = mv(k, 2.5, .22), b = sky.form === 'sword' ? 1.85 : 1, r = mv(k, 6.6, 4.1) * b; shot(Math.sin(an) * r, mv(k, 2.7, .95), Math.cos(an) * r, 0, mv(k, 1.75, 1.62) * (b * .5 + .5), 0, 54); }
     else if (c.fly < 0) { const k = sm(c.ign / 1.7), an = mv(k, .42, .08); shot(Math.sin(an) * 1.75, mv(k, 1.22, 1.40), Math.cos(an) * 1.75, 0, mv(k, 1.40, 1.62), 0, 50); s = .85; if (c.ign > 1.75 && sky.state === 'hold') { sky.held = false; sky.push(); } if (sky.state === 'push') { shot(2.6, .55, 3.9, 0, 2.0, 0, 56); s = .6; } }
     else if (c.boom < 0) { const o = sky.orb.p, k = sm(c.fly / .7); shot(2.9, .55, -5.2, mv(k, 0, o.x), Math.min(o.y * .80 + .8, H), mv(k, 0, o.z), 62); s = c.fly < .25 ? .6 : 1; }
     else if (sky.form === 'rain') {
