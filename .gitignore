@@ -7,3 +7,6 @@ __pycache__/
 # 火焰模拟的中间文件，可重新生成 | Intermediate files of the fire simulation; can be regenerated
 tools/fire-flipbook/raw/
 tools/fire-flipbook/firesim
+# 小炎姬模型的中间文件，可重新生成 | Intermediate files of the Xiao Yanji models; can be regenerated
+characters/xiaoyanji/blender/out/
+characters/xiaoyanji/viewer/src/assets.js
