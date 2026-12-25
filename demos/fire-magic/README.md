@@ -11,7 +11,7 @@
 
 ## 怎么玩
 
-双击 `dist/火系技能演示.html`，不用安装任何东西。需要支持 WebGL2 的新版 Chrome 或 Safari。想先看效果，可以看视频：[天焰葬礼](media/skyfire-burial-demo.mp4)、[火滋·爆裂](media/fire-burst-demo.mp4)。界面文字是中英双语。
+双击 `dist/火系技能演示.html`，不用安装任何东西。需要支持 WebGL2 的新版 Chrome 或 Safari。想先看效果，可以看视频：[天焰葬礼](media/skyfire-burial-demo.mp4)、[火滋·爆裂](media/fire-burst-demo.mp4)、[第一人称](media/first-person-demo.mp4)。界面文字是中英双语。
 
 **画面有强闪光**，可以按 Tab 打开参数面板调低。
 
@@ -22,7 +22,7 @@
 | 按住左键 / E | 开始释放，松开出手 |
 | C | 自动演示当前技能 |
 | Q | 慢放 |
-| V | 换视角 |
+| V | 换视角：肩后 → 第一人称 → 正面 → 落点 |
 | 空格 | 跳 |
 | R | 清场，回到原点 |
 | Tab | 参数面板：范围、高度、时间、火焰颜色等 |
@@ -108,7 +108,7 @@ Control a simple character on flat ground and cast two Fire spells:
 
 ### How to play
 
-Double-click `dist/火系技能演示.html`; nothing needs to be installed. It requires a recent Chrome or Safari with WebGL2. To see the effects first, watch the videos: [Skyfire Burial](media/skyfire-burial-demo.mp4), [Fire Burst: Blast](media/fire-burst-demo.mp4). The interface shows both Chinese and English.
+Double-click `dist/火系技能演示.html`; nothing needs to be installed. It requires a recent Chrome or Safari with WebGL2. To see the effects first, watch the videos: [Skyfire Burial](media/skyfire-burial-demo.mp4), [Fire Burst: Blast](media/fire-burst-demo.mp4), [first person](media/first-person-demo.mp4). The interface shows both Chinese and English.
 
 **The demo contains bright flashes.** Press Tab to open the settings panel and turn them down.
 
@@ -119,7 +119,7 @@ Double-click `dist/火系技能演示.html`; nothing needs to be installed. It r
 | Hold left mouse button / E | Start casting; release to let go |
 | C | Auto demo of the current skill |
 | Q | Slow motion |
-| V | Change camera view |
+| V | Switch view: over the shoulder → first person → front → impact point |
 | Space | Jump |
 | R | Clear the scene and return to the start point |
 | Tab | Settings panel: area, height, timing, fire colour and more |
