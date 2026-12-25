@@ -8,20 +8,20 @@ export class Sparks {
     const g = new THREE.InstancedBufferGeometry(); const q = new THREE.PlaneGeometry(2, 2); g.index = q.index; g.setAttribute('position', q.attributes.position);
     this.aP = new THREE.InstancedBufferAttribute(this.p, 3).setUsage(THREE.DynamicDrawUsage); this.aV = new THREE.InstancedBufferAttribute(this.v, 3).setUsage(THREE.DynamicDrawUsage); this.aD = new THREE.InstancedBufferAttribute(this.d, 4).setUsage(THREE.DynamicDrawUsage);
     g.setAttribute('iP', this.aP); g.setAttribute('iV', this.aV); g.setAttribute('iD', this.aD); g.instanceCount = max;
-    this.u = { tDepth: { value: null }, uRes: { value: new THREE.Vector2() }, uNF: { value: new THREE.Vector2() }, uStreak: { value: 0.022 } };
+    this.u = { tDepth: { value: null }, uRes: { value: new THREE.Vector2() }, uNF: { value: new THREE.Vector2() }, uStreak: { value: 0.022 }, uEdge: { value: new THREE.Vector3(1, .118, .014) }, uCore: { value: new THREE.Vector3(1, .40, .075) } };
     const m = new THREE.ShaderMaterial({
       glslVersion: THREE.GLSL3, uniforms: this.u, transparent: true, side: THREE.DoubleSide, depthTest: false, depthWrite: false, blending: THREE.CustomBlending, blendSrc: THREE.OneFactor, blendDst: THREE.OneFactor,
       vertexShader: `in vec3 iP,iV; in vec4 iD; uniform float uStreak; uniform vec2 uRes; out vec2 q; out float T,vZ,fade;
       void main(){ q=position.xy; float L=iD.x/max(iD.y,1e-4); if(iD.x<=0.){ gl_Position=vec4(2.,2.,2.,1.); return; }
         vec4 a=modelViewMatrix*vec4(iP,1.); vec3 v=(modelViewMatrix*vec4(iV,0.)).xyz; vZ=-a.z;
         vec2 dir=v.xy-a.xy/min(a.z,-.05)*v.z; float sp=length(dir); dir=sp>1e-4?dir/sp:vec2(0.,1.); 
-        float px=1.3*vZ*2./(projectionMatrix[1][1]*uRes.y); float w=max(iD.z,px*.55); fade=min(1.,iD.z/(px*.55)); fade=mix(fade,1.,.45)*smoothstep(.25,1.5,vZ);
+        float px=1.3*vZ*2./(projectionMatrix[1][1]*uRes.y); float w=max(iD.z,px*.55); fade=min(1.,iD.z/(px*.55)); fade=mix(fade,1.,.45)*smoothstep(.25,1.5,vZ)*smoothstep(iD.z*90.,iD.z*260.,vZ+.25);
         float len=w+sp*uStreak; vec2 o=dir*q.y*len+vec2(-dir.y,dir.x)*q.x*w; a.xy+=o-dir*(len-w)*.6;
         T=iD.w*pow(L,.55); q.x*=1.; gl_Position=a.z>-.08?vec4(2.,2.,2.,1.):projectionMatrix*a; }`,
-      fragmentShader: `precision highp float; uniform sampler2D tDepth; uniform vec2 uRes,uNF; in vec2 q; in float T,vZ,fade; out vec4 o;
+      fragmentShader: `precision highp float; uniform sampler2D tDepth; uniform vec2 uRes,uNF; uniform vec3 uEdge,uCore; in vec2 q; in float T,vZ,fade; out vec4 o;
       void main(){ float d=texture(tDepth,gl_FragCoord.xy/uRes).r; float z=uNF.x*uNF.y/(uNF.y-d*(uNF.y-uNF.x)); if(z<vZ-.03) discard;
         float a=exp(-q.x*q.x*3.2)*(1.-q.y*q.y); 
-        vec3 c=mix(vec3(1.6,.05,.012),vec3(7.,1.15,.13),smoothstep(.2,.75,T)); c=mix(c,vec3(15.,8.5,3.),smoothstep(.75,1.2,T));
+        vec3 c=mix(uEdge*1.6,mix(uEdge,uCore,.55)*7.,smoothstep(.2,.75,T)); c=mix(c,mix(uCore,vec3(1.,.9,.8),.25)*15.,smoothstep(.75,1.2,T));
         o=vec4(c*a*smoothstep(0.,.18,T)*fade,0.); }`,
     });
     this.mesh = new THREE.Mesh(g, m); this.mesh.frustumCulled = false; this.scene = new THREE.Scene(); this.scene.add(this.mesh);
