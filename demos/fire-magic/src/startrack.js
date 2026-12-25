@@ -24,14 +24,15 @@ export class StarTrack {
   // u: 0..1 释放进度；locks: 已锁定星数（小数）；palm: 掌心世界坐标 | u: 0..1 cast progress; locks: number of stars locked (fractional); palm: palm position in world space
   static lockAt(i) { return 0.07 + i * 0.092; } // 第 i 颗被按住的时刻 | The moment star i is pinned down
   static CONV = 0.72; // 开始收拢 | Starts to converge
-  update(u, t, body, yaw, palm, dt) {
+  // fp：第一人称时七颗星子在眼前从左到右一颗颗连起来，不绕到身后去 | fp: in first person the seven stars link up from left to right before the eyes instead of circling behind
+  update(u, t, body, yaw, palm, dt, fp = false) {
     if (u <= 0 || u >= 1.12) { this.hide(); return; }
     this.mesh.visible = this.stars.visible = true; this.mesh.material.uniforms.uT.value = t;
-    const conv = cl((u - StarTrack.CONV) / (1 - StarTrack.CONV)); if (u < .02) this.spin = 0; this.spin = (this.spin ?? 0) + dt * (1.1 + 15 * conv * conv + (u > .62 ? 2.5 : 0));
+    const conv = cl((u - StarTrack.CONV) / (1 - StarTrack.CONV)); if (u < .02) this.spin = 0; this.spin = (this.spin ?? 0) + dt * (fp ? 7 * conv * conv : 1.1 + 15 * conv * conv + (u > .62 ? 2.5 : 0));
     const base = -yaw + Math.PI * .5 + this.spin; const tight = 1 - .45 * sm(conv);
     const path = (s, o) => { // s 0..1 绕身上升的星轨，1..1.35 滑进掌心 | s 0..1 is the star track rising around the body, 1..1.35 slides into the palm
-      const w = Math.min(s, 1); const a = base + w * Math.PI * 2 * 1.12; const r = (.86 - .16 * w) * tight; const tilt = Math.sin(a + yaw + .6) * .13;
-      o.set(body.x + Math.cos(a) * r, body.y + .62 + w * .72 + tilt + sm(conv) * .12, body.z + Math.sin(a) * r);
+      const w = Math.min(s, 1); const a = fp ? base + (w - .5) * 1.75 : base + w * Math.PI * 2 * 1.12; const r = (.86 - .16 * w) * (fp ? 1.32 : 1) * tight; const tilt = Math.sin(a + yaw + .6) * .13;
+      o.set(body.x + Math.cos(a) * r, body.y + (fp ? 1.44 + w * .36 + Math.sin(w * 6.9 + .4) * .13 : .62 + w * .72 + tilt) + sm(conv) * .12, body.z + Math.sin(a) * r);
       const j = sm(cl((s - .72) / .63)); if (j > 0) o.lerp(palm, conv > 0 ? j * sm(Math.min(1, conv * 2.2)) : 0); return o;
     };
     const lock = (i) => cl((u - StarTrack.lockAt(i)) / .05); let drawn = 0; // 已连到第几段 | How many segments are linked so far
