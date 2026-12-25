@@ -4,7 +4,7 @@ import { GLSL_FIRE, FIRES } from './palette.js';
 // 火焰片：每一片都是会动的真实火焰贴图，几千片前后叠在一起就是一片火海。
 // Fire sprites: each one is an animated texture of simulated fire; thousands layered front to back make a sea of fire.
 const VS = /* glsl */`
-in vec4 iA, iB, iC, iD; uniform vec3 uCam, uUp; uniform float uFar;
+in vec4 iA, iB, iC, iD; uniform vec3 uCam, uUp; uniform float uFar, uNear;
 out vec2 vUv; out float vZ; flat out vec4 vC; flat out vec4 vD; flat out vec2 vWH; out float vFog;
 void main(){
   vec3 P=iA.xyz, V=uCam-P; float dist=length(V); V/=dist; vec3 ax=iB.xyz;
@@ -12,7 +12,7 @@ void main(){
   float s=dot(V,ax); vec3 side=uUp-V*dot(uUp,V); ax=normalize(mix(ax,normalize(side+1e-4),smoothstep(.50,.92,abs(s))));
   vec3 r=normalize(cross(ax,V)); vUv=vec2(position.x*.5*iD.x+.5,position.y*.5+.5);
   vec3 w=P+r*position.x*.5*iA.w+ax*(vUv.y-iD.z)*iB.w;
-  vec4 m=viewMatrix*vec4(w,1.); vZ=-m.z; vC=iC; vD=iD; vWH=vec2(iA.w,iB.w); vFog=exp(-dist*uFar)*smoothstep(.12,.55+.10*iA.w,dist); gl_Position=projectionMatrix*m; }`;
+  vec4 m=viewMatrix*vec4(w,1.); vZ=-m.z; vC=iC; vD=iD; vWH=vec2(iA.w,iB.w); vFog=exp(-dist*uFar)*smoothstep(.12,uNear+.10*iA.w,dist); gl_Position=projectionMatrix*m; }`;
 const FS = /* glsl */`
 precision highp float; precision highp sampler2DArray; precision highp sampler2D;
 precision highp sampler3D; uniform sampler3D tNoise; uniform float uTime; uniform sampler2DArray tFire, tMove; uniform sampler2D tDepth; uniform vec2 uRes, uNF; uniform float uGain; uniform vec3 uSoot, uDust;
@@ -39,7 +39,7 @@ export class FireSprites {
     const g = new THREE.InstancedBufferGeometry(), q = new THREE.PlaneGeometry(2, 2); g.index = q.index; g.setAttribute('position', q.attributes.position); this.ib = new THREE.InstancedInterleavedBuffer(this.buf, FL, 1).setUsage(THREE.DynamicDrawUsage);
     ['iA', 'iB', 'iC', 'iD'].forEach((n, i) => g.setAttribute(n, new THREE.InterleavedBufferAttribute(this.ib, 4, i * 4))); g.instanceCount = 0; this.g = g;
     const v3 = (a) => ({ value: new THREE.Vector3(...a) });
-    this.u = { ...fire, tNoise: { value: noise }, uTime: { value: 0 }, tDepth: { value: null }, uRes: { value: new THREE.Vector2() }, uNF: { value: new THREE.Vector2() }, uCam: v3([0, 0, 0]), uUp: v3([0, 1, 0]), uEdge: v3(FIRES[0].edge), uCore: v3(FIRES[0].core), uSoot: v3([.020, .009, .007]), uDust: v3([.15, .050, .024]), uGain: { value: 4.6 }, uFar: { value: .0032 } };
+    this.u = { ...fire, tNoise: { value: noise }, uTime: { value: 0 }, tDepth: { value: null }, uRes: { value: new THREE.Vector2() }, uNF: { value: new THREE.Vector2() }, uCam: v3([0, 0, 0]), uUp: v3([0, 1, 0]), uEdge: v3(FIRES[0].edge), uCore: v3(FIRES[0].core), uSoot: v3([.020, .009, .007]), uDust: v3([.15, .050, .024]), uGain: { value: 4.6 }, uFar: { value: .0032 }, uNear: { value: .55 } };
     this.mesh = new THREE.Mesh(g, new THREE.ShaderMaterial({ glslVersion: THREE.GLSL3, vertexShader: VS, fragmentShader: FS, uniforms: this.u, transparent: true, depthTest: false, depthWrite: false, side: THREE.DoubleSide, blending: THREE.CustomBlending, blendSrc: THREE.OneFactor, blendDst: THREE.OneMinusSrcAlphaFactor, blendEquation: THREE.AddEquation }));
     this.mesh.frustumCulled = false; this.mesh.visible = false; this.scene = new THREE.Scene(); this.scene.add(this.mesh);
   }
@@ -65,7 +65,8 @@ export class FireSprites {
 export class FireLayers {
   constructor(fire, noise) { this.mass = new FireSprites(8000, fire, noise); this.near = new FireSprites(1400, fire, noise); this.nearD = 16; this.c = new THREE.Vector3(); }
   setFire(p) { this.mass.setFire(p); this.near.setFire(p); }
-  begin(cam, t = 0) { this.mass.begin(cam); this.near.begin(cam); this.mass.u.uTime.value = this.near.u.uTime.value = t; this.c.copy(cam.position); }
+  // near：离镜头多近开始变淡；第一人称手上的火就在眼前，要调小 | near: how close to the camera sprites start to fade; smaller in first person, where the fire in hand is right before the eyes
+  begin(cam, t = 0, near = .55) { this.mass.u.uNear.value = this.near.u.uNear.value = near; this.mass.begin(cam); this.near.begin(cam); this.mass.u.uTime.value = this.near.u.uTime.value = t; this.c.copy(cam.position); }
   push(x, y, z, w, h, ...r) { const c = this.c, d = Math.hypot(x - c.x, y - c.y, z - c.z); (d < this.nearD ? this.near : this.mass).push(x, y, z, w, h, ...r); }
   end() { this.mass.end(); this.near.end(); }
 }

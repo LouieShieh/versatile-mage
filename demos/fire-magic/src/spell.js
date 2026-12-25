@@ -66,12 +66,12 @@ export class Spell {
     if (this.state === 'cast') {
       this.u += dt / D; const u = this.u; while (this.n < 7 && u > StarTrack.lockAt(this.n)) { this.sound.star(this.n); this.events.star?.(this.n); this.n++; }
       if (!this.conv && u > StarTrack.CONV) { this.conv = true; this.sound.converge(D * .28); }
-      this.track.update(u, t, m.pos, m.yaw, m.palm, dt); const c = cl((u - .72) / .28); m.eye = cl(u * 2.2); m.wind.set(0, 0, 0); 
+      this.track.update(u, t, m.pos, m.yaw, m.palm, dt, m.fp); const c = cl((u - .72) / .28); m.eye = cl(u * 2.2); m.wind.set(0, 0, 0); 
       const out = c * c * 1.5 + u * .25; m.wind.set(-Math.sin(m.yaw) * out, .55 * out, -Math.cos(m.yaw) * out); li = .5 + 1.6 * u + 5 * c * c; lp.copy(m.pos).add(V(0, 1.15, 0)).lerp(m.palm, .35 + .6 * c).addScaledVector(V(Math.sin(m.yaw), 0, Math.cos(m.yaw)), .25);
       if (Math.random() < dt * (14 + 90 * c)) { const a = rnd(6.283), r = rnd(.5, 1.1); this.sparks.add(m.pos.x + Math.cos(a) * r, m.pos.y + rnd(.05, 1.2), m.pos.z + Math.sin(a) * r, -Math.sin(a) * 1.4 * (1 + c), rnd(.4, 1.6), Math.cos(a) * 1.4 * (1 + c), rnd(.5, 1.2), rnd(.0018, .004), rnd(.5, .85), 1, 1.2, -.5); }
       if (u >= 1) { this.state = 'hold'; this.ht = 0; this.sound.ignite(); this.sound.lvl('fireG', .34); m.set('hold'); this.events.ignite?.();
         for (let i = 0; i < 90; i++) { const d = sphere(); const v = rnd(1, 4.6); this.sparks.add(m.palm.x, m.palm.y + .06, m.palm.z, d.x * v, d.y * v + 1.2, d.z * v, rnd(.35, 1.1), rnd(.002, .0055), rnd(.7, 1.15), 1, 2.6, 1.5); } }
-    } else { this.track.update(this.u >= 1 && this.state === 'hold' ? (this.u += dt / Math.max(.4, D)) : 0, t, m.pos, m.yaw, m.palm, dt); if (this.state !== 'hold') { m.eye = Math.max(0, m.eye - dt * 1.6); m.wind.multiplyScalar(Math.exp(-dt * 6)); } }
+    } else { this.track.update(this.u >= 1 && this.state === 'hold' ? (this.u += dt / Math.max(.4, D)) : 0, t, m.pos, m.yaw, m.palm, dt, m.fp); if (this.state !== 'hold') { m.eye = Math.max(0, m.eye - dt * 1.6); m.wind.multiplyScalar(Math.exp(-dt * 6)); } }
     // ---- 掌心起火 | Fire ignites in the palm ----
     const inHand = this.state === 'hold' || this.state === 'throw'; this.hand.visible = this.handGlow.visible = inHand;
     if (inHand) {
@@ -79,7 +79,7 @@ export class Spell {
       const h = this.state === 'hold' ? this.ht : 1; const pop = 1 + .9 * Math.exp(-h * 9) * Math.sin(Math.min(1, h * 14) * 3.14) + .05 * Math.sin(t * 13) + .04 * Math.sin(t * 29.3); this.hand.k = (1 - Math.exp(-h * 26)) * pop;
       this.hand.position.copy(m.palm).addScaledVector(m.palmN, .060); 
       const b = m.palmV.clone().multiplyScalar(-.13); b.y *= .3; if (b.length() > 1.0) b.setLength(1.0); this.bend.lerp(b, 1 - Math.exp(-dt * 18));
-      this.handGlow.position.copy(this.hand.position); this.handGlow.material.uniforms.uSize.value = .40 * (1 + 1.6 * Math.exp(-h * 8)); this.handGlow.material.uniforms.uSoft.value = .3; m.eye = 1; const o = .35 + 2.2 * Math.exp(-h * 7); m.wind.lerp(V(-Math.sin(m.yaw) * o * .8, o * .7, -Math.cos(m.yaw) * o * .8), 1 - Math.exp(-dt * 12));
+      this.handGlow.position.copy(this.hand.position); this.handGlow.material.uniforms.uSize.value = (m.fp ? .26 : .40) * (1 + 1.6 * Math.exp(-h * 8)); this.handGlow.material.uniforms.uSoft.value = .3; m.eye = 1; const o = .35 + 2.2 * Math.exp(-h * 7); m.wind.lerp(V(-Math.sin(m.yaw) * o * .8, o * .7, -Math.cos(m.yaw) * o * .8), 1 - Math.exp(-dt * 12));
       li = 3.4 * (1 + .16 * Math.sin(t * 21) + .11 * Math.sin(t * 37.7)) + 22 * Math.exp(-h * 9); lp.copy(this.hand.position).addScaledVector(V(0, 1, 0), .13);
       if (this.state === 'hold' && Math.random() < dt * 34) this.ember(this.hand.position, .5, .1);
     }
@@ -115,7 +115,7 @@ export class Spell {
   }
   // 画火：全部用流体模拟拍出来的真实火焰 | Drawing the fire: everything uses flames filmed from the fluid simulation
   draw(L, t) {
-    if (this.hand.visible) { const p = this.hand.position, k = this.hand.k, b = this.bend; for (let j = 0; j < 3; j++) { const h = (.50 - j * .07) * k, w = h * [.70, .80, .84][j]; L.push(p.x + (j - 1) * .02, p.y - .055, p.z + (j - 1) * .012, w, h, j === 2 ? 2 : 0, t * (38 + j * 6) + j * 21, [1.15, 1, .9][j], .7, b.x * .8, 1, b.z * .8, j ? 0 : .12, j % 2 ? 1 : -1, .02); } }
+    if (this.hand.visible) { const p = this.hand.position, k = this.hand.k, b = this.bend; for (let j = 0; j < 3; j++) { const h = (.50 - j * .07) * k * (this.mage.fp ? .70 : 1), w = h * [.70, .80, .84][j]; L.push(p.x + (j - 1) * .02, p.y - .055, p.z + (j - 1) * .012, w, h, j === 2 ? 2 : 0, t * (38 + j * 6) + j * 21, [1.15, 1, .9][j], .7, b.x * .8, 1, b.z * .8, j ? 0 : .12, j % 2 ? 1 : -1, .02); } }
     for (const b of this.bolts) {
       if (!b.on) continue; if (b.bolt.visible) { const d = b.bolt.dir, l = b.bolt.len; for (let j = 0; j < 5; j++) { const h = l * (1 - j * .15) + .3, w = .62 - j * .05 + h * .07; L.push(b.p.x + d.x * .12, b.p.y + d.y * .12, b.p.z + d.z * .12, w, h, j % 2 ? 0 : 2, t * 60 + b.seedv + j * 19, 1.35, .6, -d.x + (j - 2) * .016, -d.y + (j % 2) * .03, -d.z, j ? 0 : 1.3, j % 2 ? 1 : -1, 0, .05); } }
       if (b.seed.visible) { const p = b.seed.position, h = b.seed.R * 5.2; for (let j = 0; j < 2; j++) L.push(p.x, p.y - .03, p.z, h * .8, h * (1 - j * .2), 0, t * 34 + j * 23, 1.1, .6, 0, 1, 0, j ? 0 : .5, j ? 1 : -1, 0); }
