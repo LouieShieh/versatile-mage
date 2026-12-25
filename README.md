@@ -11,7 +11,7 @@
 | 内容 | 位置 | 状态 |
 |---|---|---|
 | 火系技能可操作演示：火滋·爆裂（初阶第三级）、天焰葬礼（高阶，四级形态） | [`demos/fire-magic/`](demos/fire-magic/) | 第二版已完成 |
-| 小炎姬的形象：六种动漫画风，以及没选用的第一版 3D 娃娃 | [`characters/xiaoyanji/`](characters/xiaoyanji/) · [资料](docs/characters/xiaoyanji.zh-CN.md) | 六种画风已做好，等选定一种 |
+| 小炎姬：能动的三渲二游戏模型和可操控网页，以及早期的六种画风 | [`characters/xiaoyanji/`](characters/xiaoyanji/) · [资料](docs/characters/xiaoyanji.zh-CN.md) | 选定三渲二画风，能动的模型第一版已完成 |
 | 火滋技能资料 | [中文](docs/skills/fire-burst.zh-CN.md) · [English](docs/skills/fire-burst.en.md) | 已完成，有 6 处设定待定 |
 | 天焰葬礼技能资料 | [中文](docs/skills/skyfire-burial.zh-CN.md) · [English](docs/skills/skyfire-burial.en.md) | 已完成，有 5 处设定待定 |
 | 魔法图鉴：全书出现过的魔法、阶位、效果、克制关系和章号 | [中文](docs/magic/magic-codex.zh-CN.md) · [English](docs/magic/magic-codex.en.md) | 第一遍已列全，等逐个技能细化 |
@@ -46,7 +46,7 @@ An open-world game adapted from the Chinese web novel *Quanzhi Fashi* (《全职
 | Content | Location | Status |
 |---|---|---|
 | Playable Fire magic demo: Fire Burst: Blast (basic, level 3) and Skyfire Burial (advanced, all four levels) | [`demos/fire-magic/`](demos/fire-magic/) | Second version done |
-| Xiao Yanji: six anime art styles, plus the unused first version as 3D dolls | [`characters/xiaoyanji/`](characters/xiaoyanji/) · [reference](docs/characters/xiaoyanji.en.md) | Six styles done; one to be chosen |
+| Xiao Yanji: animated cel-shaded game model with a playable page, plus the earlier six art styles | [`characters/xiaoyanji/`](characters/xiaoyanji/) · [reference](docs/characters/xiaoyanji.en.md) | Cel-shaded style chosen; first animated model done |
 | Fire Burst skill reference | [中文](docs/skills/fire-burst.zh-CN.md) · [English](docs/skills/fire-burst.en.md) | Done, with 6 design choices still open |
 | Skyfire Burial skill reference | [中文](docs/skills/skyfire-burial.zh-CN.md) · [English](docs/skills/skyfire-burial.en.md) | Done, with 5 design choices still open |
 | Magic codex: every spell in the novel with its tier, effect, counters and chapters | [中文](docs/magic/magic-codex.zh-CN.md) · [English](docs/magic/magic-codex.en.md) | First full pass done; spells to be detailed one at a time |

@@ -51,6 +51,21 @@ Louie turned down the six dolls of version 1 and asked for six art styles based 
 
 The little qipao (chapter 1083) and the red stockings (chapter 983) are not used in this version.
 
+### 2.1 The chosen style and the animated model (2026-12-25)
+
+Louie chose style 5, the cel-shaded game look. The game model built from that picture is in [`characters/xiaoyanji/game/`](../../characters/xiaoyanji/game/). Her small gestures come from the novel:
+
+| Gesture | Chapter |
+|---|---|
+| Floating | 509 |
+| Puffing her cheeks and breathing fire | 590 |
+| Patting her chest | 749 |
+| Sulking with her back turned | 1436 |
+| Holding out her arms for a hug | 2155, see also 941 |
+| Twirling with joy | 2447 |
+
+Walking, running and jumping are basic game moves; waving and dancing are free invention.
+
 ## 3. Version 1: six dolls (not chosen)
 
 | No. | Name | In one line | Face | Hair | Clothes and props | Chapters |
@@ -66,10 +81,10 @@ All six share the same body proportions (about two heads tall), and the turnarou
 
 ## 4. Waiting for Louie
 
-1. Which of the six styles in version 2 to use.
-2. Whether to change the hair or outfit, for example to the little qipao.
+1. Whether to change the hair or outfit, for example to the little qipao.
+2. Whether to add or remove any actions.
 
 ## 5. Not done yet
 
-- Version 2 exists only as pictures. A game-ready model that can walk and act comes after a style is chosen.
+- She is not in the fire-magic demo map yet, and has no combat moves.
 - The later forms, such as the Flame Queen and Flame Goddess, have not been drawn.
