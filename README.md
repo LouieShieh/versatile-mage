@@ -4,17 +4,17 @@
 
 由网络小说《全职法师》（作者：乱）改编的开放世界游戏。现在处在早期阶段：先一个技能一个技能地做成可以亲手玩的小演示，再往上搭游戏。
 
-![火滋·爆裂 演示画面 | Screenshot of the Fire Burst: Blast demo](demos/fire-burst/media/preview.jpg)
+![火滋·爆裂 演示画面 | Screenshot of the Fire Burst: Blast demo](demos/fire-magic/media/preview.jpg)
 
 ## 现在有什么
 
 | 内容 | 位置 | 状态 |
 |---|---|---|
-| 火滋·爆裂（火系初阶第三级）可操作演示 | [`demos/fire-burst/`](demos/fire-burst/) | 第一版已完成 |
+| 火滋·爆裂（火系初阶第三级）可操作演示 | [`demos/fire-magic/`](demos/fire-magic/) | 第一版已完成 |
 | 火滋技能资料 | [中文](docs/skills/fire-burst.zh-CN.md) · [English](docs/skills/fire-burst.en.md) | 已完成，有 6 处设定待定 |
 | 魔法图鉴：全书出现过的魔法、阶位、效果、克制关系和章号 | [中文](docs/magic/magic-codex.zh-CN.md) · [English](docs/magic/magic-codex.en.md) | 第一遍已列全，等逐个技能细化 |
 
-**马上试玩：**下载 [`火滋爆裂演示.html`](demos/fire-burst/dist/火滋爆裂演示.html)，双击打开。画面有强闪光，可以在参数里调低。
+**马上试玩：**下载 [`火系技能演示.html`](demos/fire-magic/dist/火系技能演示.html)，双击打开。画面有强闪光，可以在参数里调低。
 
 ## 目录
 
@@ -42,11 +42,11 @@ An open-world game adapted from the Chinese web novel *Quanzhi Fashi* (《全职
 
 | Content | Location | Status |
 |---|---|---|
-| Playable demo of Fire Burst: Blast (third level of the basic Fire spell) | [`demos/fire-burst/`](demos/fire-burst/) | First version done |
+| Playable demo of Fire Burst: Blast (third level of the basic Fire spell) | [`demos/fire-magic/`](demos/fire-magic/) | First version done |
 | Fire Burst skill reference | [中文](docs/skills/fire-burst.zh-CN.md) · [English](docs/skills/fire-burst.en.md) | Done, with 6 design choices still open |
 | Magic codex: every spell in the novel with its tier, effect, counters and chapters | [中文](docs/magic/magic-codex.zh-CN.md) · [English](docs/magic/magic-codex.en.md) | First full pass done; spells to be detailed one at a time |
 
-**Try it now:** download [`火滋爆裂演示.html`](demos/fire-burst/dist/火滋爆裂演示.html) and double-click it. The demo contains bright flashes; you can turn them down in the settings panel.
+**Try it now:** download [`火系技能演示.html`](demos/fire-magic/dist/火系技能演示.html) and double-click it. The demo contains bright flashes; you can turn them down in the settings panel.
 
 ### Layout
 

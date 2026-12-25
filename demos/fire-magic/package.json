@@ -1,0 +1,15 @@
+{
+  "name": "fire-magic-demo",
+  "version": "2.0.0",
+  "private": true,
+  "description": "火系技能可操作演示：火滋·爆裂、天焰葬礼 | Playable demo of Fire magic: Fire Burst (Blast) and Skyfire Burial",
+  "license": "UNLICENSED",
+  "type": "module",
+  "scripts": {
+    "build": "node build.mjs"
+  },
+  "dependencies": {
+    "esbuild": "^0.28.2",
+    "three": "^0.188.0"
+  }
+}

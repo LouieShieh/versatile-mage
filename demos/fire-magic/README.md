@@ -8,7 +8,7 @@
 
 ## 怎么玩
 
-双击 `dist/火滋爆裂演示.html`，不用安装任何东西。需要支持 WebGL2 的新版 Chrome 或 Safari。想先看效果，可以看 [15 秒视频](media/fire-burst-demo.mp4)。界面文字是中英双语。
+双击 `dist/火系技能演示.html`，不用安装任何东西。需要支持 WebGL2 的新版 Chrome 或 Safari。想先看效果，可以看 [15 秒视频](media/fire-burst-demo.mp4)。界面文字是中英双语。
 
 **画面有强闪光**，可以按 Tab 打开参数面板调低。
 
@@ -35,7 +35,7 @@ npm install
 npm run build
 ```
 
-结果写进 `dist/火滋爆裂演示.html`，和源码一起提交。
+结果写进 `dist/火系技能演示.html`，和源码一起提交。
 
 ## 每个文件管什么
 
@@ -79,7 +79,7 @@ Control a simple character on flat ground and cast Blast, the third level of Fir
 
 ### How to play
 
-Double-click `dist/火滋爆裂演示.html`; nothing needs to be installed. It requires a recent Chrome or Safari with WebGL2. To see the effect first, watch the [15-second video](media/fire-burst-demo.mp4). The in-game interface shows both Chinese and English.
+Double-click `dist/火系技能演示.html`; nothing needs to be installed. It requires a recent Chrome or Safari with WebGL2. To see the effect first, watch the [15-second video](media/fire-burst-demo.mp4). The in-game interface shows both Chinese and English.
 
 **The demo contains bright flashes.** Press Tab to open the settings panel and turn them down.
 
@@ -106,7 +106,7 @@ npm install
 npm run build
 ```
 
-The result is written to `dist/火滋爆裂演示.html`. Commit it together with the source.
+The result is written to `dist/火系技能演示.html`. Commit it together with the source.
 
 ### What each file does
 
