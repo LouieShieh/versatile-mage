@@ -13,6 +13,10 @@ INFO = json.load(open(f'{VIEWER}/info.json', encoding='utf-8'))
 PAL = json.load(open(f'{HERE}/palettes.json', encoding='utf-8'))
 
 
+# 三视图的位置微调（像素），比例不变 | turnaround nudges in pixels; the scale stays the same for all six
+NUDGE = {('06_liexia', 'front'): (0, -26), ('06_liexia', 'side'): (-26, -26), ('06_liexia', 'back'): (4, -26)}
+
+
 def bloom(key, view):
     """火焰的柔光层，四分之一尺寸，叠加时用滤色 | glow layer at quarter size, blended with 'screen'."""
     dst = f'{TMP}/{key}_{view}.jpg'
@@ -46,7 +50,7 @@ def sheet(d):
     k = d['key']
     pal = ''.join(f'<div><i style="background:{h}"></i><p>{z}<span>{e}</span></p></div>' for z, e, h in PAL[k])
     turn = ''.join(
-        f'<figure>{shot(k, v)}<figcaption>{z}<span>{e}</span></figcaption></figure>'
+        f'<figure style="--x:{NUDGE.get((k, v), (0, 0))[0]}px;--y:{NUDGE.get((k, v), (0, 0))[1]}px">{shot(k, v)}<figcaption>{z}<span>{e}</span></figcaption></figure>'
         for v, z, e in (('front', '正面', 'Front'), ('side', '侧面', 'Side'), ('back', '背面', 'Back'))
     )
     look = ''.join(f'<li>{z}<small class="e">{e}</small></li>' for z, e in zip(d['look'], d['looken']))

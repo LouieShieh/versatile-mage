@@ -138,6 +138,8 @@ small.e {
   width: 324px;
   height: 405px;
   margin: 0 -22px;
+  left: var(--x);
+  top: var(--y);
 }
 .turn img {
   -webkit-mask: linear-gradient(90deg, transparent, #000 4%, #000 96%, transparent);
