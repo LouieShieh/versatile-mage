@@ -12,6 +12,13 @@ const POSES = {
   follow: { r: [.20, -.26, .42], l: [.20, -.42, -.14], rf: [.45, -.55, .75], lf: [.1, -.9, .2], rn: [.5, -.6, .1], ln: [-.9, 0, .1], rc: .20, lc: .55, twist: .66, lean: .30, side: .06, hp: -.10, cr: .15, st: .44 },
   reach: { r: [-.05, .06, .50], l: [.10, -.46, .04], rf: [.0, .35, .95], lf: [.05, -1, .15], rn: [.05, .85, -.4], ln: [-.9, 0, .2], rc: .05, lc: .5, twist: .30, lean: .04, side: 0, hp: .0, cr: .05, st: .26 },
   clench: { r: [-.04, .05, .44], l: [.10, -.46, .02], rf: [.0, .45, .9], lf: [.05, -1, .15], rn: [.05, .85, -.4], ln: [-.9, 0, .2], rc: 1, lc: .8, twist: .34, lean: .07, side: 0, hp: .02, cr: .08, st: .28 },
+  // 天焰葬礼：两手从腰间慢慢托起 -> 举过头顶推上天 -> 一手下压喊“落” | Skyfire Burial: both hands slowly rise from the waist -> thrust overhead -> one hand sweeps down with the shout "Fall!"
+  skyLow: { r: [-.16, -.30, .30], l: [.16, -.30, .30], rf: [.10, .05, .95], lf: [-.10, .05, .95], rn: [.02, 1, -.05], ln: [-.02, 1, -.05], rc: .28, lc: .28, twist: 0, lean: .03, side: 0, hp: .10, cr: .05, st: .16 },
+  skyHigh: { r: [-.27, .13, .30], l: [.27, .13, .30], rf: [-.55, .25, .75], lf: [.55, .25, .75], rn: [.10, 1, -.10], ln: [-.10, 1, -.10], rc: .20, lc: .20, twist: 0, lean: -.05, side: 0, hp: -.16, cr: .02, st: .20 },
+  skyWind: { r: [-.20, -.18, .26], l: [.20, -.18, .26], rf: [-.35, .1, .9], lf: [.35, .1, .9], rn: [.05, 1, 0], ln: [-.05, 1, 0], rc: .22, lc: .22, twist: 0, lean: .08, side: 0, hp: -.05, cr: .17, st: .24 },
+  skyPush: { r: [-.13, .50, .10], l: [.13, .50, .10], rf: [-.72, .30, -.35], lf: [.72, .30, -.35], rn: [.08, 1, .10], ln: [-.08, 1, .10], rc: .04, lc: .04, twist: 0, lean: -.13, side: 0, hp: -.50, cr: -.02, st: .26 },
+  skyFall: { r: [-.18, -.24, .44], l: [.26, -.34, .10], rf: [-.05, -.35, .95], lf: [.4, -.8, .4], rn: [.0, -1, -.2], ln: [-.8, -.3, .2], rc: .06, lc: .45, twist: .12, lean: .10, side: 0, hp: -.10, cr: .07, st: .34 },
+  skyRaise: { r: [-.10, .48, .16], l: [.24, -.32, .16], rf: [-.1, .95, .15], lf: [.4, -.7, .5], rn: [.0, .1, 1], ln: [-.8, -.2, .3], rc: .06, lc: .35, twist: -.10, lean: -.06, side: 0, hp: -.30, cr: .02, st: .26 },
   guard: { r: [.12, .10, .30], l: [-.12, .06, .30], rf: [.6, .75, .1], lf: [-.6, .75, .1], rn: [0, 0, -1], ln: [0, 0, -1], rc: .8, lc: .8, twist: 0, lean: -.30, side: 0, hp: .30, cr: .12, st: .10 },
 };
 const KEYS = Object.keys(POSES.idle);
@@ -71,7 +78,7 @@ export class Mage {
       const f1 = add(cap(.045, .13), shoe, foot); f1.rotation.x = Math.PI / 2; f1.position.set(0, -.030, .055); f1.scale.set(.95, 1, .82); const f2 = add(new THREE.BoxGeometry(.088, .020, .25), sole, foot); f2.position.set(0, -.066, .055); const an = add(new THREE.CylinderGeometry(.046, .046, .07, 12), shoe, foot); an.position.y = .005;
     }
     this.hand = { r: this.mkHand(g, skin, -1, add), l: this.mkHand(g, skin, 1, add) };
-    this.palm = V(); this.palmN = V(0, 1, 0); this.palmV = V(); this._pp = V(); this.headW = V();
+    this.palm = V(); this.palmN = V(0, 1, 0); this.palmV = V(); this._pp = V(); this.palmL = V(); this.palmLV = V(); this._pl = V(); this.lift = 0; this.headW = V();
   }
   mkHand(par, skin, side, add) { // +Z 指尖方向，+Y 掌心朝向 | +Z = fingertip direction, +Y = palm direction
     const h = new THREE.Group(); par.add(h); const p = add(new THREE.BoxGeometry(.074, .026, .082, 2, 1, 2), skin, h); p.position.z = .046; const heel = add(new THREE.SphereGeometry(.030, 10, 8), skin, h); heel.scale.set(1.15, .55, 1); heel.position.z = .010;
@@ -92,6 +99,8 @@ export class Mage {
     let tg = POSES.idle, k = 9;
     if (A === 'cast') { tg = POSES.cast; k = 8; } else if (A === 'hold') { tg = POSES.hold; k = 9; }
     else if (A === 'throw') { if (this.at < .15) { tg = POSES.wind; k = 20; } else if (this.at < .25) { tg = POSES.release; k = 42; } else { tg = POSES.follow; k = this.at < .5 ? 15 : 4; } }
+    else if (A === 'sky') { tg = this._sky ??= clone(POSES.skyLow); const e = sm(this.lift); for (const n of KEYS) { const a = POSES.skyLow[n], b = POSES.skyHigh[n]; if (Array.isArray(a)) for (let i = 0; i < 3; i++) tg[n][i] = a[i] + (b[i] - a[i]) * e; else tg[n] = a + (b - a) * e; } k = 8; }
+    else if (A === 'push') { if (this.at < .14) { tg = POSES.skyWind; k = 18; } else { tg = POSES.skyPush; k = this.at < .5 ? 26 : 8; } } else if (A === 'feed') { tg = POSES.skyPush; k = 8; } else if (A === 'fall') { if (this.at < .18) { tg = POSES.skyRaise; k = 16; } else { tg = POSES.skyFall; k = 20; } if (this.at > 1.5) this.set('idle'); }
     else if (A === 'reach') { tg = POSES.reach; k = 14; } else if (A === 'clench') { tg = POSES.clench; k = 34; }
     if (this.stagger > 0) { tg = POSES.guard; k = 22; this.stagger -= dt; }
     if (dt > 0) mix(P, tg, 1 - Math.exp(-k * dt));
@@ -114,7 +123,7 @@ export class Mage {
       const sg = s === 'r' ? -1 : 1; const sh = cp.clone().add(V(sg * .186, .428, 0).applyQuaternion(cq)); const o = V(...P[s]);
       const sw = Math.sin(ph) * -sg * run * (1 - this.busy); if (sw || run) { const u = 1 - this.busy; o.z += sw * .30 + run * u * .03; o.y += run * u * .17 + Math.abs(sw) * .05; }
       if (this.air > .01 && !busy) { o.y += this.air * .18; o.x += sg * this.air * .16; }
-      if (A === 'cast' || A === 'hold') o.y += Math.sin(t * 2.4 + sg) * .006;
+      if (A === 'cast' || A === 'hold' || A === 'sky') o.y += Math.sin(t * 2.4 + sg) * .006;
       const tgt = sh.clone().add(o.applyQuaternion(cq)); const pole = V(sg * .55, -.75, -.55).applyQuaternion(cq); const [el, wr] = this.ik(sh, tgt, this.UA, this.FA, pole);
       this.bone(this.limb[s + 'ua'], el, sh); this.bone(this.limb[s + 'fa'], wr, el); const c = this.limb[s + 'cuff']; c.position.copy(wr).lerp(el, .06); c.quaternion.copy(this.limb[s + 'fa'].quaternion);
       const f = V(...P[s + 'f']).applyQuaternion(cq), n = V(...P[s + 'n']).applyQuaternion(cq); this.setHand(this.hand[s], wr, f, n, P[s + 'c']);
@@ -135,6 +144,7 @@ export class Mage {
     this.eyeMat.emissiveIntensity = this.eye * 5;
     this.root.updateMatrixWorld(true); const h = this.hand.r.h; this._pp.copy(this.palm); this.palmN.set(0, 1, 0).applyQuaternion(h.getWorldQuaternion(Q())); this.palm.set(0, .030, .070).applyMatrix4(h.matrixWorld);
     if (dt > 0) { const v = this.palm.clone().sub(this._pp).divideScalar(dt); if (v.length() < 60) this.palmV.lerp(v, 1 - Math.exp(-25 * dt)); }
+    this._pl.copy(this.palmL); this.palmL.set(0, .030, .070).applyMatrix4(this.hand.l.h.matrixWorld); if (dt > 0) { const v = this.palmL.clone().sub(this._pl).divideScalar(dt); if (v.length() < 60) this.palmLV.lerp(v, 1 - Math.exp(-25 * dt)); }
     this.headW.set(0, 0, 0).applyMatrix4(this.head.matrixWorld);
   }
 }
