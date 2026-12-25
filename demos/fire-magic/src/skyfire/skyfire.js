@@ -101,7 +101,7 @@ export class SkyFire {
     else if (this.state === 'feed') { hand = 1; m.eye = 1; if (!this.raining()) { this.state = 'idle'; m.set('idle'); } else { this.cloud.feed = Math.min(1, this.cloud.feed + dt * 1.6); this.cloud.left = Math.max(this.cloud.left, 2.4); } }
     if (this.state === 'idle' && !this.cloud.on) m.eye = Math.max(0, m.eye - dt * .8);
     this.handK = lerp(this.handK ?? 0, hand, 1 - Math.exp(-dt * (hand > (this.handK ?? 0) ? 7 : 22)));
-    this.stars.update(this.state === 'cast' ? cl(this.u) : 0, this.g, t, dt, m.pos, m.yaw, m.palm, m.palmL);
+    this.stars.update(this.state === 'cast' ? cl(this.u) : 0, this.g, t, dt, m.pos, m.yaw, m.palm, m.palmL, this.form === 'sword' ? 1.45 : 1);
 
     // 火团像烟花一样窜上天（734 章）| The fire shoots up like a firework (ch. 734)
     const o = this.orb; if (o.on) { o.t += dt; const T = 1.25, k = cl(o.t / T), e = 1 - Math.pow(1 - k, 1.9); const p0 = o.p.clone(); o.p.lerpVectors(o.o, o.to, e); o.v = o.p.distanceTo(p0) / Math.max(dt, 1e-4); const n = dt * 420; for (let i = 0; i < n; i++) { const q = Math.random(); s.add(lerp(p0.x, o.p.x, q) + rnd(-.3, .3), lerp(p0.y, o.p.y, q), lerp(p0.z, o.p.z, q) + rnd(-.3, .3), rnd(-2, 2), rnd(-4, 3), rnd(-2, 2), rnd(.5, 2), rnd(.006, .016), rnd(.75, 1.2), 1, 1.2, 2.5); }

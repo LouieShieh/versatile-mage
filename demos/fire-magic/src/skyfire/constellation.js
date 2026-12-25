@@ -57,10 +57,11 @@ export class Constellation {
     this.lines.frustumCulled = this.stars.frustumCulled = false; this.group.add(this.lines, this.stars); this.spin = 0; this.hide();
   }
   hide() { this.group.visible = false; }
-  setFire(p) { this.u.uTint.value.set(...p.edge); this.u.uHot.value.set(...p.core); }
+  setFire(p) { this.tint = new THREE.Vector3(...p.edge); this.hot = new THREE.Vector3(...p.core); this.u.uTint.value.copy(this.tint); this.u.uHot.value.copy(this.hot); }
+  // big：星座放大倍数。第四级的星座“比以往的庞大许多”，也更亮（1605、1733 章）| big: size factor; the level 4 constellation is far larger and brighter (ch. 1605, 1733)
   // p：0..1 画星座的进度；g：0..1 化成火流进双手的进度；l、r：左右掌心 | p: 0..1 drawing progress; g: 0..1 progress of turning into fire and flowing into the hands; l, r: left and right palms
-  update(p, g, t, dt, body, yaw, l, r) {
-    if (p <= 0 || g >= 1) { this.hide(); return; } this.group.visible = true; this.spin += dt * (.16 + g * 1.4); this.group.position.copy(body); this.group.rotation.y = yaw + this.spin; this.group.updateMatrixWorld(true);
+  update(p, g, t, dt, body, yaw, l, r, big = 1) {
+    if (p <= 0 || g >= 1) { this.hide(); return; } this.group.visible = true; this.spin += dt * (.16 + g * 1.4); this.group.position.copy(body); this.group.scale.setScalar(big); this.u.uTint.value.copy(this.tint).multiplyScalar(.55 + .45 * big); this.u.uHot.value.copy(this.hot).multiplyScalar(.55 + .45 * big); this.group.rotation.y = yaw + this.spin; this.group.updateMatrixWorld(true);
     const u = this.u; u.uT.value = t; u.uP.value = p; u.uG.value = g; u.uFlash.value = p > LINK_END ? Math.exp(-(p - LINK_END) * 26) : 0; u.uL.value.copy(l); this.group.worldToLocal(u.uL.value); u.uR.value.copy(r); this.group.worldToLocal(u.uR.value); if (u.uL.value.x < u.uR.value.x) { const s = u.uL.value.clone(); u.uL.value.copy(u.uR.value); u.uR.value.copy(s); }
   }
 }
