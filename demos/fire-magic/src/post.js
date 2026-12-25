@@ -43,7 +43,7 @@ void main(){ vec3 r=vec3(0.);
  r+=texture(t,vUv+px*vec2(-1,-1)).rgb+texture(t,vUv+px*vec2(1,-1)).rgb+texture(t,vUv+px*vec2(-1,1)).rgb+texture(t,vUv+px*vec2(1,1)).rgb;
  r+=2.*(texture(t,vUv+px*vec2(-1,0)).rgb+texture(t,vUv+px*vec2(1,0)).rgb+texture(t,vUv+px*vec2(0,1)).rgb+texture(t,vUv+px*vec2(0,-1)).rgb)+4.*texture(t,vUv).rgb;
  o=vec4(r/16.*w,1.); }`;
-const FINAL = `uniform sampler2D t,tB; uniform vec2 px; uniform float uFlash,uCA,uTime,uBloom,uAspect,uFade;
+const FINAL = `uniform sampler2D t,tB; uniform vec2 px; uniform float uFlash,uCA,uTime,uBloom,uAspect,uFade,uExp; uniform vec3 uTint;
 vec3 aces(vec3 x){ return clamp((x*(2.51*x+.03))/(x*(2.43*x+.59)+.14),0.,1.); }
 float L(vec3 c){ return dot(aces(c),vec3(.3,.59,.11)); }
 vec3 fx(vec2 uv){ // FXAA（精简版） | FXAA (compact version)
@@ -58,8 +58,8 @@ void main(){
   vec2 q=vUv-.5; vec3 c=fx(vUv);
   if(uCA>.0005){ c.r=texture(t,vUv+q*uCA).r; c.b=texture(t,vUv-q*uCA).b; }
   c+=texture(tB,vUv).rgb*uBloom;
-  c*=1.+uFlash*1.2; c+=vec3(.55,.085,.030)*uFlash;
-  c*=1.08; vec3 x=aces(c);
+  c*=1.+uFlash*1.2; c+=uTint*.55*uFlash;
+  c*=1.08*uExp; vec3 x=aces(c);
   float l=dot(x,vec3(.3,.59,.11)); x=mix(vec3(l),x,1.06);
   x*=1.-dot(q*vec2(uAspect*.62,1.),q*vec2(uAspect*.62,1.))*.72;
   x=mix(x*12.92,1.055*pow(max(x,vec3(1e-5)),vec3(1./2.4))-.055,step(.0031308,x));
@@ -83,7 +83,7 @@ export class Pipeline {
     this.mComp = mk(COMPOSITE, { tScene: { value: this.rtScene.texture }, tVol: { value: this.rtVol.texture }, tDepth: { value: this.rtScene.depthTexture }, uVolRes: { value: v2() }, uNF: { value: v2() }, uAspect: { value: 1 }, uTime: { value: 0 }, uShock: { value: this.shock }, uHaze: { value: this.haze } });
     this.mDown = mk(DOWN, { t: { value: null }, px: { value: v2() }, uFirst: { value: 0 } });
     this.mUp = mk(UP, { t: { value: null }, px: { value: v2() }, w: { value: 1 } }, { transparent: true, blending: THREE.CustomBlending, blendSrc: THREE.OneFactor, blendDst: THREE.OneFactor });
-    this.mFinal = mk(FINAL, { t: { value: this.rtComp.texture }, tB: { value: this.mips[0].texture }, px: { value: v2() }, uFlash: { value: 0 }, uCA: { value: 0 }, uTime: { value: 0 }, uBloom: { value: 0.075 }, uAspect: { value: 1 }, uFade: { value: 1 } });
+    this.mFinal = mk(FINAL, { t: { value: this.rtComp.texture }, tB: { value: this.mips[0].texture }, px: { value: v2() }, uFlash: { value: 0 }, uCA: { value: 0 }, uTime: { value: 0 }, uBloom: { value: 0.075 }, uAspect: { value: 1 }, uFade: { value: 1 }, uExp: { value: 1 }, uTint: { value: new THREE.Vector3(1, .155, .055) } });
     this.black = new THREE.Color(0, 0, 0); this.volScale = 0.5; this.qual = 1;
   }
   resize(w, h) {
@@ -95,19 +95,21 @@ export class Pipeline {
     this.mComp.uniforms.uAspect.value = this.mFinal.uniforms.uAspect.value = w / h;
   }
   pass(mat, target) { this.quad.material = mat; this.r.setRenderTarget(target); this.r.render(this.quadScene, this.cam); }
-  render(scene, vols, sparks, cam, time, fx) {
+  render(scene, vols, sparks, fire, cam, time, fx) {
     const r = this.r; r.autoClear = true; r.setClearColor(this.black, 0);
     r.setRenderTarget(this.rtScene); r.render(scene, cam);
     vols.prepare(cam, this.rtScene.depthTexture, this.vw, this.vh, time, this.qual);
     r.setRenderTarget(this.rtVol); r.render(vols.scene, cam);
+    r.autoClear = false; if (fire.mass.n) { fire.mass.prepare(this.rtScene.depthTexture, this.vw, this.vh); r.render(fire.mass.scene, cam); }
     const c = this.mComp.uniforms; c.uNF.value.set(cam.near, cam.far); c.uTime.value = time;
     this.pass(this.mComp, this.rtComp);
+    if (fire.near.n) { fire.near.prepare(this.rtScene.depthTexture, this.w, this.h); r.setRenderTarget(this.rtComp); r.render(fire.near.scene, cam); } // 近处的火用全分辨率 | Fire near the camera at full resolution
     r.autoClear = false; sparks.prepare(cam, this.rtScene.depthTexture, this.w, this.h); r.setRenderTarget(this.rtComp); r.render(sparks.scene, cam);
     const d = this.mDown.uniforms; let src = this.rtComp;
     for (let i = 0; i < this.mips.length; i++) { d.t.value = src.texture; d.px.value.set(1 / src.width, 1 / src.height); d.uFirst.value = i === 0 ? 1 : 0; this.pass(this.mDown, this.mips[i]); src = this.mips[i]; }
     const u = this.mUp.uniforms, W = [1, 1, 0.95, 0.85, 0.75];
     for (let i = this.mips.length - 1; i > 0; i--) { u.t.value = this.mips[i].texture; u.px.value.set(1 / this.mips[i].width, 1 / this.mips[i].height); u.w.value = W[i - 1]; this.pass(this.mUp, this.mips[i - 1]); }
-    const f = this.mFinal.uniforms; f.uTime.value = time; f.uFlash.value = fx.flash; f.uCA.value = fx.ca; f.uFade.value = fx.fade ?? 1;
+    const f = this.mFinal.uniforms; f.uTime.value = time; f.uFlash.value = fx.flash; f.uCA.value = fx.ca; f.uFade.value = fx.fade ?? 1; f.uExp.value = fx.exp ?? 1; if (fx.tint) f.uTint.value.set(...fx.tint);
     this.pass(this.mFinal, null); r.autoClear = true;
   }
 }
