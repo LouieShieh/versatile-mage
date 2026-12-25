@@ -1,14 +1,14 @@
-# Xiao Yanji: reference and six designs
+# Xiao Yanji: reference and designs
 
 **English** · [中文](xiaoyanji.zh-CN.md)
 
-The design sheets, 3D models and comparison page are in [`characters/xiaoyanji/`](../../characters/xiaoyanji/). This document records what the novel says and where the designs are free invention. "Xiao Yanji" (小炎姬, "Little Flame Princess") is a working translation.
+The pictures, models and code of both versions are in [`characters/xiaoyanji/`](../../characters/xiaoyanji/). This document records what the novel says and where the designs are free invention. "Xiao Yanji" (小炎姬, "Little Flame Princess") is a working translation.
 
 ## 1. What the novel says
 
 Chapter numbers follow the numbers in the novel's own headings. Descriptions are paraphrased.
 
-### 1.1 The porcelain-doll form (used for all six designs)
+### 1.1 The porcelain-doll form (used for version 1)
 
 | Chapter | Description |
 |---|---|
@@ -35,9 +35,23 @@ Chapter numbers follow the numbers in the novel's own headings. Descriptions are
 
 ### 1.3 What the novel leaves open
 
-The novel does not describe the hair, clothes or detailed features of the doll form. The designs are free invention there, and each one is built around one or two images that the novel does give.
+The novel says little about the hair, clothes or detailed features of the doll and girl forms, so the designs are free invention there.
 
-## 2. The six designs
+## 2. Version 2: the girl next door (2026-12-25)
+
+Louie turned down the six dolls of version 1 and asked for six art styles based on the well-behaved girl next door of Japanese anime. Version 2 shows Xiao Yanji in her girl form, and all six styles share one design:
+
+| Part | Design | Source |
+|---|---|---|
+| Two flame blossoms | Crimson five-petalled datura | Chapter 983 |
+| Eyes | Large and round, nearly black at the top with firelight below | Round, black-gem eyes: chapter 983. The firelight is invented |
+| Build | A slim young girl with long legs | Chapters 983, 1018, 1083 |
+| Long hair | Red fading to gold, like flame, reaching the hem of the skirt | Fire for hair: chapter 1034, where it reaches her heels; shortened here |
+| Outfit | White blouse, red pinafore dress with a flame-shaped hem | Invented. Chapter 983 says she seems to wear fire-red clothes |
+
+The little qipao (chapter 1083) and the red stockings (chapter 983) are not used in this version.
+
+## 3. Version 1: six dolls (not chosen)
 
 | No. | Name | In one line | Face | Hair | Clothes and props | Chapters |
 |---|---|---|---|---|---|---|
@@ -50,12 +64,12 @@ The novel does not describe the hair, clothes or detailed features of the doll f
 
 All six share the same body proportions (about two heads tall), and the turnarounds use one scale, so they can be compared directly.
 
-## 3. Waiting for Louie
+## 4. Waiting for Louie
 
-1. Which design to use. Mixing is fine, for example the face of no. 2 with the hair of no. 3.
-2. After that, the girl, Flame Queen and Flame Goddess forms will grow out of the chosen look.
+1. Which of the six styles in version 2 to use.
+2. Whether to change the hair or outfit, for example to the little qipao.
 
-## 4. Not done yet
+## 5. Not done yet
 
-- The models have no skeleton, so they cannot walk or act. For now they only blink, and the hair, hems and flames sway.
-- The meshes have not been rebuilt for a game engine. That comes after one design is chosen.
+- Version 2 exists only as pictures. A game-ready model that can walk and act comes after a style is chosen.
+- The later forms, such as the Flame Queen and Flame Goddess, have not been drawn.
