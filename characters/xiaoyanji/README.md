@@ -2,11 +2,17 @@
 
 **中文** | [English](#english)
 
-![六种画风总览 | Overview of the six styles](anime/images/00_六种画风总览.jpg)
+![动作总览 | Overview of the actions](game/media/动作总览.jpg)
+
+## 现在用的：能动的游戏模型
+
+Louie 选了第 5 种画风，三渲二游戏。按那张图做的三维模型在 [`game/`](game/)：有骨骼、表情和 13 个动作，下载 [`小炎姬动作演示.html`](game/web/dist/小炎姬动作演示.html) 双击就能操控。
 
 ## 第二版：同一个人，六种画风
 
-小炎姬画成日本动漫里乖巧的邻家小女孩。六张图是同一个造型，换的是画法，等 Louie 挑一种。**还没有选定。**
+![六种画风总览 | Overview of the six styles](anime/images/00_六种画风总览.jpg)
+
+小炎姬画成日本动漫里乖巧的邻家小女孩。六张图是同一个造型，换的是画法。**Louie 选了第 5 种。**
 
 | 编号 | 画风 | 特点 |
 |---|---|---|
@@ -17,7 +23,7 @@
 | 5 | [三渲二游戏](anime/images/05_三渲二游戏.jpg) | 有立体光影，边缘会发亮 |
 | 6 | [Q 版](anime/images/06_Q版.jpg) | 大头小身，粗边贴纸 |
 
-全身的样子见 [全身对比](anime/images/07_全身对比.jpg)。这一版只有图片，还不是能放进游戏的模型。
+全身的样子见 [全身对比](anime/images/07_全身对比.jpg)。这一版只有图片，能动的模型在 [`game/`](game/)。
 
 ### 重新生成
 
@@ -77,9 +83,13 @@ cd .. && npm run build
 
 ## English
 
+### In use now: the animated game model
+
+Louie chose style 5, the cel-shaded game look. The 3D model built from that picture is in [`game/`](game/). It has a skeleton, expressions and 13 clips; download [`小炎姬动作演示.html`](game/web/dist/小炎姬动作演示.html) and double-click it to control her.
+
 ### Version 2: one girl, six art styles
 
-Xiao Yanji is drawn as the sweet, well-behaved girl next door of Japanese anime. All six pictures use the same design; what changes is the way it is drawn. Louie will pick one. **Nothing has been chosen yet.**
+Xiao Yanji is drawn as the sweet, well-behaved girl next door of Japanese anime. All six pictures use the same design; what changes is the way it is drawn. **Louie chose number 5.**
 
 | No. | Style | What sets it apart |
 |---|---|---|
@@ -90,7 +100,7 @@ Xiao Yanji is drawn as the sweet, well-behaved girl next door of Japanese anime.
 | 5 | [Cel-shaded 3D game](anime/images/05_三渲二游戏.jpg) | Three-dimensional light with glowing edges |
 | 6 | [Chibi](anime/images/06_Q版.jpg) | Big head, small body, thick sticker outline |
 
-See the [full-body comparison](anime/images/07_全身对比.jpg) for the whole figure. These are pictures only, not game-ready models.
+See the [full-body comparison](anime/images/07_全身对比.jpg) for the whole figure. These are pictures only; the animated model is in [`game/`](game/).
 
 To rebuild them, run the commands in the Chinese section above: `scene.py` builds the figure, `backdrop.py` draws the backgrounds, `styles.py` renders each style (about 30 seconds each; use `s1:full` for the full body), and `sheet.py` lays out the overview from `images/`. PNG files are written to `anime/out/`. Hair and clothes are in `scene.py`, the face in `face.py`, and the six drawing styles in `styles.py`.
 
