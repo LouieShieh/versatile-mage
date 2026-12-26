@@ -63,8 +63,9 @@ Louie chose style 5, the cel-shaded game look. The game model built from that pi
 | Sulking with her back turned | 1436 |
 | Holding out her arms for a hug | 2155, see also 941 |
 | Twirling with joy | 2447 |
+| Dancing to cheer on the Swift Star Wolf (疾星狼) | 1083 |
 
-Walking, running and jumping are basic game moves; waving and dancing are free invention.
+Walking, running and jumping are basic game moves; waving is free invention.
 
 ## 3. Version 1: six dolls (not chosen)
 
@@ -86,5 +87,5 @@ All six share the same body proportions (about two heads tall), and the turnarou
 
 ## 5. Not done yet
 
-- She is not in the fire-magic demo map yet, and has no combat moves.
+- She is now in the [fire-magic demo](../../demos/fire-magic/) map, at Mo Fan's side, but has no combat moves yet.
 - The later forms, such as the Flame Queen and Flame Goddess, have not been drawn.

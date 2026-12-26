@@ -1,5 +1,5 @@
 // 界面：动作按钮、表情、模型查看方式、手机摇杆 | Interface: emote buttons, expressions, model views and a touch stick.
-import { EMOTES } from './play.js';
+import { EMOTES } from './motion.js';
 
 const MOODS = [['', '自动', 'Auto'], ['smile', '微笑', 'Smile'], ['happy', '笑眯眼', 'Happy'], ['joy', '开心', 'Joy'], ['surprise', '惊讶', 'Surprised'], ['shy', '害羞', 'Shy'], ['angry', '生气', 'Angry'], ['puff', '鼓腮', 'Puffed'], ['sleepy', '犯困', 'Sleepy']];
 const VIEWS = [['color', '成品', 'Final'], ['clay', '白模', 'Clay'], ['wire', '线框', 'Wireframe'], ['bone', '骨骼', 'Skeleton']];

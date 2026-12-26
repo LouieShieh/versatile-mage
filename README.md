@@ -10,7 +10,7 @@
 
 | 内容 | 位置 | 状态 |
 |---|---|---|
-| 火系技能可操作演示：火滋·爆裂（初阶第三级）、天焰葬礼（高阶，四级形态） | [`demos/fire-magic/`](demos/fire-magic/) | 第二版已完成 |
+| 火系技能可操作演示：火滋·爆裂（初阶第三级）、天焰葬礼（高阶，四级形态），小炎姬跟在身边 | [`demos/fire-magic/`](demos/fire-magic/) | 第二版已完成，小炎姬已放进地图 |
 | 小炎姬：能动的三渲二游戏模型和可操控网页，以及早期的六种画风 | [`characters/xiaoyanji/`](characters/xiaoyanji/) · [资料](docs/characters/xiaoyanji.zh-CN.md) | 选定三渲二画风，能动的模型第一版已完成 |
 | 火滋技能资料 | [中文](docs/skills/fire-burst.zh-CN.md) · [English](docs/skills/fire-burst.en.md) | 已完成，有 6 处设定待定 |
 | 天焰葬礼技能资料 | [中文](docs/skills/skyfire-burial.zh-CN.md) · [English](docs/skills/skyfire-burial.en.md) | 已完成，有 5 处设定待定 |
@@ -45,7 +45,7 @@ An open-world game adapted from the Chinese web novel *Quanzhi Fashi* (《全职
 
 | Content | Location | Status |
 |---|---|---|
-| Playable Fire magic demo: Fire Burst: Blast (basic, level 3) and Skyfire Burial (advanced, all four levels) | [`demos/fire-magic/`](demos/fire-magic/) | Second version done |
+| Playable Fire magic demo: Fire Burst: Blast (basic, level 3) and Skyfire Burial (advanced, all four levels), with Xiao Yanji at the caster's side | [`demos/fire-magic/`](demos/fire-magic/) | Second version done; Xiao Yanji added to the map |
 | Xiao Yanji: animated cel-shaded game model with a playable page, plus the earlier six art styles | [`characters/xiaoyanji/`](characters/xiaoyanji/) · [reference](docs/characters/xiaoyanji.en.md) | Cel-shaded style chosen; first animated model done |
 | Fire Burst skill reference | [中文](docs/skills/fire-burst.zh-CN.md) · [English](docs/skills/fire-burst.en.md) | Done, with 6 design choices still open |
 | Skyfire Burial skill reference | [中文](docs/skills/skyfire-burial.zh-CN.md) · [English](docs/skills/skyfire-burial.en.md) | Done, with 5 design choices still open |
