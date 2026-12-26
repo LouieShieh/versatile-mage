@@ -15,7 +15,7 @@ export const EMOTES = [
   { id: 'breath', zh: '鼓腮吐火', en: 'Fire breath', ch: 590, look: 0, side: .75, face: [[0, 'surprise'], [.22, 'puff'], [1.0, 'blow'], [2.5, 'smile']] },
   { id: 'spin', zh: '转圈圈', en: 'Twirl', ch: 2447, look: 0, face: [[0, 'joy'], [.4, 'happy'], [2.0, 'joy']], yaw: (t) => Math.PI * 4 * ease(.30, 1.85, t) },
   { id: 'sulk', zh: '赌气背影', en: 'Sulk', ch: 1436, look: 0, face: [[0, 'angry'], [3.5, 'smile']], yaw: (t) => 2.75 * (ease(.15, .85, t) - ease(3.45, 4.0, t)) },
-  { id: 'dance', zh: '跳舞', en: 'Dance', look: .35, loops: 2, face: [[0, 'joy'], [1.84, 'happy'], [3.68, 'joy'], [5.52, 'happy']] },
+  { id: 'dance', zh: '跳舞', en: 'Dance', ch: 1083, look: .35, loops: 2, face: [[0, 'joy'], [1.84, 'happy'], [3.68, 'joy'], [5.52, 'happy']] },
 ];
 
 export class Motion {
