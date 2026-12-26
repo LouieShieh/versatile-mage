@@ -7,6 +7,8 @@
 - **火滋·爆裂**：初阶第三级。[技能资料](../../docs/skills/fire-burst.zh-CN.md)
 - **天焰葬礼**：高阶，四级形态都有：焰雨、地狱火、千瓣焰花、炎姬剑羽。[技能资料](../../docs/skills/skyfire-burial.zh-CN.md)
 
+小炎姬会跟在他身边。
+
 ![天焰葬礼 演示画面 | Screenshot of Skyfire Burial](media/preview.jpg)
 
 ## 怎么玩
@@ -44,9 +46,40 @@
 | G | 在地上画出爆炸范围 |
 | M | 切换“碰到就炸”和“握拳才炸” |
 
+小炎姬跟在莫凡身边：
+
+| 按键 | 作用 |
+|---|---|
+| T | 让她做下一个小动作：挥手、要抱抱、拍胸脯、鼓腮吐火、转圈圈、赌气背影、跳舞 |
+| H | 把她收回契约空间，或者再叫出来 |
+
+想直接点某个动作，按 Tab 打开面板，里面有“小炎姬”一栏。
+
+## 小炎姬在这张地图里
+
+她的模型、动作和飘动来自 [`characters/xiaoyanji/game`](../../characters/xiaoyanji/game/)，这里只管她怎么跟着莫凡。
+
+![小炎姬在地图里 | Xiao Yanji in the map](media/companion.jpg)
+
+视频：[小炎姬跟在身边](media/companion-demo.mp4)
+
+| 什么时候 | 她做什么 | 依据 |
+|---|---|---|
+| 莫凡走或跑 | 浮起来跟在他左边，停下以后落地 | 第 984 章，她悬浮在莫凡身旁 |
+| 莫凡放技能 | 浮在旁边，看着火 | 自由发挥 |
+| 技能炸响 | 先一惊，再高兴地跳一下或转一圈 | 第 1083、1332、1705 章，她在旁边加油、叫好 |
+| 闲下来 | 看看他，看看镜头，自己做小动作 | 动作的出处见模型说明 |
+| 按 H | 收回去，再叫出来时有一团火 | 第 1287 章，回到契约空间 |
+
+- 她不参加战斗，火和爆炸不会伤到她，只会吹动头发和裙子。
+- 月光、火云和旁边的火都会照亮她，她自己也照亮脚边的地面。
+- 她只多画她自己这一份。用 H 收回以后，原来五个技能的画面和加她之前逐像素一致。
+- 她加载失败时，技能照常能玩。
+- 真实显卡上的帧率还没有测过。
+
 ## 改了源码后重新生成
 
-需要 Node.js。在这个文件夹里运行：
+需要 Node.js，还需要仓库里的 `characters/xiaoyanji/game`（小炎姬的模型和代码）。在这个文件夹里运行：
 
 ```
 npm install
@@ -75,6 +108,7 @@ npm run build
 | `src/noise.js` | 火焰和地面用的 3D 噪声 |
 | `src/world.js` | 平地、焦痕、大坑、天空、月光 |
 | `src/mage.js` | 人物和动作 |
+| `src/companion.js` | 小炎姬：站位、跟随、对技能的反应、受光、合进画面 |
 | `src/audio.js` | 声音，全部用代码合成 |
 | `src/post.js` | 光晕、热浪扭曲、调色 |
 | `src/main.js` | 操作、镜头、界面、自动演示 |
@@ -95,7 +129,7 @@ npm run build
 | `h.inCore` | 是否在中心圈 |
 | `h.inOuter` | 是否在外圈 |
 
-火海没有爆心，要看某个位置是不是在烧，读 `src/skyfire/firefield.js` 里的格子。现在 `bodies` 里只有人物自己。
+火海没有爆心，要看某个位置是不是在烧，读 `src/skyfire/firefield.js` 里的格子。现在 `bodies` 里有人物自己和小炎姬。
 
 ---
 
@@ -105,6 +139,8 @@ Control a simple character on flat ground and cast two Fire spells:
 
 - **Fire Burst: Blast** (火滋·爆裂), level 3 of the basic spell. [Skill reference](../../docs/skills/fire-burst.en.md)
 - **Skyfire Burial** (天焰葬礼), the advanced spell, in all four levels: Flame Rain, Hellfire, Thousand-Petal Bloom and Flame Belle Sword Feathers. [Skill reference](../../docs/skills/skyfire-burial.en.md)
+
+Xiao Yanji (小炎姬), his fire elemental, stays at his side.
 
 ### How to play
 
@@ -141,9 +177,38 @@ For Fire Burst: Blast:
 | G | Draw the blast range on the ground |
 | M | Switch between "explodes on contact" and "explodes when the fist is clenched" |
 
+Xiao Yanji stays at Mo Fan's side:
+
+| Key | Action |
+|---|---|
+| T | Ask her for the next emote: wave, hug me, leave it to me, fire breath, twirl, sulk, dance |
+| H | Recall her to the contract space, or summon her again |
+
+To pick one emote directly, press Tab and look for the "Xiao Yanji" section in the panel.
+
+### Xiao Yanji in this map
+
+Her model, clips and spring bones come from [`characters/xiaoyanji/game`](../../characters/xiaoyanji/game/). This demo only decides how she follows Mo Fan. The picture is in the Chinese section above.
+
+Video: [Xiao Yanji at his side](media/companion-demo.mp4)
+
+| When | What she does | Source |
+|---|---|---|
+| Mo Fan walks or runs | Floats along at his left, and lands after he stops | Chapter 984: she hovers beside him |
+| Mo Fan casts | Hovers beside him and watches the fire | Free invention |
+| A spell explodes | Starts, then jumps or twirls for joy | Chapters 1083, 1332 and 1705: she cheers from the side |
+| Nothing is going on | Looks at him or the camera and plays by herself | See the model's README for each emote |
+| You press H | Leaves, and comes back in a puff of flame | Chapter 1287: she returns to the contract space |
+
+- She does not fight. Fire and blasts cannot hurt her; they only move her hair and skirt.
+- The moon, the burning cloud and nearby fires light her, and she lights the ground at her feet.
+- She is drawn as an addition. After you recall her with H, the five skills look exactly as they did before she was added, pixel for pixel.
+- If she fails to load, the skills still work.
+- The frame rate has not been measured on a real graphics card.
+
 ### Rebuilding after a source change
 
-Node.js is required. In this folder, run:
+Node.js is required, and so is `characters/xiaoyanji/game` in this repository, which holds Xiao Yanji's model and code. In this folder, run:
 
 ```
 npm install
@@ -172,6 +237,7 @@ The result is written to `dist/火系技能演示.html`. Commit it together with
 | `src/noise.js` | 3D noise used by the fire and the ground |
 | `src/world.js` | Flat ground, scorch marks, crater, sky, moonlight |
 | `src/mage.js` | The character and its animation |
+| `src/companion.js` | Xiao Yanji: where she stands, how she follows, how she reacts to spells, her lighting, and merging her into the picture |
 | `src/audio.js` | Sound, entirely synthesized in code |
 | `src/post.js` | Bloom, heat distortion, color grading |
 | `src/main.js` | Controls, camera, interface, auto demo |
@@ -192,4 +258,4 @@ Every explosion calls `applyBlast(bodies, origin)`: the Fire Burst blast, the He
 | `h.inCore` | Whether it is inside the core circle |
 | `h.inOuter` | Whether it is inside the outer circle |
 
-The sea of fire has no blast centre. To find out whether a spot is burning, read the cells in `src/skyfire/firefield.js`. At the moment `bodies` contains only the character.
+The sea of fire has no blast centre. To find out whether a spot is burning, read the cells in `src/skyfire/firefield.js`. At the moment `bodies` contains the character and Xiao Yanji.
