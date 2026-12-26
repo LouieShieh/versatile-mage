@@ -1,25 +1,11 @@
 // 操控：走、跑、跳、浮空、小动作、镜头 | Controls: walk, run, jump, float, emotes and camera.
 import * as THREE from 'three';
 
-export const WALK = 1.05, RUN = 2.9, FLY = 2.4;
-const ease = (a, b, x) => { const t = Math.min(1, Math.max(0, (x - a) / (b - a))); return t * t * (3 - 2 * t); };
-const near = (a, b, r, dt) => a + (b - a) * (1 - Math.exp(-r * dt));
-const wrap = (a) => { a = (a + Math.PI) % (2 * Math.PI); return (a < 0 ? a + 2 * Math.PI : a) - Math.PI; };
+import { EMOTES, FLY, Motion, RUN, WALK, ease, near, wrap } from './motion.js';
 
-// 小动作。ch 原著章号；look 看镜头的程度；face 表情时间表；yaw 整个人转多少 | Emotes. ch: novel chapter; look: how much she watches the camera; face: expression track; yaw: whole-body turn
-export const EMOTES = [
-  { id: 'wave', zh: '挥手', en: 'Wave', look: 1, face: [[0, 'joy'], [1.7, 'smile']] },
-  { id: 'hug', zh: '要抱抱', en: 'Hug me', ch: 2155, look: .6, face: [[0, 'smile'], [.35, 'joy'], [1.2, 'happy'], [2.2, 'joy']] },
-  { id: 'pat', zh: '拍胸脯', en: 'Leave it to me', ch: 749, look: .7, face: [[0, 'smile'], [.35, 'joy'], [1.4, 'happy'], [2.2, 'smile']] },
-  { id: 'breath', zh: '鼓腮吐火', en: 'Fire breath', ch: 590, look: 0, side: .75, face: [[0, 'surprise'], [.22, 'puff'], [1.0, 'blow'], [2.5, 'smile']] },
-  { id: 'spin', zh: '转圈圈', en: 'Twirl', ch: 2447, look: 0, face: [[0, 'joy'], [.4, 'happy'], [2.0, 'joy']], yaw: (t) => Math.PI * 4 * ease(.30, 1.85, t) },
-  { id: 'sulk', zh: '赌气背影', en: 'Sulk', ch: 1436, look: 0, face: [[0, 'angry'], [3.5, 'smile']], yaw: (t) => 2.75 * (ease(.15, .85, t) - ease(3.45, 4.0, t)) },
-  { id: 'dance', zh: '跳舞', en: 'Dance', look: .35, loops: 2, face: [[0, 'joy'], [1.84, 'happy'], [3.68, 'joy'], [5.52, 'happy']] },
-];
-
-export class Play {
+export class Play extends Motion {
   constructor(chr, cam, fire, el) {
-    Object.assign(this, { chr, cam, fire, el }); this.pos = chr.root.position; this.vel = new THREE.Vector3(); this.head = 0; this.phase = 0; this.t = 0; this.air = null; this.vy = 0; this.floating = false; this.alt = .34; this.emote = null; this.keys = new Set(); this.stick = null; this.mood = null; this.demo = null; this.jets = []; this.emit = 0; this.lean = 0;
+    super(chr); Object.assign(this, { cam, fire, el }); this.keys = new Set(); this.stick = null; this.mood = null; this.demo = null; this.jets = []; this.emit = 0;
     this.yaw = this.ty = .22; this.pitch = this.tp = .04; this.dist = this.td = 3.7; this.lightYaw = this.yaw; this.tgt = new THREE.Vector3(0, .70, 0); this.fr = this.eye = 0; this.want = new THREE.Vector3(); this.camP = new THREE.Vector3(0, 1.1, 4); this.listen();
     // 空中飘着的几团小火，和设计图里一样 | small flames drifting in the air, as in the design picture
     this.wisps = [[-1.15, .95, -.9, .30], [1.25, .62, -.7, .34], [1.5, 1.35, -1.6, .24], [-1.7, 1.55, -1.9, .24], [-2.4, .55, .6, .32], [2.6, .9, 1.0, .30], [.6, 1.7, -2.8, .30], [-.9, .7, 2.9, .30], [3.6, 1.2, -2.4, .36], [-3.8, .9, -1.6, .36]].map((a, i) => ({ p: new THREE.Vector3(a[0], a[1], a[2]), h: a[3], f: i * 11 }));
@@ -35,7 +21,7 @@ export class Play {
   jump() { if (this.floating || this.air) return; this.emote = null; this.air = { k: 'pre', t: 0 }; }
   toggleFloat(on = !this.floating) { if (this.air) return; this.floating = on; this.alt = .34; this.emote = null; this.changed?.(); }
   toggleDemo() { this.demo = this.demo ? null : { i: -1, t: 0, d: 0 }; this.auto = null; if (!this.demo) { this.td = 3.7; } this.changed?.(); }
-  do(id) { if (this.air) return; const e = EMOTES.find((x) => x.id === id); if (this.floating) this.toggleFloat(false); const s = this.chr.act[id]; this.emote = { ...e, t: 0, d: s.d * (e.loops || 1), y0: this.head, y1: this.yaw + (e.side || 0) }; s.t = 0; this.changed?.(); }
+  do(id) { if (this.air) return; if (this.floating) this.toggleFloat(false); this.start(id, this.yaw); this.changed?.(); }
   // 自动演示：依次走一遍所有动作 | auto show: runs through every action
   show(dt) {
     const S = [['idle', 2.6], ['walk', 3.4], ['run', 3.6], ['jump', 1.6], ['wave'], ['hug'], ['pat'], ['breath'], ['spin'], ['sulk'], ['dance'], ['float', 3.4], ['fly', 4.0], ['land', 1.2]]; const m = this.demo; m.t += dt;
@@ -54,27 +40,13 @@ export class Play {
     const dv = w.sub(this.vel), acc = (this.air?.k === 'fly' ? 2.5 : go ? 5.5 : 7.5) * dt; if (dv.length() > acc) dv.setLength(acc); this.vel.add(dv); const sp = this.vel.length(); if (sp < .01) this.vel.set(0, 0, 0); pos.addScaledVector(this.vel, dt);
     // 朝向 | heading
     let turn = 0; if (go && sp > .05) { const a = Math.atan2(this.vel.x, this.vel.z); turn = wrap(a - this.head); this.head = wrap(this.head + turn * (1 - Math.exp(-9 * dt))); }
-    const e = this.emote; let yawAdd = 0; if (e) { e.t += dt; if (e.t < .6) { this.head = e.y0 + wrap(e.y1 - e.y0) * ease(0, .45, e.t); } if (e.yaw) yawAdd = e.yaw(e.t); if (e.t >= e.d) { this.head = wrap(this.head + yawAdd); yawAdd = 0; this.emote = null; this.changed?.(); } }
+    const e = this.emote, yawAdd = this.emoteStep(dt); if (e && !this.emote) this.changed?.();
     this.lean = near(this.lean, this.air ? 0 : Math.max(-.16, Math.min(.16, -turn * sp * .10)), 7, dt); c.root.rotation.set(0, this.head + yawAdd, this.lean, 'YXZ');
     // 高度 | height
     if (this.air) this.jumpStep(dt); else if (this.floating) { if (K.has('Space')) this.alt = Math.min(2.4, this.alt + dt * 1.1); if (K.has('KeyX')) this.alt = Math.max(.22, this.alt - dt * 1.1); pos.y = near(pos.y, this.alt, 3.2, dt); } else pos.y = pos.y > .002 ? Math.max(0, pos.y - dt * (.35 + pos.y * 3.2)) : 0;
     this.pose(dt, sp); c.root.updateMatrixWorld(true);
     const k = this.air ? .3 : e ? e.look : this.floating ? .8 - .5 * Math.min(1, sp / FLY) : 1 - .75 * Math.min(1, sp / RUN); this.eye = near(this.eye, k, 5, dt); c.lookAt(this.cam.position, this.eye, dt); c.root.updateMatrixWorld(true); c.springs.update(dt); c.face(dt, this.expression(sp), e?.id === 'breath' ? 16 : 11); this.flames(dt, sp); this.camera(dt);
   }
-  jumpStep(dt) {
-    const a = this.air; a.t += dt; if (a.k === 'pre' && a.t > .13) { a.k = 'fly'; this.vy = 2.65; } if (a.k === 'fly') { this.vy -= 7.4 * dt; this.pos.y += this.vy * dt; if (this.pos.y <= 0 && this.vy < 0) { this.pos.y = 0; a.k = 'land'; a.t = 0; } } if (a.k === 'land' && a.t > .30) { this.air = null; return; }
-    a.c = a.k === 'pre' ? a.t / .13 * .2 : a.k === 'land' ? .78 + a.t / .30 * .22 : this.vy > 0 ? .2 + .3 * (1 - this.vy / 2.65) : .5 + .28 * Math.min(1, -this.vy / 2.65);
-  }
-  pose(dt, sp) {
-    const c = this.chr, A = c.act, w = {}, t = {}; const u = Math.min(1, sp / WALK), v = Math.min(1, Math.max(0, (sp - WALK) / (RUN - WALK))); this.phase = (this.phase + dt * sp / (.798 + (1.45 - .798) * v)) % 1; t.walk = this.phase * A.walk.d; t.run = this.phase * A.run.d;
-    for (const k of ['idle', 'float', 'fly']) t[k] = (A[k].t + dt) % A[k].d; let fade = 9;
-    if (this.air) { w.jump = 1; t.jump = this.air.c || 0; fade = { jump: 26 }; if (this.air.k === 'land' && sp > .5) { w.jump = 1 - this.air.t / .3; w.walk = (1 - v) * (1 - w.jump); w.run = v * (1 - w.jump); } }
-    else if (this.emote) { const e = this.emote; w[e.id] = 1; t[e.id] = e.t % A[e.id].d; fade = 11; }
-    else if (this.floating) { const f = Math.min(1, sp / FLY); w.float = 1 - f; w.fly = f; fade = 5; }
-    else { w.idle = 1 - u; w.walk = u * (1 - v); w.run = v; fade = 14; }
-    c.animate(dt, w, t, fade);
-  }
-  expression(sp) { const e = this.emote; if (e) { let f = 'smile'; for (const [t, n] of e.face) if (e.t >= t) f = n; return f; } if (this.mood) return this.mood; if (this.air) return this.air.k === 'fly' ? 'joy' : 'smile'; return sp > 1.8 ? 'joy' : 'smile'; }
   flames(dt, sp) {
     const F = this.fire, c = this.chr, up = new THREE.Vector3(0, 1, 0), p = new THREE.Vector3(), d = new THREE.Vector3(); F.begin();
     for (const w of this.wisps) { p.copy(w.p); p.y += Math.sin(this.t * .9 + w.f) * .06; p.x += Math.sin(this.t * .5 + w.f * 2) * .05; F.push(p, w.h * .62, w.h, up, this.t * 26 + w.f, 1, .02, w.f % 2 ? 1 : -1); }

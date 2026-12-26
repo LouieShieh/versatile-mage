@@ -6,13 +6,14 @@ import { toonSet } from './toon.js';
 import { Springs } from './spring.js';
 import { BOX, EXPR, drawFace, lerpExpr } from './face.js';
 
-const FW = 1728, FH = 1296;
 async function unzip(b64) { const s = atob(b64), a = new Uint8Array(s.length); for (let i = 0; i < s.length; i++) a[i] = s.charCodeAt(i); return new Response(new Blob([a]).stream().pipeThrough(new DecompressionStream('gzip'))).arrayBuffer(); }
 const near = (a, b, r, dt) => a + (b - a) * (1 - Math.exp(-r * dt));
 const E0 = new THREE.Euler(), Q0 = new THREE.Quaternion(), V0 = new THREE.Vector3(), V1 = new THREE.Vector3();
 
 export class Character {
-  async load(aniso) {
+  // face：脸部画布的清晰度，1 是特写用的，远看可以小一些 | face: resolution of the face canvas, 1 for close-ups, smaller when she is seen from afar
+  async load(aniso, face = 1) {
+    const FW = this.fw = 1728 * face, FH = this.fh = 1296 * face;
     const g = await new GLTFLoader().parseAsync(await unzip(GLB), ''); this.root = new THREE.Group(); this.root.name = 'chr';
     const src = []; g.scene.traverse((o) => { if (o.isSkinnedMesh) src.push(o); }); const sk = src[0].skeleton; this.skeleton = sk; this.bones = sk.bones; this.by = Object.fromEntries(sk.bones.map((b) => [b.name, b])); this.root.add(this.by.root);
     const tex = {}; for (const n in TEX) { const t = await new THREE.TextureLoader().loadAsync(TEX[n]); t.flipY = false; t.colorSpace = THREE.NoColorSpace; if (n.startsWith('skirt')) { t.wrapS = THREE.RepeatWrapping; t.anisotropy = aniso; } else t.generateMipmaps = false, t.minFilter = THREE.LinearFilter; tex[n] = t; }
@@ -43,7 +44,7 @@ export class Character {
   }
   redraw(force) {
     const b = this.blink > 0 ? Math.sin(Math.PI * this.blink / .19) : 0, p = { ...this.expr, eye: this.expr.eye * (1 - Math.min(1, b * 1.25)) }; const key = [p.eye, p.happy, p.squint, p.by / 40, p.bt / 40, p.small, p.blush, ...p.m.map((x) => x / 60), this.gaze.x / 40, this.gaze.y / 40].map((x) => Math.round(x * 50)).join(); if (key === this.key && !force) return; this.key = key;
-    drawFace(this.g2, FW, FH, p, this.gaze.x, this.gaze.y); this.ft.needsUpdate = true;
+    drawFace(this.g2, this.fw, this.fh, p, this.gaze.x, this.gaze.y); this.ft.needsUpdate = true;
   }
   sync() { const h = this.by.head; h.getWorldQuaternion(Q0); this.u.uHeadF.value.set(0, 0, 1).applyQuaternion(Q0); this.u.uHeadU.value.set(0, 1, 0).applyQuaternion(Q0); this.u.uMe.value.copy(this.root.position); }
   mouth(p, d) { const h = this.by.head; h.getWorldQuaternion(Q0); p.set(0, .040, .113).applyMatrix4(h.matrixWorld); d.set(0, 0, 1).applyQuaternion(Q0); }
